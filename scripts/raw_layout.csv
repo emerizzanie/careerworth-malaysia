@@ -1,0 +1,36 @@
+file_name,raw_subfolder,role
+COST OF LIVING INDICATORS.pdf,dosm/cost_of_living,CORE - PAKW 2024 full publication (RM values)
+INDIKATOR KOS SARA HIDUP.pdf,dosm/cost_of_living,SUPPORT - PAKW 2023 edition (trend/back-up)
+"THE COST OF LIVING INDICATORS REPORT, MALAYSIA, 2024.pdf",dosm/cost_of_living,CROSS-CHECK - press release (index only)
+hh_expenditure_parlimen.csv,dosm/cost_of_living,SUPPORT - household spending by parliament seat (validation)
+STATISTIK SISWAZAH.pdf,dosm/graduates_statistics,CORE - Graduates Statistics 2024 full publication
+GRADUATES STATISTICS 2024.pdf,dosm/graduates_statistics,SUMMARY - press release of the above
+GRADUATES STATISTICS 2024 2.0.pdf,dosm/graduates_statistics,SUMMARY - infographic of the above
+SALARIES & WAGES SURVEY REPORT.pdf,dosm/salaries_and_wages,SUPPORT - full report (definitions)
+Salaries and Wages Survey Publication Table 2025.xlsx,dosm/salaries_and_wages,CORE - SWS 2025 tables (A5 E1 E2)
+DRAF INFOGRAFIK SGU 2025 V2.pdf,dosm/salaries_and_wages,SUMMARY - infographic (no data used)
+Annual Salaries & Wages by Sector & Sex.csv,dosm/salaries_and_wages,SUPPORT - OpenDOSM salary by sector
+wages_education.csv,dosm/salaries_and_wages,CORE - OpenDOSM salary by education
+wages_occupation.csv,dosm/salaries_and_wages,CORE - OpenDOSM salary by occupation
+wages_real_state.csv,dosm/salaries_and_wages,CORE - OpenDOSM real salary by state
+wages_state.csv,dosm/salaries_and_wages,CORE - OpenDOSM salary by state
+lfs_qtr_sru_age.csv,dosm/labour_force,CORE - skills-related underemployment by age
+lfs_qtr_sru_sex.csv,dosm/labour_force,CORE - skills-related underemployment by sex
+Data JMI & MJP Q2 2024.xlsx,dosm/job_market_insights,EDITION 2024Q2 - online job ads tables
+Data JMI MJP Q3 2024.xlsx,dosm/job_market_insights,EDITION 2024Q3 - online job ads tables
+Data JMI MJP Q4 2024.xlsx,dosm/job_market_insights,EDITION 2024Q4 - online job ads tables
+Data JMI & MJP Q1 2025.xlsx,dosm/job_market_insights,EDITION 2025Q1 - online job ads tables
+"Big Data Analytics_ Job Market Insights and My Job Profile, Second Quarter of 2025.xlsx",dosm/job_market_insights,EDITION 2025Q2 - online job ads tables
+Summary Table JMI MJP Q3 2025.xlsx,dosm/job_market_insights,EDITION 2025Q3 - online job ads tables
+Data JMI Q4 2025.xlsx,dosm/job_market_insights,EDITION 2025Q4 - online job ads tables
+Data JMI Q1 2026.xlsx,dosm/job_market_insights,EDITION 2026Q1 - online job ads tables
+Data JMI Q2 2026.xlsx,dosm/job_market_insights,EDITION 2026Q2 - newest edition with monthly + annual columns
+Data JMI Q3 2026.xlsx,dosm/job_market_insights,CORE - NEWEST edition (quarterly; adds education level / job level / job type)
+Job Market Insight.pdf,dosm/job_market_insights,SUPPORT - Q1 2024 infographic (only source of top-5 states)
+BIG DATA ANALYTICS JOB MARKET INSIGHTS.pdf,dosm/job_market_insights,SUMMARY - Q1 2026 slide summary
+JMI & TEASER ST1Q1 2026.pdf,dosm/job_market_insights,SUMMARY - Q1 2026 infographic
+JOB OFFERINGS ADVERTISED ONLINE IN MALAYSIA.pdf,dosm/job_market_insights,SUPPORT - Q1 2026 media statement (top detailed occupations)
+Laporan SKPG Tahun 2024.pdf,mohe,CORE - Graduate Tracer Study 2024 (193 MB - never push to GitHub)
+Statistik Pendidikan Tinggi 2024.pdf,mohe,SUPPORT - Higher Education Statistics 2024 chapter 7
+MyMahir-Malaysia-Critical-Occupations-List-MyCOL20242025-1773385490.pdf,talentcorp,CORE - MyCOL 2024/2025
+SLOT 1 (Competition Briefing by Dr. Ahmad Fazreen).pdf,competition,NOT DATA - competition rules and rubric

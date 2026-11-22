@@ -1,0 +1,146 @@
+dimension,category,year,quarter,first_edition,first_value,newest_edition,newest_value,n_distinct_values,pct_change_first_to_newest,comment
+economic_activity,Accommodation and food service activities,2020,Q1,2024Q2,2371,2026Q3,2860,2,17.1,Revised by DOSM in a later edition
+economic_activity,Accommodation and food service activities,2020,Q2,2024Q2,219,2026Q3,317,2,30.91,Revised by DOSM in a later edition
+economic_activity,Accommodation and food service activities,2020,Q3,2024Q2,2462,2026Q3,2814,2,12.51,Revised by DOSM in a later edition
+economic_activity,Accommodation and food service activities,2020,Q4,2024Q2,2147,2026Q3,5456,2,60.65,Revised by DOSM in a later edition
+economic_activity,Accommodation and food service activities,2025,Q4,2025Q4,39123,2026Q3,37883,2,-3.27,Revised by DOSM in a later edition
+economic_activity,Activities of extraterritorial organizations and bodies,2020,Q1,2024Q2,16,2026Q3,29,2,44.83,Revised by DOSM in a later edition
+economic_activity,Activities of extraterritorial organizations and bodies,2020,Q2,2024Q2,3,2026Q3,4,2,25.0,Revised by DOSM in a later edition
+economic_activity,Activities of extraterritorial organizations and bodies,2020,Q3,2024Q2,18,2026Q3,21,2,14.29,Revised by DOSM in a later edition
+economic_activity,Activities of extraterritorial organizations and bodies,2020,Q4,2024Q2,27,2026Q3,38,2,28.95,Revised by DOSM in a later edition
+economic_activity,Activities of extraterritorial organizations and bodies,2025,Q3,2025Q3,3610,2026Q3,-,3,,Revised by DOSM in a later edition
+economic_activity,Activities of extraterritorial organizations and bodies,2025,Q4,2025Q4,5,2026Q3,-,3,,Revised by DOSM in a later edition
+economic_activity,Activities of extraterritorial organizations and bodies,2026,Q1,2026Q1,0,2026Q3,-,2,,Revised by DOSM in a later edition
+economic_activity,Activities of households as employers,2020,Q1,2024Q2,7,2026Q3,25,2,72.0,Revised by DOSM in a later edition
+economic_activity,Activities of households as employers,2020,Q2,2024Q2,2,2026Q3,9,2,77.78,Revised by DOSM in a later edition
+economic_activity,Activities of households as employers,2020,Q3,2024Q2,19,2026Q3,34,2,44.12,Revised by DOSM in a later edition
+economic_activity,Activities of households as employers,2020,Q4,2024Q2,22,2026Q3,59,2,62.71,Revised by DOSM in a later edition
+economic_activity,Administrative and support service activities,2020,Q1,2024Q2,4373,2026Q3,4671,2,6.38,Revised by DOSM in a later edition
+economic_activity,Administrative and support service activities,2020,Q2,2024Q2,2004,2026Q3,2053,2,2.39,Revised by DOSM in a later edition
+economic_activity,Administrative and support service activities,2020,Q3,2024Q2,1495,2026Q3,1651,2,9.45,Revised by DOSM in a later edition
+economic_activity,Administrative and support service activities,2020,Q4,2024Q2,1709,2026Q3,3362,2,49.17,Revised by DOSM in a later edition
+economic_activity,"Agriculture, forestry and fishing",2020,Q1,2024Q2,87,2026Q3,243,2,64.2,Revised by DOSM in a later edition
+economic_activity,"Agriculture, forestry and fishing",2020,Q2,2024Q2,49,2026Q3,113,2,56.64,Revised by DOSM in a later edition
+economic_activity,"Agriculture, forestry and fishing",2020,Q3,2024Q2,158,2026Q3,334,2,52.69,Revised by DOSM in a later edition
+economic_activity,"Agriculture, forestry and fishing",2020,Q4,2024Q2,142,2026Q3,313,2,54.63,Revised by DOSM in a later edition
+economic_activity,"Arts, entertainment and recreation",2020,Q1,2024Q2,137,2026Q3,149,2,8.05,Revised by DOSM in a later edition
+economic_activity,"Arts, entertainment and recreation",2020,Q2,2024Q2,22,2026Q3,33,2,33.33,Revised by DOSM in a later edition
+economic_activity,"Arts, entertainment and recreation",2020,Q3,2024Q2,176,2026Q3,207,2,14.98,Revised by DOSM in a later edition
+economic_activity,"Arts, entertainment and recreation",2020,Q4,2024Q2,61,2026Q3,368,2,83.42,Revised by DOSM in a later edition
+economic_activity,Construction,2020,Q1,2024Q2,614,2026Q3,983,2,37.54,Revised by DOSM in a later edition
+economic_activity,Construction,2020,Q2,2024Q2,142,2026Q3,331,2,57.1,Revised by DOSM in a later edition
+economic_activity,Construction,2020,Q3,2024Q2,834,2026Q3,1332,2,37.39,Revised by DOSM in a later edition
+economic_activity,Construction,2020,Q4,2024Q2,652,2026Q3,3396,2,80.8,Revised by DOSM in a later edition
+economic_activity,Education,2020,Q1,2024Q2,846,2026Q3,979,2,13.59,Revised by DOSM in a later edition
+economic_activity,Education,2020,Q2,2024Q2,221,2026Q3,273,2,19.05,Revised by DOSM in a later edition
+economic_activity,Education,2020,Q3,2024Q2,1723,2026Q3,1795,2,4.01,Revised by DOSM in a later edition
+economic_activity,Education,2020,Q4,2024Q2,1390,2026Q3,2953,2,52.93,Revised by DOSM in a later edition
+economic_activity,"Electricity, gas, steam and air conditioning supply",2020,Q1,2024Q2,72,2026Q3,110,2,34.55,Revised by DOSM in a later edition
+economic_activity,"Electricity, gas, steam and air conditioning supply",2020,Q2,2024Q2,226,2026Q3,256,2,11.72,Revised by DOSM in a later edition
+economic_activity,"Electricity, gas, steam and air conditioning supply",2020,Q3,2024Q2,155,2026Q3,198,2,21.72,Revised by DOSM in a later edition
+economic_activity,"Electricity, gas, steam and air conditioning supply",2020,Q4,2024Q2,101,2026Q3,281,2,64.06,Revised by DOSM in a later edition
+economic_activity,Financial and insurance/ takaful activities,2020,Q1,2024Q2,4065,2026Q3,4252,2,4.4,Revised by DOSM in a later edition
+economic_activity,Financial and insurance/ takaful activities,2020,Q2,2024Q2,1635,2026Q3,1856,2,11.91,Revised by DOSM in a later edition
+economic_activity,Financial and insurance/ takaful activities,2020,Q3,2024Q2,4740,2026Q3,5071,2,6.53,Revised by DOSM in a later edition
+economic_activity,Financial and insurance/ takaful activities,2020,Q4,2024Q2,5313,2026Q3,5312,2,-0.02,Revised by DOSM in a later edition
+economic_activity,Financial and insurance/ takaful activities,2025,Q4,2025Q4,35477,2026Q3,36994,2,4.1,Revised by DOSM in a later edition
+economic_activity,Human health and social work activities,2020,Q1,2024Q2,1061,2026Q3,1163,2,8.77,Revised by DOSM in a later edition
+economic_activity,Human health and social work activities,2020,Q2,2024Q2,318,2026Q3,352,2,9.66,Revised by DOSM in a later edition
+economic_activity,Human health and social work activities,2020,Q3,2024Q2,1969,2026Q3,2057,2,4.28,Revised by DOSM in a later edition
+economic_activity,Human health and social work activities,2020,Q4,2024Q2,1759,2026Q3,1816,2,3.14,Revised by DOSM in a later edition
+economic_activity,Information and communication,2020,Q1,2024Q2,2204,2026Q3,2283,2,3.46,Revised by DOSM in a later edition
+economic_activity,Information and communication,2020,Q2,2024Q2,863,2026Q3,907,2,4.85,Revised by DOSM in a later edition
+economic_activity,Information and communication,2020,Q3,2024Q2,2805,2026Q3,2896,2,3.14,Revised by DOSM in a later edition
+economic_activity,Information and communication,2020,Q4,2024Q2,2716,2026Q3,4066,2,33.2,Revised by DOSM in a later edition
+economic_activity,Information and communication,2025,Q4,2025Q4,26279,2026Q3,26002,2,-1.07,Revised by DOSM in a later edition
+economic_activity,Manufacturing,2020,Q1,2024Q2,7332,2026Q3,8676,2,15.49,Revised by DOSM in a later edition
+economic_activity,Manufacturing,2020,Q2,2024Q2,3157,2026Q3,3715,2,15.02,Revised by DOSM in a later edition
+economic_activity,Manufacturing,2020,Q3,2024Q2,13038,2026Q3,14927,2,12.65,Revised by DOSM in a later edition
+economic_activity,Manufacturing,2020,Q4,2024Q2,13157,2026Q3,19529,2,32.63,Revised by DOSM in a later edition
+economic_activity,Mining and quarrying,2020,Q1,2024Q2,90,2026Q3,118,2,23.73,Revised by DOSM in a later edition
+economic_activity,Mining and quarrying,2020,Q2,2024Q2,22,2026Q3,39,2,43.59,Revised by DOSM in a later edition
+economic_activity,Mining and quarrying,2020,Q3,2024Q2,35,2026Q3,79,2,55.7,Revised by DOSM in a later edition
+economic_activity,Mining and quarrying,2020,Q4,2024Q2,48,2026Q3,393,2,87.79,Revised by DOSM in a later edition
+economic_activity,Other service activities,2020,Q1,2024Q2,2005,2026Q3,2973,2,32.56,Revised by DOSM in a later edition
+economic_activity,Other service activities,2020,Q2,2024Q2,755,2026Q3,1127,2,33.01,Revised by DOSM in a later edition
+economic_activity,Other service activities,2020,Q3,2024Q2,1367,2026Q3,2217,2,38.34,Revised by DOSM in a later edition
+economic_activity,Other service activities,2020,Q4,2024Q2,1375,2026Q3,1750,2,21.43,Revised by DOSM in a later edition
+economic_activity,"Professional, scientific and technical activities",2020,Q1,2024Q2,6425,2026Q3,6809,2,5.64,Revised by DOSM in a later edition
+economic_activity,"Professional, scientific and technical activities",2020,Q2,2024Q2,2169,2026Q3,2337,2,7.19,Revised by DOSM in a later edition
+economic_activity,"Professional, scientific and technical activities",2020,Q3,2024Q2,12586,2026Q3,12895,2,2.4,Revised by DOSM in a later edition
+economic_activity,"Professional, scientific and technical activities",2020,Q4,2024Q2,13784,2026Q3,14513,2,5.02,Revised by DOSM in a later edition
+economic_activity,Public administration and defence; compulsory social security,2020,Q1,2024Q2,932,2026Q3,954,2,2.31,Revised by DOSM in a later edition
+economic_activity,Public administration and defence; compulsory social security,2020,Q2,2024Q2,269,2026Q3,281,2,4.27,Revised by DOSM in a later edition
+economic_activity,Public administration and defence; compulsory social security,2020,Q3,2024Q2,954,2026Q3,971,2,1.75,Revised by DOSM in a later edition
+economic_activity,Public administration and defence; compulsory social security,2020,Q4,2024Q2,702,2026Q3,849,2,17.31,Revised by DOSM in a later edition
+economic_activity,Real estate activities,2020,Q1,2024Q2,1174,2026Q3,1222,2,3.93,Revised by DOSM in a later edition
+economic_activity,Real estate activities,2020,Q2,2024Q2,328,2026Q3,354,2,7.34,Revised by DOSM in a later edition
+economic_activity,Real estate activities,2020,Q3,2024Q2,1502,2026Q3,1556,2,3.47,Revised by DOSM in a later edition
+economic_activity,Real estate activities,2020,Q4,2024Q2,1447,2026Q3,1664,2,13.04,Revised by DOSM in a later edition
+economic_activity,Total,2020,Q1,2024Q2,49372,2026Q3,54469,2,9.36,Revised by DOSM in a later edition
+economic_activity,Total,2020,Q2,2024Q2,19169,2026Q3,21304,2,10.02,Revised by DOSM in a later edition
+economic_activity,Total,2020,Q3,2024Q2,74540,2026Q3,80004,2,6.83,Revised by DOSM in a later edition
+economic_activity,Total,2020,Q4,2024Q2,78303,2026Q3,99902,2,21.62,Revised by DOSM in a later edition
+economic_activity,Transportation and storage,2020,Q1,2024Q2,899,2026Q3,990,2,9.19,Revised by DOSM in a later edition
+economic_activity,Transportation and storage,2020,Q2,2024Q2,212,2026Q3,233,2,9.01,Revised by DOSM in a later edition
+economic_activity,Transportation and storage,2020,Q3,2024Q2,1268,2026Q3,1398,2,9.3,Revised by DOSM in a later edition
+economic_activity,Transportation and storage,2020,Q4,2024Q2,1221,2026Q3,3170,2,61.48,Revised by DOSM in a later edition
+economic_activity,Unclassified,2020,Q1,2024Q2,5142,2026Q3,5144,2,0.04,Revised by DOSM in a later edition
+economic_activity,Unclassified,2020,Q2,2024Q2,3325,2026Q3,3327,2,0.06,Revised by DOSM in a later edition
+economic_activity,Unclassified,2020,Q3,2024Q2,12566,2026Q3,12576,2,0.08,Revised by DOSM in a later edition
+economic_activity,Unclassified,2020,Q4,2024Q2,18032,2026Q3,14902,2,-21.0,Revised by DOSM in a later edition
+economic_activity,Unclassified,2025,Q3,2025Q3,49971,2026Q3,53581,2,6.74,Revised by DOSM in a later edition
+economic_activity,Unclassified,2025,Q4,2025Q4,1117,2026Q3,1122,2,0.45,Revised by DOSM in a later edition
+economic_activity,"Water supply, sewerage, waste management and remediation activities",2020,Q1,2024Q2,63,2026Q3,81,2,22.22,Revised by DOSM in a later edition
+economic_activity,"Water supply, sewerage, waste management and remediation activities",2020,Q2,2024Q2,13,2026Q3,25,2,48.0,Revised by DOSM in a later edition
+economic_activity,"Water supply, sewerage, waste management and remediation activities",2020,Q3,2024Q2,37,2026Q3,60,2,38.33,Revised by DOSM in a later edition
+economic_activity,"Water supply, sewerage, waste management and remediation activities",2020,Q4,2024Q2,33,2026Q3,192,2,82.81,Revised by DOSM in a later edition
+economic_activity,Wholesale and retail trade; repair of motor vehicles and motorcycles,2020,Q1,2024Q2,9457,2026Q3,9755,2,3.05,Revised by DOSM in a later edition
+economic_activity,Wholesale and retail trade; repair of motor vehicles and motorcycles,2020,Q2,2024Q2,3215,2026Q3,3362,2,4.37,Revised by DOSM in a later edition
+economic_activity,Wholesale and retail trade; repair of motor vehicles and motorcycles,2020,Q3,2024Q2,14633,2026Q3,14915,2,1.89,Revised by DOSM in a later edition
+economic_activity,Wholesale and retail trade; repair of motor vehicles and motorcycles,2020,Q4,2024Q2,12465,2026Q3,15520,2,19.68,Revised by DOSM in a later edition
+occupation_major_group,Clerical support workers,2020,Q1,2024Q2,2411,2026Q3,2944,2,18.1,Revised by DOSM in a later edition
+occupation_major_group,Clerical support workers,2020,Q2,2024Q2,654,2026Q3,822,2,20.44,Revised by DOSM in a later edition
+occupation_major_group,Clerical support workers,2020,Q3,2024Q2,4714,2026Q3,5210,2,9.52,Revised by DOSM in a later edition
+occupation_major_group,Clerical support workers,2020,Q4,2024Q2,5473,2026Q3,7265,2,24.67,Revised by DOSM in a later edition
+occupation_major_group,Craft and related trades workers,2020,Q1,2024Q2,309,2026Q3,647,2,52.24,Revised by DOSM in a later edition
+occupation_major_group,Craft and related trades workers,2020,Q2,2024Q2,68,2026Q3,186,2,63.44,Revised by DOSM in a later edition
+occupation_major_group,Craft and related trades workers,2020,Q3,2024Q2,1194,2026Q3,1640,2,27.2,Revised by DOSM in a later edition
+occupation_major_group,Craft and related trades workers,2020,Q4,2024Q2,1047,2026Q3,2459,2,57.42,Revised by DOSM in a later edition
+occupation_major_group,Elementary Occupations,2025,Q1,2025Q3,0,2026Q3,-,2,,Revised by DOSM in a later edition
+occupation_major_group,Elementary Occupations,2025,Q2,2025Q3,0,2026Q3,-,2,,Revised by DOSM in a later edition
+occupation_major_group,Elementary Occupations,2025,Q4,2025Q4,0,2026Q3,9255,2,100.0,Revised by DOSM in a later edition
+occupation_major_group,Managers,2020,Q1,2024Q2,10386,2026Q3,10843,2,4.21,Revised by DOSM in a later edition
+occupation_major_group,Managers,2020,Q2,2024Q2,2753,2026Q3,2966,2,7.18,Revised by DOSM in a later edition
+occupation_major_group,Managers,2020,Q3,2024Q2,13039,2026Q3,13682,2,4.7,Revised by DOSM in a later edition
+occupation_major_group,Managers,2020,Q4,2024Q2,13365,2026Q3,14314,2,6.63,Revised by DOSM in a later edition
+occupation_major_group,Plant and machine operators and assemblers,2020,Q1,2024Q2,688,2026Q3,1383,2,50.25,Revised by DOSM in a later edition
+occupation_major_group,Plant and machine operators and assemblers,2020,Q2,2024Q2,187,2026Q3,486,2,61.52,Revised by DOSM in a later edition
+occupation_major_group,Plant and machine operators and assemblers,2020,Q3,2024Q2,1769,2026Q3,2452,2,27.85,Revised by DOSM in a later edition
+occupation_major_group,Plant and machine operators and assemblers,2020,Q4,2024Q2,1819,2026Q3,4325,2,57.94,Revised by DOSM in a later edition
+occupation_major_group,Professionals,2020,Q1,2024Q2,28393,2026Q3,29931,2,5.14,Revised by DOSM in a later edition
+occupation_major_group,Professionals,2020,Q2,2024Q2,11009,2026Q3,11756,2,6.35,Revised by DOSM in a later edition
+occupation_major_group,Professionals,2020,Q3,2024Q2,37146,2026Q3,38855,2,4.4,Revised by DOSM in a later edition
+occupation_major_group,Professionals,2020,Q4,2024Q2,39029,2026Q3,45518,2,14.26,Revised by DOSM in a later edition
+occupation_major_group,Service and sales workers,2020,Q1,2024Q2,2237,2026Q3,2856,2,21.67,Revised by DOSM in a later edition
+occupation_major_group,Service and sales workers,2020,Q2,2024Q2,283,2026Q3,445,2,36.4,Revised by DOSM in a later edition
+occupation_major_group,Service and sales workers,2020,Q3,2024Q2,3882,2026Q3,4432,2,12.41,Revised by DOSM in a later edition
+occupation_major_group,Service and sales workers,2020,Q4,2024Q2,3885,2026Q3,8755,2,55.63,Revised by DOSM in a later edition
+occupation_major_group,"Skilled agricultural, forestry, livestock and fishery workers",2020,Q1,2024Q2,18,2026Q3,48,2,62.5,Revised by DOSM in a later edition
+occupation_major_group,"Skilled agricultural, forestry, livestock and fishery workers",2020,Q2,2024Q2,26,2026Q3,35,2,25.71,Revised by DOSM in a later edition
+occupation_major_group,"Skilled agricultural, forestry, livestock and fishery workers",2020,Q3,2024Q2,106,2026Q3,121,2,12.4,Revised by DOSM in a later edition
+occupation_major_group,"Skilled agricultural, forestry, livestock and fishery workers",2020,Q4,2024Q2,49,2026Q3,1044,2,95.31,Revised by DOSM in a later edition
+occupation_major_group,Technicians and associate professionals,2020,Q1,2024Q2,4930,2026Q3,5817,2,15.25,Revised by DOSM in a later edition
+occupation_major_group,Technicians and associate professionals,2020,Q2,2024Q2,4189,2026Q3,4608,2,9.09,Revised by DOSM in a later edition
+occupation_major_group,Technicians and associate professionals,2020,Q3,2024Q2,12690,2026Q3,13612,2,6.77,Revised by DOSM in a later edition
+occupation_major_group,Technicians and associate professionals,2020,Q4,2024Q2,13636,2026Q3,16222,2,15.94,Revised by DOSM in a later edition
+occupation_major_group,Total,2020,Q1,2024Q2,49372,2026Q3,54469,2,9.36,Revised by DOSM in a later edition
+occupation_major_group,Total,2020,Q2,2024Q2,19169,2026Q3,21304,2,10.02,Revised by DOSM in a later edition
+occupation_major_group,Total,2020,Q3,2024Q2,74540,2026Q3,80004,2,6.83,Revised by DOSM in a later edition
+occupation_major_group,Total,2020,Q4,2024Q2,78303,2026Q3,99902,2,21.62,Revised by DOSM in a later edition
+occupation_major_group,Total,2024,Q3,2024Q3,0,2026Q3,301623,2,100.0,Total was published as 0 in the first edition (DOSM error); fixed later
+occupation_major_group,Unclassified,2025,Q1,2025Q1,0,2026Q2,-,2,,Revised by DOSM in a later edition
+occupation_major_group,Unclassified,2025,Q2,2025Q2,0,2026Q2,-,2,,Revised by DOSM in a later edition
+occupation_major_group,Unclassified,2025,Q3,2025Q3,0,2026Q2,-,2,,Revised by DOSM in a later edition
+occupation_major_group,Unclassified,2025,Q4,2025Q4,0,2026Q2,-,2,,Revised by DOSM in a later edition
+occupation_major_group,Unclassified,2026,Q1,2026Q1,0,2026Q2,-,2,,Revised by DOSM in a later edition

@@ -75,3 +75,12 @@ FIELDS = {
  "09": ("Kesihatan dan kebajikan", "Health and welfare"),
  "10": ("Perkhidmatan", "Services"),
 }
+
+# ---- find an original download anywhere under the raw folder (works before and after 01_raw/ is organised into sub-folders)
+import os as _os
+RAW_DIR = _os.environ.get("CW_RAW", "/mnt/user-data/uploads/Datathon Innovation")
+def find_raw(name, raw_dir=None):
+    for root, _, files in _os.walk(raw_dir or RAW_DIR):
+        if name in files:
+            return _os.path.join(root, name)
+    raise FileNotFoundError(f"{name} not found under {raw_dir or RAW_DIR}")

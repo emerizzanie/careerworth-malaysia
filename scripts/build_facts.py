@@ -1,10 +1,9 @@
 """Build cleaned fact tables, the CareerWorth master dataset and the district cost table.
 Inputs: extracted tables (02_processed/extracted) + OpenDOSM CSVs (raw). Outputs: 02_processed/cleaned, 03_outputs."""
 import pandas as pd, numpy as np, os, shutil
-from common import std_state, STATE_CODE, FIELDS
+from common import std_state, STATE_CODE, FIELDS, find_raw
 from affordability import grouped_quantile, take_home, RATES
 
-RAW = "/mnt/user-data/uploads/Datathon Innovation"
 EXT = "/home/claude/cw/out"
 FIN = "/home/claude/cw/final"
 MAP = f"{FIN}/02_processed/mappings"
@@ -71,7 +70,7 @@ save(salq, "fact_fresh_graduate_salary_by_field", star=True)
 
 # ---------------------------------------------------------------- salary (DOSM SWS, OpenDOSM CSVs, 2010-2025)
 def ocsv(fn): 
-    d = pd.read_csv(f"{RAW}/{fn}"); d["year"] = d.date.str[:4].astype(int); return d.drop(columns="date")
+    d = pd.read_csv(find_raw(fn)); d["year"] = d.date.str[:4].astype(int); return d.drop(columns="date")
 ws = ocsv("wages_state.csv"); ws["state_code"] = ws.state.map(sc)
 wr = ocsv("wages_real_state.csv")
 wsf = ws.merge(wr, on=["state","year"], how="left")
@@ -108,7 +107,7 @@ save(gsal[["source_table","breakdown","statistic","group","category_en","state",
 
 # ---------------------------------------------------------------- underemployment
 def sru(fn, dim):
-    d = pd.read_csv(f"{RAW}/{fn}"); d["date"] = pd.to_datetime(d.date)
+    d = pd.read_csv(find_raw(fn)); d["date"] = pd.to_datetime(d.date)
     d["year"] = d.date.dt.year; d["quarter"] = "Q" + d.date.dt.quarter.astype(str)
     d = d.pivot_table(index=["year","quarter",dim], columns="variable", values="sru").reset_index()
     return d.rename(columns={"persons":"sru_persons_thousand","rate":"sru_rate_pct", dim:"category"}).assign(dimension=dim)
@@ -125,19 +124,28 @@ ge6d = gs[gs.table=="6d"].rename(columns={"value":"employed_graduates_thousand",
 save(ge6d[["sex","category","level","masco_major","year","employed_graduates_thousand","source_page"]], "fact_employed_graduates_by_occupation")
 
 # ---------------------------------------------------------------- job demand
-jm = pd.read_csv(f"{EXT}/jmi_job_ads_long.csv")
+jm = pd.read_csv(f"{EXT}/jmi_job_ads_long.csv")   # built by extract_jmi_all_editions.py (newest edition per cell)
 dim_occ = pd.read_csv(f"{MAP}/dim_occupation_major.csv", dtype=str)
 dim_ind = pd.read_csv(f"{MAP}/dim_industry.csv", dtype=str)
-jm["masco_major"] = jm.category.map(dict(zip(dim_occ.jmi_label, dim_occ.masco_major)))
-jm.loc[(jm.dimension=="occupation_major_group") & (jm.category=="Jumlah"), "masco_major"] = "ALL"
-jm.loc[(jm.dimension=="occupation_major_group") & (jm.category=="Unclassified"), "masco_major"] = "X"
-jm["msic_section"] = jm.category.map(dict(zip(dim_ind.industry_name_en, dim_ind.msic_section)))
-jm.loc[(jm.dimension=="economic_activity") & (jm.category=="Jumlah"), "msic_section"] = "ALL"
-jm["is_partial_year"] = (jm.period_type=="annual") & (jm.year==2026)
-jm["note"] = np.where(jm.is_partial_year, "2026 annual = Q1 only", None)
-jm.loc[(jm.masco_major=="9") & (jm.year < 2025), "note"] = "Elementary occupations not separately classified before 2025 (published as 0)"
+is_occ, is_ind, is_edu = jm.dimension=="occupation_major_group", jm.dimension=="economic_activity", jm.dimension=="education_level"
+jm["masco_major"] = np.where(is_occ, jm.category.map(dict(zip(dim_occ.jmi_label, dim_occ.masco_major))), None)
+jm.loc[is_occ & (jm.category=="Total"), "masco_major"] = "ALL"
+jm.loc[is_occ & (jm.category=="Unclassified"), "masco_major"] = "X"
+jm["msic_section"] = np.where(is_ind, jm.category.map(dict(zip(dim_ind.industry_name_en, dim_ind.msic_section))), None)
+jm.loc[is_ind & (jm.category=="Total"), "msic_section"] = "ALL"
+# link to master_dataset.qualification ONLY where the level is the same (no guessing for Advanced/Graduate Diploma etc.)
+jm["qualification_link"] = np.where(is_edu, jm.category.map({"Bachelor":"Bachelor's degree","Diploma":"Diploma","Certificate":"Certificate"}), None)
 jm["geography"] = "Malaysia (national only)"
+jm["measure"] = "Online job ads (DOSM big data) - NOT official vacancies"
+assert jm[is_occ & ~jm.category.isin(["Total","Unclassified"])].masco_major.notna().all(), "unmapped JMI occupation label"
+assert jm[is_ind & ~jm.category.isin(["Total"])].msic_section.notna().all(), "unmapped JMI industry label"
+jm = jm[["dimension","category","period_type","year","quarter","month","job_ads","value_as_published","masco_major","msic_section",
+         "qualification_link","is_partial_year","series_segment","note","source_edition","source_file","table_title","geography","measure"]]
 save(jm, "fact_job_ads_online", star=True)
+t5 = pd.read_csv(f"{EXT}/jmi_top5_states_q1_2024.csv")
+t5["state"] = t5.state.map(std_state); t5["state_code"] = t5.state.map(sc)
+save(t5[["state_code","state","period","job_ads","national_total_same_edition_infographic","pct_of_national_total","coverage_note","source"]],
+     "fact_job_ads_top5_states_2024q1", star=True)
 dim4 = pd.read_csv(f"{MAP}/dim_occupation_4d_mycol.csv", dtype={"masco_4d": str})
 t10 = pd.read_csv("manual/mycol_table10_regional.csv", dtype={"masco_4d": str})
 reg = t10.melt(id_vars=["masco_4d","occupation","pdf_page"], value_vars=["northern","central","eastern","southern","sabah","sarawak"],
@@ -177,7 +185,7 @@ cap = pd.read_csv(f"{EXT}/col2024_pakw_index_capital_hhsize.csv", dtype={"househ
 cap["capital"] = cap.capital_raw.str.split(",").str[0].str.strip()
 cap["state"] = cap.capital_raw.str.split(",").str[-1].str.strip().map(std_state)
 save(cap.drop(columns="capital_raw"), "fact_cost_of_living_capital_index")
-hp = pd.read_csv(f"{RAW}/hh_expenditure_parlimen.csv"); hp["year"] = hp.date.str[:4].astype(int)
+hp = pd.read_csv(find_raw("hh_expenditure_parlimen.csv")); hp["year"] = hp.date.str[:4].astype(int)
 save(hp.drop(columns="date").assign(state_code=lambda x: x.state.map(sc), measure="Mean monthly household consumption expenditure (actual spending, all household sizes)"),
      "fact_household_expenditure_parlimen")
 

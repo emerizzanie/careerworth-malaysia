@@ -1,6 +1,6 @@
 """Split each PDF into per-page layout text so every extracted table can cite its PDF page."""
 import subprocess, sys, os, json
-RAW = "/mnt/user-data/uploads/Datathon Innovation"
+from common import find_raw
 docs = {
  "col2024": "COST OF LIVING INDICATORS.pdf",
  "col2023": "INDIKATOR KOS SARA HIDUP.pdf",
@@ -10,7 +10,7 @@ docs = {
  "mycol": "MyMahir-Malaysia-Critical-Occupations-List-MyCOL20242025-1773385490.pdf",
 }
 for key, fn in docs.items():
-    path = os.path.join(RAW, fn)
+    path = find_raw(fn)
     n = int([l for l in subprocess.run(["pdfinfo", path], capture_output=True, text=True).stdout.splitlines() if l.startswith("Pages")][0].split()[-1])
     os.makedirs(f"pages/{key}", exist_ok=True)
     out = subprocess.run(["pdftotext", "-layout", path, "-"], capture_output=True, text=True).stdout

@@ -1,24 +1,27 @@
 # CareerWorth Malaysia
 
-**What will a fresh graduate actually have left after living costs, by field of study and state?**
+**After a fresh graduate in Malaysia pays deductions and living costs, how much money is left, by field of study, qualification and state?**
 
-CareerWorth Malaysia combines official graduate salary, employment and cost-of-living data (DOSM, MOHE, TalentCorp) to estimate each fresh graduate's take-home pay and **remaining income** after the DOSM decent-living cost (PAKW). Results are broken down by field of study, qualification and state.
+CareerWorth Malaysia combines official graduate salary, employment, job-demand and cost-of-living data from **DOSM, MOHE and TalentCorp**. For each fresh graduate scenario it estimates take-home pay and **remaining income** after the DOSM decent-living cost (PAKW).
 
-Project for the **MDIT Datathon 2026** · Submission deadline: **29 Nov 2026**
+MDIT Datathon 2026 · SDG 4 (Quality Education) + SDG 8 (Decent Work) · Submission deadline: **29 Nov 2026** · Data version **v1.2** (22 Nov 2026)
 
 ---
 
-## Start here
+## 👉 New to this repo? Read [`documentation/00_START_HERE.md`](documentation/00_START_HERE.md) first
+
+It explains the project, which file to open, and the rules for labelling estimates, all in simple words. You can paste it into ChatGPT or Claude as context.
+
+## Which file do I need?
 
 | If you are… | Open first | Then |
 |---|---|---|
-| **Dashboard** | `03_outputs/master_dataset.csv` (464 rows, ready to chart) | `03_outputs/master_district_cost_of_living.csv` for the district map; `03_outputs/star_schema/` for extra pages |
-| **Analysis & Methodology** | `documentation/data_methodology.md` | `03_outputs/star_schema/` (all fact tables), `02_processed/validation/` |
-| **Everyone** | `03_outputs/data_dictionary.xlsx` (every column, unit and value type) | `03_outputs/source_reference.xlsx` (for the report's References) |
+| **Dashboard** | `03_outputs/master_dataset.csv` (464 rows, ready to chart) | `03_outputs/master_district_cost_of_living.csv` (district map), `03_outputs/star_schema/` (extra pages) |
+| **Analysis & Methodology** | `documentation/data_methodology.md` | `03_outputs/star_schema/`, `02_processed/validation/` |
+| **Everyone** | `03_outputs/data_dictionary.xlsx` (every column, unit, OFFICIAL vs ESTIMATE) | `03_outputs/source_reference.xlsx` (sources S01–S15 for the report) |
+| **What changed?** | `documentation/changelog.md` | |
 
-> **Golden rule:** any column starting with `est_` is our **estimate**. Label it on every chart: *"Estimated from MOHE SKPG 2024 and DOSM data"*.
-
-Full handover notes: [`documentation/handover_report.md`](documentation/handover_report.md)
+> **Golden rules:** (1) Any column starting with `est_` is **our estimate**. Label it on every chart: *"Estimated from MOHE SKPG 2024 and DOSM data"*. (2) Job ads are **online job ads, not vacancies**, and are **national only**.
 
 ---
 
@@ -26,34 +29,38 @@ Full handover notes: [`documentation/handover_report.md`](documentation/handover
 
 ```
 careerworth-malaysia/
-├── 01_raw/            Small source CSV/XLSX files + DATA_SOURCES.md (links to the PDF reports)
+├── 01_raw/                    Original downloads, never edited (small CSV/XLSX only - PDFs are too big for GitHub)
+│   ├── DATA_SOURCES.md        Every source file, its role, and where to download it
+│   ├── dosm/
+│   │   ├── cost_of_living/        PAKW (decent-living cost), household spending
+│   │   ├── graduates_statistics/  (PDF only - not in GitHub)
+│   │   ├── salaries_and_wages/    OpenDOSM wages_*.csv, Salaries & Wages Survey 2025 tables
+│   │   ├── labour_force/          Skills-related underemployment (lfs_qtr_sru_*.csv)
+│   │   └── job_market_insights/   Online job ads, 10 quarterly editions (2024 Q2 – 2026 Q3)
+│   ├── mohe/                  (PDF only) Graduate Tracer Study 2024, Higher Education Statistics 2024
+│   ├── talentcorp/            (PDF only) MyCOL 2024/2025 critical occupations
+│   └── competition/           (PDF only) Competition briefing
 ├── 02_processed/
-│   ├── dosm/          Tables extracted from DOSM publications
-│   ├── mohe/          Tables extracted from MOHE SKPG 2024 / SPT 2024
-│   ├── talentcorp/    MyCOL 2024/2025 tables
-│   ├── mappings/      Dimension tables and crosswalks
-│   ├── cleaned/       Cleaned fact tables
-│   └── validation/    Data quality and cross-source checks
-├── 03_outputs/
-│   ├── master_dataset.csv / .parquet     Main table: field × qualification × state
-│   ├── master_district_cost_of_living.csv
-│   ├── data_dictionary.xlsx, source_reference.xlsx
-│   └── star_schema/   Dimension + fact tables for the dashboard
-├── documentation/     Methodology, data inventory, cleaning log, quality report, gap analysis, handover
-├── scripts/           Data pipeline (extract → clean → star schema → master → validate)
-├── notebooks/         Analysis work (clustering, recommendation score, …)
-└── dashboard/         Dashboard files
+│   ├── dosm/ mohe/ talentcorp/    Tables extracted from each source (name = publisher_publication_table_content)
+│   ├── cleaned/               Cleaned fact tables
+│   ├── mappings/              Dimension tables and crosswalks (state, field, occupation, industry)
+│   └── validation/            Data quality and cross-source checks (all PASS)
+├── 03_outputs/                ★ Final files: master dataset, district table, star schema, data dictionary, source list
+├── documentation/             START HERE guide, methodology, inventory, cleaning log, quality report, gap analysis, changelog
+├── scripts/                   Python pipeline (extract → clean → star schema → master → validate)
+├── notebooks/                 Analysis work (one notebook per person/task)
+└── dashboard/                 Dashboard files
 ```
 
 ## Data sources
 
 | Source | Data used |
 |---|---|
-| **DOSM / OpenDOSM** | Salaries & Wages Survey 2025, Graduates Statistics 2024, Cost of Living Indicators 2024 (PAKW), Job Market Insights Q1 2026, wages by state/education/occupation, skills-related underemployment |
-| **MOHE** | Laporan SKPG 2024 (graduate tracer study), Statistik Pendidikan Tinggi 2024 – Bab 7 |
-| **TalentCorp** | Malaysia Critical Occupations List (MyCOL) 2024/2025 |
+| **DOSM / OpenDOSM** | Cost of Living Indicators 2024 (PAKW), Graduates Statistics 2024, Salaries & Wages Survey 2025, wages by state/education/occupation, skills-related underemployment, **Big Data Analytics: Job Market Insights** (online job ads, 2019 Q3 – 2026 Q3) |
+| **MOHE** | Laporan SKPG 2024 (Graduate Tracer Study), Statistik Pendidikan Tinggi 2024 – Bab 7 |
+| **TalentCorp** | Malaysia Critical Occupations List (MyCOL) 2024/2025, including skills per occupation |
 
-The original PDF reports are not stored in this repo (too large). See [`01_raw/DATA_SOURCES.md`](01_raw/DATA_SOURCES.md) for download links.
+The original PDF reports are not stored here. See [`01_raw/DATA_SOURCES.md`](01_raw/DATA_SOURCES.md) for download links.
 
 ---
 
@@ -72,17 +79,13 @@ Quick check in Python:
 ```python
 import pandas as pd
 df = pd.read_csv("03_outputs/master_dataset.csv")
-print(df.shape)
+print(df.shape)          # (464, 53)
 df.head()
 ```
 
 ### Re-running the pipeline (only needed by Data Engineering)
-
-All outputs in `02_processed/` and `03_outputs/` are already built, so **you don't need to run the scripts to use the data**.
-
-To rebuild from scratch, see [`scripts/README.md`](scripts/README.md) for the run order. Before running:
-- Download the source PDFs into a local folder (links in `01_raw/DATA_SOURCES.md`) and install `pdftotext` (poppler).
-- Update the path constants at the top of each script (`RAW`, `OUT`, `EXT`, `FIN`) and the `CW_PAGES` environment variable in `common.py`. They still point to the original build environment.
+You **don't** need to run the scripts to use the data. Everything in `02_processed/` and `03_outputs/` is already built.
+To rebuild, follow [`scripts/README.md`](scripts/README.md). Short version: download the PDFs into `01_raw/`, install poppler (`pdftotext`), set `CW_RAW` to your `01_raw` folder, then run the scripts in the listed order.
 
 ---
 

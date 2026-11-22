@@ -76,7 +76,7 @@ D = {  # column -> (description, unit, value type)
  "wages_median_real_rm_2010":("Real median salary at 2010 prices (state CPI)","RM/month 2010 prices","OFFICIAL"),
  "wages_mean_real_rm_2010":("Real mean salary at 2010 prices","RM/month 2010 prices","OFFICIAL"),
  "sru_rate_pct":("Skills-related underemployment rate","%","OFFICIAL"),"sru_persons_thousand":("Persons in skills-related underemployment","'000 persons","OFFICIAL"),
- "job_ads":("Number of online job offerings advertised (DOSM Big Data Analytics)","count","OFFICIAL"),
+ "job_ads":("Number of online job ads collected by DOSM from job portals (big data). NOT the official number of vacancies","count","OFFICIAL (DOSM experimental big-data statistic)"),
  "pakw_rm":("PAKW, mean monthly decent-living expenditure","RM/month","OFFICIAL"),"pakw_index":("PAKW index, W.P. Kuala Lumpur = 100","index","OFFICIAL"),
  "household_size":("Household size (persons); '6+' = six or more","category","key"),"strata":("total / urban / rural","category","key"),
  "employment_rate_pct":("Graduate employment rate (employed / labour force)","%","OFFICIAL"),
@@ -121,6 +121,38 @@ D.update({
  "population_nominal":("Population of nominal salary series","text","metadata"),"population_real":("Population of real salary series","text","metadata"),
  "series_break_note":("Note on the 2020 Census re-benchmarking","text","quality flag"),"basis":("Rule used for the indicative mapping","text","metadata"),
 })
+D.update({
+ "value_as_published":("The cell exactly as printed in the DOSM workbook (e.g. '-' or 0) before cleaning","text","traceability"),
+ "qualification_link":("Matching value of master_dataset.qualification (only exact level matches: Bachelor, Diploma, Certificate)","category","mapping"),
+ "series_segment":("Which DOSM coverage the figure belongs to. Totals roughly double from 2025 Q3 - do not compare levels across segments","category","quality flag"),
+ "source_edition":("DOSM quarterly edition the value was taken from (newest edition that contains it)","YYYYQn","traceability"),
+ "source_file":("Original file name in 01_raw","text","traceability"),"table_title":("Table title as printed in the source workbook","text","traceability"),
+ "measure":("What the number measures","text","metadata"),"period":("Reference quarter","YYYYQn","key"),
+ "national_total_same_edition_infographic":("National total of online job ads printed on the same infographic","count","OFFICIAL"),
+ "pct_of_national_total":("State ads as % of national total (shows how much of the total has a state)","%","derived from official"),
+ "coverage_note":("What the table does NOT cover","text","quality flag"),
+})
+D.update({
+ "report_no":("Order of the occupation report in MyCOL (same order as Table 7)","count","traceability"),
+ "source_pdf_page":("PDF page of the occupation report","page","traceability"),
+ "job_titles_nominated":("Job titles employers nominated for this occupation","text","OFFICIAL (MyCOL)"),
+ "experience_level_main":("Experience level most vacancies are at (entry / mid / senior)","text","OFFICIAL (MyCOL)"),
+ "experience_years":("Years of experience equivalent to that level","text","OFFICIAL (MyCOL)"),
+ "minimum_qualification":("Minimum qualification required for most vacancies","text","OFFICIAL (MyCOL)"),
+ "preferred_study_background":("Study backgrounds employers give priority to (ISCED-F field names)","text","OFFICIAL (MyCOL)"),
+ "top_basic_skills":("Top 3 basic skills needed","text","OFFICIAL (MyCOL)"),"top_specific_skills":("Top 3 specific skills needed","text","OFFICIAL (MyCOL)"),
+ "top_technology_tools":("Top technology tools nominated","text","OFFICIAL (MyCOL)"),
+ "automation_outlook":("Whether most firms expect to automate the occupation's tasks next year","text","OFFICIAL (MyCOL)"),
+ "hard_to_fill_vs_last_year":("Harder / neither more nor less hard to fill than a year ago","text","OFFICIAL (MyCOL)"),
+ "average_time_to_fill":("Average time to fill a vacancy","text","OFFICIAL (MyCOL)"),
+ "hard_to_fill_reasons":("Main reasons the occupation is hard to fill","text","OFFICIAL (MyCOL)"),
+ "employer_responses":("What firms plan to do about it","text","OFFICIAL (MyCOL)"),
+ "report_format":("Employer survey template, or stakeholder narrative (5 reports: no structured fields)","category","metadata"),
+ "report_text":("Full text of the occupation report (for search / NLP)","text","OFFICIAL (MyCOL)"),
+ "mapping_basis":("EMPLOYER-REPORTED (MyCOL survey) or INDICATIVE (team judgement) where no survey data","category","metadata"),
+ "mycol_mapping_basis":("How MyCOL occupations were linked to fields of study","text","metadata"),
+ "mention_order":("Order in which the field appears in the employer-reported background (1 = first)","count","OFFICIAL (MyCOL)"),
+})
 TABLE_INFO = {
  "master_dataset":("Dashboard master: fresh-graduate career & affordability scenarios (field x qualification x state)","03_outputs/master_dataset.csv / .parquet"),
  "master_district_cost_of_living":("District-level decent-living cost (PAKW) for map drill-down","03_outputs/master_district_cost_of_living.csv"),
@@ -154,11 +186,14 @@ TABLES = pd.DataFrame([
  ("fact_graduate_salary_all_ages","fact","source_table+group+category+year","DOSM graduate salaries by age, certificate, skill, state 2020-2024",""),
  ("fact_underemployment_quarterly","fact","dimension+category+year+quarter","LFS skills-related underemployment 2017-2026Q3",""),
  ("fact_graduate_underemployment_annual","fact","qualification+age_group+year","DOSM graduate skill-related underemployment 2020-2024",""),
- ("fact_job_ads_online","fact","dimension+category+period","DOSM online job ads 2019Q3-2026Q1 by industry and occupation",""),
+ ("fact_job_ads_online","fact","dimension+category+period","DOSM online job ads (national): by industry & occupation 2019Q3-2026Q3 (quarterly + monthly to Jun 2026 + annual); by education level, job level, job type 2020Q1-2026Q3","v1.2 - rebuilt from 10 DOSM editions; NOT official vacancies; series break at 2025Q3"),
+ ("fact_job_ads_top5_states_2024q1","fact","state+period","Online job ads for the top-5 states only, Q4 2023 and Q1 2024 (DOSM infographic)","v1.2 - partial: the only state job-ads figures DOSM published; covers 18-36% of ads"),
  ("fact_critical_occupation_by_region","fact","masco_4d+mycol_region","MyCOL regional critical occupations",""),
  ("fact_cost_of_living_state","fact","state+household_size+strata","PAKW RM by state x household size x strata",""),
  ("fact_cost_of_living_district","fact","district","Same content as master_district_cost_of_living",""),
- ("map_mycol_occupation_to_field_INDICATIVE","mapping","masco_4d+field_code","Indicative occupation->field crosswalk (team judgement)","Use with caveat"),
+ ("map_mycol_occupation_to_field_INDICATIVE","mapping","masco_4d+field_code","Indicative occupation->field crosswalk (team judgement)","Superseded by BEST - kept for transparency"),
+ ("map_mycol_occupation_to_field_BEST","mapping","masco_4d+field_code","Occupation->field link: employer-reported (61 occ.), indicative fallback (9 occ.)","v1.1 - use this one"),
+ ("fact_occupation_skills_mycol","fact","masco_4d","Skills, tools, qualification, experience, hard-to-fill reasons for 66 MyCOL occupations","v1.1 - new"),
 ], columns=["table","type","primary_key","content","note"])
 with pd.ExcelWriter(f"{OUT}/data_dictionary.xlsx") as xw:
     TABLES.to_excel(xw, "tables", index=False); dd.to_excel(xw, "columns", index=False)
@@ -174,13 +209,18 @@ SRC = pd.DataFrame([
  ("S05","MOHE","Laporan Kajian Pengesanan Graduan (SKPG) 2024","Laporan SKPG Tahun 2024.pdf","Aug 2025","2024","Jadual 4f, 4k, 4o, 4s","pp.80-93","Fresh-graduate outcomes & income by field"),
  ("S06","MOHE","Statistik Pendidikan Tinggi 2024, Bab 7 Kajian Pengesanan Graduan","Statistik Pendidikan Tinggi 2024.pdf","Jun 2025","2024","Tables 7.4, 7.5","pp.5, 7","Graduate employment by field and state of residence"),
  ("S07","TalentCorp","MyMahir Malaysia Critical Occupations List (MyCOL) 2024/2025","MyMahir-Malaysia-Critical-Occupations-List-MyCOL20242025-1773385490.pdf","2025","2024/2025","Tables 7-10; regional definitions","PDF pp.24-26, 44-47 (report pp.85-92)","Critical occupations national & regional"),
- ("S08","DOSM","Big Data Analytics: Job Market Insights Q1 2026 - data tables","Data JMI Q1 2026.xlsx","Jun 2026","2019Q3-2026Q1","Tables 1-2","sheet e2-Summary Table BI","Online job ads by industry & occupation"),
+ ("S08","DOSM","Big Data Analytics: Job Market Insights (JMI) & My Job Profile - quarterly data tables, 10 editions 2024 Q2 to 2026 Q3","dosm/job_market_insights/Data JMI Q3 2026.xlsx (newest) + 9 earlier editions (see source_file column)","2024-2026","2019Q3-2026Q3","Tables 1-5 (industry, occupation, job level, job type, education level)","sheet e2-Summary Table BI","Online job ads (national)"),
+ ("S15","DOSM","Job Market Insights & My Job Profile infographic, First Quarter 2024","dosm/job_market_insights/Job Market Insight.pdf","2024","2023Q4-2024Q1","Top 5 job vacancies by state","p.1","Only published state figures for online job ads (top 5 states)"),
  ("S09","DOSM","Job Offerings Advertised Online in Malaysia Q1 2026 - media statement","JOB OFFERINGS ADVERTISED ONLINE IN MALAYSIA.pdf","25 Jun 2026","2026Q1","text","pp.1-2","Top detailed occupations (context only)"),
  ("S10","DOSM","Salaries & Wages Survey Report 2025 - publication tables","Salaries and Wages Survey Publication Table 2025.xlsx","2026","2010-2025","A5, E1, E2","sheets","Salary by certificate; precision (RSE)"),
- ("S11","DOSM / OpenDOSM","wages_state, wages_occupation, wages_education, wages_real_state, Annual Salaries & Wages by Sector & Sex","*.csv","2026","2010-2025","OpenDOSM data catalogue","-","Salary time series"),
- ("S12","DOSM / OpenDOSM","lfs_qtr_sru_age, lfs_qtr_sru_sex","*.csv","Nov 2026","2017Q1-2026Q3","OpenDOSM data catalogue","-","Skills-related underemployment"),
+ ("S11","DOSM / OpenDOSM","wages_state, wages_occupation, wages_education, wages_real_state, Annual Salaries & Wages by Sector & Sex","dosm/salaries_and_wages/*.csv","2026","2010-2025","OpenDOSM data catalogue","-","Salary time series"),
+ ("S12","DOSM / OpenDOSM","lfs_qtr_sru_age, lfs_qtr_sru_sex","dosm/labour_force/*.csv","Nov 2026","2017Q1-2026Q3","OpenDOSM data catalogue","-","Skills-related underemployment"),
  ("S13","DOSM / OpenDOSM","hh_expenditure_parlimen","hh_expenditure_parlimen.csv","Dec 2025","2019, 2022, 2024","OpenDOSM data catalogue","-","Support / validation"),
  ("S14","KWSP / PERKESO / LHDN","Statutory deduction rules: EPF 11%; SOCSO 0.5% & EIS 0.2% (RM6,000 ceiling since 1 Oct 2024); LINDUNG 24 Jam 0.75% (from 1 Jun 2026, voluntary for locals from Jul 2026); YA2025 resident tax bands","web (kwsp.gov.my, perkeso.gov.my, hasil.gov.my; verified Nov 2026)","2024-2026","current","-","-","Take-home pay calculation"),
 ], columns=["source_id","publisher","title","file_in_01_raw","published","reference_period","tables_used","pages","used_for"])
+# show where each file now lives inside 01_raw/ (layout in scripts/raw_layout.csv)
+_lay = pd.read_csv(os.path.join(os.path.dirname(os.path.abspath(__file__)), "raw_layout.csv"))
+_lay = dict(zip(_lay.file_name, _lay.raw_subfolder))
+SRC["file_in_01_raw"] = SRC.file_in_01_raw.map(lambda f: f"{_lay[f]}/{f}" if f in _lay else f)
 SRC.to_excel(f"{OUT}/source_reference.xlsx", index=False)
 print("dictionary rows:", len(dd), "| undocumented columns:", list(undoc))

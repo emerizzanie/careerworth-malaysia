@@ -1,10 +1,17 @@
 # --- Large source documents (download links in 01_raw/DATA_SOURCES.md) ---
+# Laporan SKPG Tahun 2024.pdf alone is 193 MB (GitHub limit: 100 MB per file)
 *.pdf
 
-# --- Handover copies (duplicates of 03_outputs + documentation) ---
+# --- Old hand-over copies / archives ---
 Pass/
 Pass.zip
 *.zip
+_to_delete/
+
+# --- Pipeline work folders (rebuilt by scripts) ---
+pages/
+out/
+documentation/organize_log.txt
 
 # --- Python ---
 __pycache__/

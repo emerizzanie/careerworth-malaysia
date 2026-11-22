@@ -1,6 +1,6 @@
 # CareerWorth Malaysia – Data Handover
 
-**From:** Data Engineering · **To:** Analysis & Methodology, Dashboard · **Date:** 20 Nov 2026
+**From:** Data Engineering · **To:** Analysis & Methodology, Dashboard · **Date:** 20 Nov 2026 · **Updated:** 22 Nov 2026 (v1.2 – see `changelog.md`)
 **Status:** all essential data is ready. Submission deadline: 29 Nov 2026.
 
 ---
@@ -27,7 +27,9 @@
 | `fact_salary_by_state`, `_by_occupation`, `_by_education` | 2010–2025 | Salary trend lines (all workers) |
 | `fact_graduate_salary_all_ages` | 2020–2024 | Graduate salary by state / age / skill level (career progression) |
 | `fact_underemployment_quarterly`, `fact_graduate_underemployment_annual` | 2017–2026 / 2020–2024 | Skills-related underemployment trends (youth ≤ 24: 66.0% in 2024) |
-| `fact_job_ads_online` | 2019Q3–2026Q1, national | Demand trend by occupation group & industry |
+| `fact_job_ads_online` | 2019Q3–2026Q3, national | Demand trend by occupation group & industry; **NEW:** by education level, job level, job type (filter `series_segment` = expanded coverage for shares) |
+| `fact_job_ads_top5_states_2024q1` | 5 states, Q4 2023 & Q1 2024 | Only if you need a state example – partial (top 5 only) |
+| `fact_occupation_skills_mycol` | 66 occupations | Skills, tools and preferred study background per critical occupation |
 | `dim_occupation_4d_mycol` + `fact_critical_occupation_by_region` | 70 occupations, 6 regions | Critical-occupations list & regional heat table |
 | `fact_cost_of_living_state` | state × household size × urban/rural | PAKW comparisons, household-size slider |
 
@@ -58,12 +60,12 @@
 ## 5. Suggested for the Analysis teammate
 1. **Clustering (K-Means)** on `fact_graduate_outcomes_by_field` plus the median `est_remaining_income_rm` per field → "career-outcome profiles" (e.g. *high pay–low mismatch*: ICT, Health; *low pay–high mismatch*: Services, Agriculture).
 2. **Recommendation score** per field × state. Suggested weights for the team to decide and justify: remaining income, employment rate, (100 − mismatch), MyCOL regional demand. Do a sensitivity test on the weights.
-3. **Trend/forecast** of skills-related underemployment (quarterly 2017–2026) and job ads by occupation (monthly 2019–2026). Simple models (ETS/ARIMA) are enough; report MAE on a hold-out.
+3. **Trend/forecast** of skills-related underemployment (quarterly 2017–2026) and job ads by occupation (use 2025 Q3 onwards, or model the break explicitly). Simple models (ETS/ARIMA) are enough; report MAE on a hold-out.
 4. **Insight to test and present:** the decent-living gap for diploma holders (below PAKW in 7–8 of 16 states) and how it changes with household size (2–4 persons, district table).
 5. **Evaluation metrics** to report: salary-estimate validation (+8% vs DOSM ≤ 24 median), cross-source checks, and sensitivity (with vs without state factor; with vs without LINDUNG 24).
 
 ## 6. Suggested for the Dashboard teammate
-- **Page 1 · Overview:** KPI cards (graduates 5.98 mil; youth underemployment 66.0%; online job ads Q1 2026 626,861), underemployment trend, job-ads trend.
+- **Page 1 · Overview:** KPI cards (graduates 5.98 mil; youth underemployment 66.0%; online job ads Q3 2026 654,655), underemployment trend, job-ads trend (mark the 2025 Q3 coverage break on the chart).
 - **Page 2 · My career:** pick field + qualification → employment rate, occupation mix (stacked bar), salary histogram (income bands), MyCOL occupations to explore.
 - **Page 3 · Where should I work?** Malaysia map coloured by `est_remaining_income_rm`, a toggle for the state salary adjustment, and a waterfall chart (gross → deductions → take-home → PAKW → remaining).
 - **Page 4 · District drill-down:** PAKW by district, household-size slider.
@@ -73,10 +75,10 @@
 1. Salary by state is **modelled**. MOHE does not publish income by state.
 2. In 7 states the state factor reflects workforce composition (public sector), so use the national-salary column as a sanity check.
 3. PAKW assumes a single person living alone. It's a decent-living standard, not a poverty line.
-4. Job ads have no state breakdown. Regional demand comes from MyCOL (6 regions; Labuan not covered).
-5. The MyCOL → field mapping is indicative, based on team judgement.
+4. Job ads are **online ads, not vacancies**, national only (checked in all 10 DOSM editions), with a coverage break in 2025 Q3. Regional demand comes from MyCOL (6 regions; Labuan not covered).
+5. The MyCOL → field mapping is employer-reported for 61 occupations and team judgement for 9 (`mycol_mapping_basis`).
 6. Salary quantiles are interpolated from RM500 to RM1,000 bands (precision about ±RM250).
 7. Deductions follow Nov 2026 rules. The Budget 2027 relief change is not applied.
 
 ## 8. Source citation format for the report
-Example: *Department of Statistics Malaysia. (2025). Cost of Living Indicators, Malaysia, 2024. DOSM.* The full list is in `source_reference.xlsx` (S01–S14).
+Example: *Department of Statistics Malaysia. (2025). Cost of Living Indicators, Malaysia, 2024. DOSM.* The full list is in `source_reference.xlsx` (S01–S15).

@@ -29,7 +29,10 @@ c1 = col[(col.household_size=="1")].pivot_table(index="state", columns="strata",
 emp_state = rd("fact_graduate_employment_by_state")[["state","employment_rate_pct"]].rename(columns={"employment_rate_pct":"state_graduate_employment_rate_pct"})
 
 # --- demand: MyCOL critical occupations linked to field (indicative crosswalk)
-cw = pd.read_csv(f"{MAP}/map_mycol_occupation_to_field_INDICATIVE.csv", dtype={"masco_4d": str, "field_code": str})
+import os as _os
+_best = f"{MAP}/map_mycol_occupation_to_field_BEST.csv"
+cw = pd.read_csv(_best if _os.path.exists(_best) else f"{MAP}/map_mycol_occupation_to_field_INDICATIVE.csv", dtype={"masco_4d": str, "field_code": str})
+cw = cw.rename(columns={"occupation": "occupation_name_en"})
 dim4 = pd.read_csv(f"{MAP}/dim_occupation_4d_mycol.csv", dtype={"masco_4d": str})
 reg = rd("fact_critical_occupation_by_region", dtype={"masco_4d": str})
 nat = cw[cw.masco_4d.isin(dim4[dim4.in_mycol_national_2024_25].masco_4d)]
@@ -85,6 +88,7 @@ COMPOSITION = set(fac[fac.graduate_vs_all_worker_factor_gap > 0.10].state)
 m["state_factor_caveat"] = np.where(m.state.isin(COMPOSITION),
     "Graduate pay here is close to/above national mainly because of workforce composition (e.g. public-sector share), not higher private-sector offers - compare with the national-salary column",
     None)
+m["mycol_mapping_basis"] = "Employer-reported study background (MyCOL survey); indicative team mapping only where no survey data"
 m["reference_year"] = 2024
 m["deduction_rules_as_at"] = "Nov 2026 (EPF 11%, SOCSO 0.5%, EIS 0.2%, LINDUNG 24 Jam 0.75% optional, LHDN YA2025 bands)"
 m["estimate_flag"] = "ESTIMATE - salary, deductions and remaining income are modelled, not official statistics"

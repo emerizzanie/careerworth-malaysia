@@ -13,7 +13,9 @@ fact_graduate_outcomes_by_field,12,23,0,0,field_code,0,
 fact_graduate_salary_all_ages,440,11,540,0,"source_table,group,category_en,year",0,state blank for non-state breakdowns
 fact_graduate_underemployment_annual,75,7,0,0,"qualification,age_group,year",0,
 fact_household_expenditure_parlimen,666,6,0,0,"parlimen,year",0,
-fact_job_ads_online,3833,13,8936,0,"dimension,category,period_type,year,quarter,month",0,quarter/month blank for annual rows; mapping codes blank for the other dimension; note blank when no caveat
+fact_job_ads_online,4936,19,16828,0,"dimension,category,period_type,year,quarter,month",0,quarter/month blank for annual rows; mapping codes blank for other dimensions; job_ads blank where source shows '-' or a category was not yet published; note blank when no caveat
+fact_job_ads_top5_states_2024q1,10,8,0,0,"state,period",0,
+fact_occupation_skills_mycol,66,20,106,0,(full row),0,
 fact_salary_by_certificate,80,7,0,0,"certificate_ms,year",0,
 fact_salary_by_education,240,7,0,0,"education,sex,year",0,
 fact_salary_by_occupation,480,8,0,0,"occupation,sex,year",0,

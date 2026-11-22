@@ -114,6 +114,13 @@ The bands are a presentation choice by the team, not an official threshold.
 - **`field_mismatch_proxy_pct`** = % of a field's employed fresh graduates working in semi-skilled or low-skilled occupations (MASCO 4–9). It comes from MOHE Jadual 4k and uses DOSM's skill categories (skilled = MASCO 1–3), which is the same logic DOSM uses for skills-related underemployment. *Caveat:* it covers all qualification levels together, so fields with many diploma or certificate graduates (Services, Agriculture) score higher.
 - **MyCOL demand link:** each of the 70 MyCOL occupations is mapped to its most relevant field(s) by MASCO sub-major group rules plus 22 documented 4-digit overrides (`map_mycol_occupation_to_field_INDICATIVE.csv`). **This is team judgement, not an official crosswalk.** Use it only for "occupations to explore". No official field-to-occupation crosswalk exists in Malaysia. The *observed* link is MOHE Jadual 4k, which the dashboard should show alongside it.
 
+## 8b. Job demand from online job ads (v1.2)
+- Source: DOSM *Big Data Analytics: Job Market Insights*, 10 quarterly editions (2024 Q2 to 2026 Q3). For each cell we use the newest edition.
+- Grain: **national only**, quarterly (2019 Q3 to 2026 Q3), monthly to June 2026 (industry and occupation only).
+- Breakdowns: industry (MSIC section), occupation (MASCO major group), and from the newest edition **education level, job level and job type**.
+- Use it for **trends and shares within one coverage segment**. A coverage change in 2025 Q3 roughly doubled the totals.
+- Not used in the master dataset. It's context for the "demand" story only. It is never a vacancy count and never per state.
+
 ## 9. What the dashboard may and may not claim
 
 | ✅ Can say | ❌ Must not say |

@@ -25,11 +25,12 @@
 | State ↔ MyCOL region | `mycol_region` | MyCOL defines the regions in its text (Northern: Perlis, Kedah, Penang, Perak; Central: Selangor, KL, Putrajaya, N. Sembilan, Melaka; Eastern: Kelantan, Terengganu, Pahang; Southern: Johor; Sabah; Sarawak) | ✅; **Labuan not assigned** → left blank |
 | MyCOL 4-digit ↔ DOSM / MOHE occupation group | first digit of MASCO-2013 code | Both use MASCO-2013 | ✅ exact |
 | MOHE occupation groups ↔ DOSM groups | `masco_major` | MOHE uses the same 9 groups + armed forces | ✅ exact (armed forces has no DOSM skill level) |
+| JMI education level ↔ master `qualification` | `qualification_link` (Bachelor, Diploma, Certificate only) | exact level match | ✅ other levels deliberately not linked |
 | JMI industries ↔ SKPG / SWS sectors | MSIC section → 5 broad sectors | DOSM convention | ✅ (D & E counted in services) |
 | **Field of study ↔ occupation** | none | **No official crosswalk** | Observed link = MOHE Jadual 4k (distribution). Indicative link = team crosswalk, flagged |
 | **Field of study ↔ state (salary)** | none | **Not published** | Estimation: field salary × graduate state factor (methodology §4) |
 | Fresh vs all-age graduate salary | – | Different populations | Not joined; used only as a ratio (state factor) |
-| Years | `year` | 2024 common to all core sources | ✅; SWS 2025 / JMI 2026 used as trend only |
+| Years | `year` | 2024 common to all core sources | ✅; SWS 2025 / JMI 2019–2026 used as trend only |
 
 ## 3. Relationships that were *rejected* (similar labels, different meaning)
 
@@ -43,6 +44,6 @@
 
 ## 4. Limitations from integration
 1. Location-specific salary is modelled, not observed (see methodology).
-2. Job ads have no state or regional breakdown; regional demand comes from MyCOL only.
+2. Job ads have no state or regional breakdown (checked in all 10 editions); regional demand comes from MyCOL only. The only state figures are a top-5 list for Q1 2024 (partial).
 3. The MyCOL → field crosswalk is indicative.
 4. The mismatch proxy combines degree, diploma and certificate graduates.

@@ -17,6 +17,7 @@ KEYS = {
  "fact_graduate_underemployment_annual":["qualification","age_group","year"],
  "fact_employed_graduates_by_occupation":["sex","category","year"],
  "fact_job_ads_online":["dimension","category","period_type","year","quarter","month"],
+ "fact_job_ads_top5_states_2024q1":["state","period"],
  "fact_critical_occupation_by_region":["masco_4d","mycol_region"], "dim_occupation_4d_mycol":["masco_4d"],
  "fact_cost_of_living_state":["state","household_size","strata"], "fact_cost_of_living_district":["state","district"],
  "fact_cost_of_living_capital_index":["capital","household_size"], "fact_household_expenditure_parlimen":["parlimen","year"],
@@ -27,7 +28,7 @@ EXPECTED_NA = {  # structural missing values that are correct, not errors
  "fact_cost_of_living_district":"urban/rural split n.a. where a district has no urban or no rural households",
  "fact_salary_by_state":"real salary only published for sex='both'; population_real blank for male/female rows",
  "fact_graduate_salary_all_ages":"state blank for non-state breakdowns",
- "fact_job_ads_online":"quarter/month blank for annual rows; mapping codes blank for the other dimension; note blank when no caveat",
+ "fact_job_ads_online":"quarter/month blank for annual rows; mapping codes blank for other dimensions; job_ads blank where source shows '-' or a category was not yet published; note blank when no caveat",
  "fact_graduate_occupation_by_field":"none",
  "fact_employed_graduates_by_occupation":"masco_major blank on total and skill-level subtotal rows",
  "fact_graduate_employment_by_state":"state_code blank for 'Abroad' row",
@@ -79,16 +80,27 @@ chk("SKPG occupation-table respondents vs SPT employed (same survey)", float(occ
 e6 = rd("fact_employed_graduates_by_occupation", dtype={"masco_major": str}); e24 = e6[(e6.year==2024) & (e6.sex=="Total")]
 chk("DOSM employed graduates 2024: sum of 9 occupation groups vs total", float(e24[e24.level=="occupation"].employed_graduates_thousand.sum()),
     float(e24[e24.level=="total"].employed_graduates_thousand.iloc[0]), 0.5, "'000 persons; rounding")
-# 6 JMI sums
+# 6 JMI sums (online job ads)
 jm = rd("fact_job_ads_online", dtype={"masco_major": str})
+qd = jm[jm.period_type=="quarterly"]
+worst = 0.0
+for d, g in qd.groupby("dimension"):
+    t = g[g.category=="Total"].set_index(["year","quarter"]).job_ads
+    s_ = g[g.category!="Total"].groupby(["year","quarter"]).job_ads.sum()
+    worst = max(worst, float((s_ - t).dropna().abs().max()))
+chk("Job ads: categories sum to the Total in every quarter (all 5 tables)", worst, 0, 0, "occupation, industry, job level, job type, education level")
 a = jm[(jm.dimension=="occupation_major_group") & (jm.period_type=="annual")]
-chk("Job ads: occupation groups sum to total (all years)", float((a[a.masco_major!="ALL"].groupby("year").job_ads.sum() - a[a.masco_major=="ALL"].set_index("year").job_ads).abs().max()), 0, 0, "")
-qq = jm[(jm.dimension=="occupation_major_group") & (jm.masco_major=="ALL")]
+chk("Job ads: occupation groups sum to annual total (all years)", float((a[a.masco_major!="ALL"].groupby("year").job_ads.sum() - a[a.masco_major=="ALL"].set_index("year").job_ads).abs().max()), 0, 0, "")
+qq = jm[(jm.dimension=="economic_activity") & (jm.category=="Total")]
 qs = qq[qq.period_type=="quarterly"].groupby("year").job_ads.sum(); an = qq[qq.period_type=="annual"].set_index("year").job_ads
-chk("Job ads: quarterly totals sum to annual totals (2020-2025)", float((qs.loc[2020:2025] - an.loc[2020:2025]).abs().max()), 0, 1, "")
+chk("Job ads: quarterly totals sum to annual totals (2021-2025)", float((qs.loc[2021:2025] - an.loc[2021:2025]).abs().max()), 0, 1,
+    "2020 excluded on purpose: the newest edition revised 2020 quarters but not the annual figure (see jmi_edition_revision_check.csv)")
 mo = qq[qq.period_type=="monthly"].groupby(["year","quarter"]).job_ads.sum(); qv = qq[qq.period_type=="quarterly"].set_index(["year","quarter"]).job_ads
-common = mo.index.intersection(qv.index)
-chk("Job ads: monthly totals sum to quarterly totals", float((mo.loc[common] - qv.loc[common]).abs().max()), 0, 1, f"{len(common)} quarters compared")
+common = [i for i in mo.index.intersection(qv.index) if i[0] != 2020]
+chk("Job ads: monthly totals sum to quarterly totals (excl. revised 2020)", float((mo.loc[common] - qv.loc[common]).abs().max()), 0, 1, f"{len(common)} quarters compared")
+t5 = rd("fact_job_ads_top5_states_2024q1")
+chk("Job ads: infographic national total Q1 2024 vs workbook quarterly total", 392054.0,
+    float(qq[(qq.period_type=="quarterly") & (qq.year==2024) & (qq.quarter=="Q1")].job_ads.iloc[0]), 0, "infographic vs Q3 2026 data table")
 # 7 Graduate median 2024 headline
 chk("DOSM graduate median salary 2024 (Table 10n total) vs press-release headline RM4,521",
     float(gs[(gs.source_table=="10n") & (gs.year==2024) & (gs.state=="Malaysia")].salary_rm.iloc[0]), 4521, 0, "")

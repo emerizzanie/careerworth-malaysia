@@ -24,16 +24,32 @@ All raw files in the project top folder are **untouched**. Every step below is r
 |---|---|
 | **States** | One spelling for all sources (`W.P. Kuala Lumpur`, `Pulau Pinang`); MOHE's "Wilayah Persekutuan …" mapped; DOSM two-digit codes added (`00` = Malaysia). MOHE's "Luar Negara" kept as `Abroad` (no code). |
 | **Districts** | 162 DOSM administrative districts; ID = `state_code-sequence`. Perlis and the Federal Territories have no districts in the source. |
-| **Time** | OpenDOSM `date` (YYYY-01-01) → `year`; quarterly dates → `year` + `quarter`; JMI 2026 annual flagged `is_partial_year` (Q1 only); unpublished JMI placeholder zeros (2026 Q2–Q4, "Unclassified") **removed**. |
+| **Time** | OpenDOSM `date` (YYYY-01-01) → `year`; quarterly dates → `year` + `quarter`; JMI annual figure for the current year flagged `is_partial_year`; unpublished JMI placeholder zeros after the newest quarter **removed** (see §4 for the v1.2 job-ads rules). |
 | **Field of study** | MOHE Malay labels → ISCED-F 2013 broad field codes 00–10 (official UNESCO classification); asterisks/footnote marks stripped. |
 | **Occupation** | All sources mapped to MASCO-2013 major group 1–9 (0 = armed forces, MOHE only); MyCOL 4-digit kept with derived major/sub-major. DOSM skill category added (1–3 skilled, 4–8 semi, 9 low). |
 | **Industry** | JMI MSIC sections A–U (+X unclassified) mapped to DOSM's 5 broad sectors. |
 | **Money** | All values are RM per month unless named `_year`; median and mean kept in separate columns; real wages labelled `_rm_2010`. MOHE income bands kept as bands; quantiles are a separate, flagged estimate table. |
 | **Populations** | Kept apart and labelled in a `population` column: citizens vs all employees (SWS); all graduates (DOSM) vs fresh graduates (MOHE). Never merged into one column. |
 | **Series break** | SWS values from 2020 are re-benchmarked to Census 2020 → `series_break_note`. |
-| **Removed** | Nothing except the 3 JMI placeholder zeros above. Duplicate files (press releases, infographics) were not processed. |
+| **Removed** | Only JMI placeholder cells after the newest published period. Duplicate files (press releases, infographics) were not processed. |
 
 ## 3. Things deliberately *not* done
 - No imputation of missing urban/rural values (they are structurally n.a.).
 - No conversion of MOHE "Pendidikan" (which includes ILKA KESUMA graduates) into a narrower definition.
 - No mixing of SWS degree salary (RM5,110, 2024) with Graduates Statistics degree salary (RM5,724, 2024). They have different populations and definitions, and both are kept and labelled.
+
+## 4. v1.2 (22 Nov 2026) – Online job ads rebuilt from 10 DOSM editions
+
+| Step | Rule | Why |
+|---|---|---|
+| Read every edition | 10 workbooks, 2024 Q2 → 2026 Q3. The script checks that each file's newest quarter matches its name. | Each edition repeats old numbers and adds a new quarter. |
+| Pick one value per cell | For each table × category × period, keep the value from the **newest edition** that has it (`source_edition` column). | Newest = DOSM's latest revision. |
+| Revisions | 145 cells changed between editions (128 of them in 2020; the rest are small 2024–2026 fixes). Listed in `02_processed/validation/jmi_edition_revision_check.csv`. | Transparency. |
+| DOSM error | The 2024 Q3 edition printed the occupation **Total** for 2024 Q3 as 0; later editions show 301,623. The newest value is used. | Source typo. |
+| 2020 monthly/annual | The 2026 Q3 edition revised 2020 quarters but has no monthly/annual columns, so 2020 monthly/annual values come from the 2026 Q2 edition and carry a note: *prefer the quarterly rows*. | Not mixing silently. |
+| `-` in source | Stored as blank (`job_ads` empty); original kept in `value_as_published`. | `-` = not available, not zero. |
+| Elementary Occupations before 2025 Q3 | Published as 0, but DOSM's note says this group is only counted from the new series → stored as blank, original 0 kept in `value_as_published`. | A 0 here would be a fake "no demand". |
+| Labels | `Jumlah`/`Total` → `Total`; leading `*` removed (e.g. `*Elementary Occupations`). | One label per category. |
+| Series break | From **2025 Q3** totals roughly double (281,736 → 588,148) and job level / education become mostly classified. Column `series_segment` marks old vs expanded coverage. | DOSM gives no explanation in the files, so we flag it rather than "fix" it. |
+| Education link | `qualification_link` only where the level is the same: Bachelor → Bachelor's degree, Diploma → Diploma, Certificate → Certificate. Advanced/Graduate Diploma, SPM etc. are **not** linked. | No false relationships. |
+| Exact duplicate files | `Data JMI Q1 2026 (1).xlsx` and `(2).xlsx` have the same MD5 hash as `Data JMI Q1 2026.xlsx` → not processed, removed by `organize_folder.ps1`. | Keep one copy. |

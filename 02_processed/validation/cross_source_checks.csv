@@ -4,9 +4,11 @@ PAKW: RM table (App.1.7) reproduces published state index (Table 1.2),0.05781047
 MOHE employed graduates: field table total vs state-of-residence table total,214398.0,214341.0,57.0,100.0,PASS,57 graduates without a recorded state of residence (incl. 268 living abroad in state table)
 SKPG occupation-table respondents vs SPT employed (same survey),214398.0,214398.0,0.0,0.0,PASS,identical by construction - confirms correct table pairing
 DOSM employed graduates 2024: sum of 9 occupation groups vs total,4976.6,4976.7,0.1,0.5,PASS,'000 persons; rounding
-Job ads: occupation groups sum to total (all years),0.0,0.0,0.0,0.0,PASS,
-Job ads: quarterly totals sum to annual totals (2020-2025),0.0,0.0,0.0,1.0,PASS,
-Job ads: monthly totals sum to quarterly totals,0.0,0.0,0.0,1.0,PASS,27 quarters compared
+Job ads: categories sum to the Total in every quarter (all 5 tables),0.0,0.0,0.0,0.0,PASS,"occupation, industry, job level, job type, education level"
+Job ads: occupation groups sum to annual total (all years),0.0,0.0,0.0,0.0,PASS,
+Job ads: quarterly totals sum to annual totals (2021-2025),0.0,0.0,0.0,1.0,PASS,2020 excluded on purpose: the newest edition revised 2020 quarters but not the annual figure (see jmi_edition_revision_check.csv)
+Job ads: monthly totals sum to quarterly totals (excl. revised 2020),0.0,0.0,0.0,1.0,PASS,24 quarters compared
+Job ads: infographic national total Q1 2024 vs workbook quarterly total,392054.0,392054.0,0.0,0.0,PASS,infographic vs Q3 2026 data table
 "DOSM graduate median salary 2024 (Table 10n total) vs press-release headline RM4,521",4521.0,4521.0,0.0,0.0,PASS,
 Degree holders' median salary 2024: SWS (citizen employees) vs Graduates Statistics,5110.0,5724.0,614.0,858.6,PASS,"different populations/definitions (GS: graduates incl. TVET tertiary, principal occupation). Do not mix in one chart"
 "Income tax function vs published YA2025 worked example (chargeable RM52,580)",1783.8,1784.0,0.2,1.0,PASS,

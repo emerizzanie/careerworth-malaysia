@@ -1,7 +1,7 @@
 # CareerWorth Malaysia – Data Inventory
 
 **Audit date:** 20 Nov 2026 (updated after 2 cost-of-living files were added) · **Prepared by:** Data Engineering
-**Location audited:** `Datathon Innovation/` (all files are in the top-level folder – the `01_raw/` subfolders do not exist yet)
+**Location audited:** `Datathon Innovation/` (at audit time all files were in the top-level folder; since v1.2 they are organised into `01_raw/` sub-folders – see `scripts/raw_layout.csv`)
 **Method:** every file was opened; CSV/XLSX profiled with pandas; every PDF text-extracted (pdftotext) and its table list read; image-only pages rendered and checked visually / by OCR.
 
 Status key: **CORE** = primary source for CareerWorth · **SUPPORT** = useful secondary/validation · **DUPLICATE** = same data available in a better file · **NOT DATA** = no usable statistics
@@ -34,6 +34,27 @@ Status key: **CORE** = primary source for CareerWorth · **SUPPORT** = useful se
 | 26 | `INDIKATOR KOS SARA HIDUP.pdf` *(added 20 Nov)* | DOSM Cost of Living Indicators, Malaysia 2023 | PDF, 170 pp | 7.9 MB | 2023 edition, PAKW RM by state, district, household size. | SUPPORT (back-up / trend; not used in master) |
 | 23 | `SLOT 1 (Competition Briefing by Dr. Ahmad Fazreen).pdf` | MDIT organiser | PDF | 432 KB | Competition rules & rubric. | NOT DATA |
 | 24 | `00_DOWNLOAD_CHECKLIST.md` | Project | MD | 3 KB | Download checklist. | NOT DATA |
+
+## Added 22 Nov 2026 (v1.2) – online job ads editions
+
+| # | File | Source | Format | Size | Content | Status |
+|---|---|---|---|---|---|---|
+| 27 | `Data JMI & MJP Q2 2024.xlsx` | DOSM JMI & My Job Profile | XLSX, 1 sheet | 292 KB | Tables 1–2 (industry, occupation); annual, quarterly, monthly to Jun 2024. National. | EDITION (older values) |
+| 28 | `Data JMI MJP Q3 2024.xlsx` | DOSM | XLSX | 274 KB | Same layout, to Sep 2024. Occupation Total 2024 Q3 printed as 0 (fixed in later editions). | EDITION |
+| 29 | `Data JMI MJP Q4 2024.xlsx` | DOSM | XLSX | 285 KB | Same layout, to Dec 2024. | EDITION |
+| 30 | `Data JMI & MJP Q1 2025.xlsx` | DOSM | XLSX | 327 KB | Same layout, to Mar 2025. | EDITION |
+| 31 | `Big Data Analytics_ Job Market Insights and My Job Profile, Second Quarter of 2025.xlsx` | DOSM | XLSX | 327 KB | Same layout, to Jun 2025 (= "Q2 2025 edition"). | EDITION |
+| 32 | `Summary Table JMI MJP Q3 2025.xlsx` | DOSM | XLSX | 89 KB | Same layout, to Sep 2025; first edition with Elementary Occupations. | EDITION |
+| 33 | `Data JMI Q4 2025.xlsx` | DOSM | XLSX | 332 KB | Same layout, to Dec 2025. | EDITION |
+| 34 | `Data JMI Q2 2026.xlsx` | DOSM | XLSX | 350 KB | Same layout, to Jun 2026 – **newest edition with monthly and annual columns**. | **CORE** (monthly/annual) |
+| 35 | `Data JMI Q3 2026.xlsx` | DOSM | XLSX | 105 KB | **Newest edition.** Quarterly 2020 Q1–2026 Q3 only, 5 tables: occupation, industry, **job level, job type, education level**. 2020 revised. | **CORE** |
+| 36 | `Job Market Insight.pdf` | DOSM infographic Q1 2024 | PDF, 2 pp (images) | 353 KB | Q1 2024 headline numbers; **top-5 states** (only state job-ads figures published); My Job Profile TVET/STEM/COL top jobs. | SUPPORT (top-5 states) |
+| – | `Data JMI Q1 2026 (1).xlsx`, `Data JMI Q1 2026 (2).xlsx` | – | XLSX | 349 KB each | **Byte-identical copies** of No. 18 (same MD5 `6040d22e…`). | EXACT DUPLICATE → removed |
+| – | `Pass/` folder and `Pass.zip` | Project | folder / ZIP | 240 KB | Old v1.0 hand-over copy of `03_outputs/` and `documentation/`. Superseded by v1.2. | OLD COPY → removed |
+
+**Finding:** none of the 10 data workbooks contains a state or field-of-study table. "My Job Profile" (TVET/STEM/COL) appears only in the PDF infographics, as top-5 lists.
+
+**Folder layout (v1.2):** every raw file now sits in a sub-folder of `01_raw/`. The full list is in `scripts/raw_layout.csv`. File names are unchanged, so each one still matches the name DOSM, MOHE or TalentCorp gave it.
 
 ## Key observations
 1. **All 24 files open successfully.** No corrupted files. All CSVs: 0 missing values, 0 duplicate rows, consistent state names (`W.P. Kuala Lumpur` style).
