@@ -1,0 +1,713 @@
+state,district,geo_level,household_size,pakw_index,source_table,source_page
+Johor,,state,1,77.6,Table 1.2,77
+Johor,,state,2,73.9,Table 1.2,77
+Johor,,state,3,75.4,Table 1.2,77
+Johor,,state,4,76.6,Table 1.2,77
+Johor,Batu Pahat,district,1,51.2,Table 1.2,77
+Johor,Batu Pahat,district,2,54.7,Table 1.2,77
+Johor,Batu Pahat,district,3,56.2,Table 1.2,77
+Johor,Batu Pahat,district,4,57.4,Table 1.2,77
+Johor,Johor Bahru,district,1,94.7,Table 1.2,77
+Johor,Johor Bahru,district,2,94.5,Table 1.2,77
+Johor,Johor Bahru,district,3,94.7,Table 1.2,77
+Johor,Johor Bahru,district,4,93.8,Table 1.2,77
+Johor,Kluang,district,1,59.2,Table 1.2,77
+Johor,Kluang,district,2,61.1,Table 1.2,77
+Johor,Kluang,district,3,63.1,Table 1.2,77
+Johor,Kluang,district,4,63.1,Table 1.2,77
+Johor,Kota Tinggi,district,1,58.5,Table 1.2,77
+Johor,Kota Tinggi,district,2,61.6,Table 1.2,77
+Johor,Kota Tinggi,district,3,62.7,Table 1.2,77
+Johor,Kota Tinggi,district,4,64.6,Table 1.2,77
+Johor,Mersing,district,1,48.9,Table 1.2,77
+Johor,Mersing,district,2,53.7,Table 1.2,77
+Johor,Mersing,district,3,56.0,Table 1.2,77
+Johor,Mersing,district,4,56.5,Table 1.2,77
+Johor,Muar,district,1,55.2,Table 1.2,77
+Johor,Muar,district,2,57.7,Table 1.2,77
+Johor,Muar,district,3,59.8,Table 1.2,77
+Johor,Muar,district,4,60.7,Table 1.2,77
+Johor,Pontian,district,1,54.9,Table 1.2,77
+Johor,Pontian,district,2,55.9,Table 1.2,77
+Johor,Pontian,district,3,57.5,Table 1.2,77
+Johor,Pontian,district,4,58.8,Table 1.2,77
+Johor,Segamat,district,1,50.8,Table 1.2,77
+Johor,Segamat,district,2,53.9,Table 1.2,77
+Johor,Segamat,district,3,56.2,Table 1.2,77
+Johor,Segamat,district,4,56.9,Table 1.2,77
+Johor,Kulai,district,1,56.2,Table 1.2,77
+Johor,Kulai,district,2,60.0,Table 1.2,77
+Johor,Kulai,district,3,61.2,Table 1.2,77
+Johor,Kulai,district,4,62.9,Table 1.2,77
+Johor,Tangkak,district,1,50.1,Table 1.2,77
+Johor,Tangkak,district,2,53.1,Table 1.2,77
+Johor,Tangkak,district,3,55.1,Table 1.2,77
+Johor,Tangkak,district,4,55.8,Table 1.2,77
+Kedah,,state,1,56.6,Table 1.2,77
+Kedah,,state,2,58.7,Table 1.2,77
+Kedah,,state,3,60.8,Table 1.2,77
+Kedah,,state,4,60.5,Table 1.2,77
+Kedah,Baling,district,1,41.8,Table 1.2,77
+Kedah,Baling,district,2,44.4,Table 1.2,77
+Kedah,Baling,district,3,46.0,Table 1.2,77
+Kedah,Baling,district,4,46.5,Table 1.2,77
+Kedah,Bandar Baharu,district,1,44.8,Table 1.2,77
+Kedah,Bandar Baharu,district,2,46.3,Table 1.2,77
+Kedah,Bandar Baharu,district,3,48.4,Table 1.2,77
+Kedah,Bandar Baharu,district,4,49.1,Table 1.2,77
+Kedah,Kota Setar,district,1,60.1,Table 1.2,77
+Kedah,Kota Setar,district,2,63.0,Table 1.2,77
+Kedah,Kota Setar,district,3,64.5,Table 1.2,77
+Kedah,Kota Setar,district,4,64.7,Table 1.2,77
+Kedah,Kuala Muda,district,1,63.8,Table 1.2,77
+Kedah,Kuala Muda,district,2,67.3,Table 1.2,77
+Kedah,Kuala Muda,district,3,69.6,Table 1.2,77
+Kedah,Kuala Muda,district,4,70.1,Table 1.2,77
+Kedah,Kubang Pasu,district,1,54.8,Table 1.2,77
+Kedah,Kubang Pasu,district,2,55.7,Table 1.2,77
+Kedah,Kubang Pasu,district,3,58.4,Table 1.2,77
+Kedah,Kubang Pasu,district,4,57.8,Table 1.2,77
+Kedah,Kulim,district,1,54.4,Table 1.2,77
+Kedah,Kulim,district,2,56.3,Table 1.2,77
+Kedah,Kulim,district,3,57.9,Table 1.2,77
+Kedah,Kulim,district,4,58.9,Table 1.2,77
+Kedah,Langkawi,district,1,58.4,Table 1.2,77
+Kedah,Langkawi,district,2,60.1,Table 1.2,77
+Kedah,Langkawi,district,3,60.8,Table 1.2,77
+Kedah,Langkawi,district,4,60.6,Table 1.2,77
+Kedah,Padang Terap,district,1,48.1,Table 1.2,77
+Kedah,Padang Terap,district,2,50.6,Table 1.2,77
+Kedah,Padang Terap,district,3,52.6,Table 1.2,77
+Kedah,Padang Terap,district,4,53.1,Table 1.2,77
+Kedah,Sik,district,1,48.5,Table 1.2,77
+Kedah,Sik,district,2,52.7,Table 1.2,77
+Kedah,Sik,district,3,55.4,Table 1.2,77
+Kedah,Sik,district,4,56.5,Table 1.2,77
+Kedah,Yan,district,1,45.3,Table 1.2,77
+Kedah,Yan,district,2,47.4,Table 1.2,77
+Kedah,Yan,district,3,51.4,Table 1.2,77
+Kedah,Yan,district,4,49.9,Table 1.2,77
+Kedah,Pendang,district,1,47.9,Table 1.2,77
+Kedah,Pendang,district,2,51.3,Table 1.2,77
+Kedah,Pendang,district,3,53.9,Table 1.2,77
+Kedah,Pendang,district,4,55.0,Table 1.2,77
+Kedah,Pokok Sena,district,1,47.7,Table 1.2,77
+Kedah,Pokok Sena,district,2,54.0,Table 1.2,77
+Kedah,Pokok Sena,district,3,56.5,Table 1.2,77
+Kedah,Pokok Sena,district,4,57.5,Table 1.2,77
+Kelantan,,state,1,53.7,Table 1.2,77
+Kelantan,,state,2,58.0,Table 1.2,77
+Kelantan,,state,3,60.8,Table 1.2,77
+Kelantan,,state,4,62.4,Table 1.2,77
+Kelantan,Bachok,district,1,47.3,Table 1.2,77
+Kelantan,Bachok,district,2,49.8,Table 1.2,77
+Kelantan,Bachok,district,3,51.0,Table 1.2,77
+Kelantan,Bachok,district,4,51.9,Table 1.2,77
+Kelantan,Kota Bharu,district,1,73.3,Table 1.2,77
+Kelantan,Kota Bharu,district,2,78.1,Table 1.2,77
+Kelantan,Kota Bharu,district,3,80.7,Table 1.2,77
+Kelantan,Kota Bharu,district,4,80.9,Table 1.2,77
+Kelantan,Machang,district,1,45.9,Table 1.2,77
+Kelantan,Machang,district,2,49.5,Table 1.2,77
+Kelantan,Machang,district,3,50.1,Table 1.2,77
+Kelantan,Machang,district,4,51.7,Table 1.2,77
+Kelantan,Pasir Mas,district,1,47.0,Table 1.2,77
+Kelantan,Pasir Mas,district,2,49.9,Table 1.2,77
+Kelantan,Pasir Mas,district,3,51.9,Table 1.2,77
+Kelantan,Pasir Mas,district,4,52.9,Table 1.2,77
+Kelantan,Pasir Puteh,district,1,44.4,Table 1.2,77
+Kelantan,Pasir Puteh,district,2,47.0,Table 1.2,77
+Kelantan,Pasir Puteh,district,3,48.4,Table 1.2,77
+Kelantan,Pasir Puteh,district,4,49.3,Table 1.2,77
+Kelantan,Tanah Merah,district,1,49.6,Table 1.2,77
+Kelantan,Tanah Merah,district,2,52.0,Table 1.2,77
+Kelantan,Tanah Merah,district,3,53.4,Table 1.2,77
+Kelantan,Tanah Merah,district,4,54.6,Table 1.2,77
+Kelantan,Tumpat,district,1,49.8,Table 1.2,77
+Kelantan,Tumpat,district,2,52.5,Table 1.2,77
+Kelantan,Tumpat,district,3,54.1,Table 1.2,77
+Kelantan,Tumpat,district,4,54.3,Table 1.2,77
+Kelantan,Gua Musang,district,1,51.3,Table 1.2,77
+Kelantan,Gua Musang,district,2,53.4,Table 1.2,77
+Kelantan,Gua Musang,district,3,56.6,Table 1.2,77
+Kelantan,Gua Musang,district,4,55.2,Table 1.2,77
+Kelantan,Kuala Krai,district,1,43.7,Table 1.2,77
+Kelantan,Kuala Krai,district,2,46.9,Table 1.2,77
+Kelantan,Kuala Krai,district,3,48.4,Table 1.2,77
+Kelantan,Kuala Krai,district,4,49.6,Table 1.2,77
+Kelantan,Jeli,district,1,42.0,Table 1.2,77
+Kelantan,Jeli,district,2,44.8,Table 1.2,77
+Kelantan,Jeli,district,3,47.0,Table 1.2,77
+Kelantan,Jeli,district,4,46.3,Table 1.2,77
+Kelantan,Kecil Lojing,district,1,30.3,Table 1.2,77
+Kelantan,Kecil Lojing,district,2,32.8,Table 1.2,77
+Kelantan,Kecil Lojing,district,3,34.6,Table 1.2,77
+Kelantan,Kecil Lojing,district,4,34.1,Table 1.2,77
+Melaka,,state,1,77.2,Table 1.2,77
+Melaka,,state,2,80.4,Table 1.2,77
+Melaka,,state,3,81.6,Table 1.2,77
+Melaka,,state,4,83.0,Table 1.2,77
+Melaka,Alor Gajah,district,1,61.9,Table 1.2,77
+Melaka,Alor Gajah,district,2,66.9,Table 1.2,77
+Melaka,Alor Gajah,district,3,70.0,Table 1.2,77
+Melaka,Alor Gajah,district,4,70.6,Table 1.2,77
+Melaka,Jasin,district,1,59.2,Table 1.2,77
+Melaka,Jasin,district,2,63.9,Table 1.2,77
+Melaka,Jasin,district,3,66.8,Table 1.2,77
+Melaka,Jasin,district,4,69.3,Table 1.2,77
+Melaka,Melaka Tengah,district,1,86.9,Table 1.2,77
+Melaka,Melaka Tengah,district,2,88.8,Table 1.2,77
+Melaka,Melaka Tengah,district,3,90.2,Table 1.2,77
+Melaka,Melaka Tengah,district,4,90.6,Table 1.2,77
+Negeri Sembilan,,state,1,60.7,Table 1.2,77
+Negeri Sembilan,,state,2,63.9,Table 1.2,77
+Negeri Sembilan,,state,3,67.0,Table 1.2,77
+Negeri Sembilan,,state,4,66.2,Table 1.2,77
+Negeri Sembilan,Jelebu,district,1,46.2,Table 1.2,77
+Negeri Sembilan,Jelebu,district,2,48.7,Table 1.2,77
+Negeri Sembilan,Jelebu,district,3,50.4,Table 1.2,77
+Negeri Sembilan,Jelebu,district,4,51.0,Table 1.2,77
+Negeri Sembilan,Kuala Pilah,district,1,44.9,Table 1.2,77
+Negeri Sembilan,Kuala Pilah,district,2,48.2,Table 1.2,77
+Negeri Sembilan,Kuala Pilah,district,3,50.0,Table 1.2,77
+Negeri Sembilan,Kuala Pilah,district,4,51.0,Table 1.2,77
+Negeri Sembilan,Port Dickson,district,1,54.4,Table 1.2,77
+Negeri Sembilan,Port Dickson,district,2,58.1,Table 1.2,77
+Negeri Sembilan,Port Dickson,district,3,59.4,Table 1.2,77
+Negeri Sembilan,Port Dickson,district,4,60.4,Table 1.2,77
+Negeri Sembilan,Rembau,district,1,57.3,Table 1.2,77
+Negeri Sembilan,Rembau,district,2,60.2,Table 1.2,77
+Negeri Sembilan,Rembau,district,3,62.0,Table 1.2,77
+Negeri Sembilan,Rembau,district,4,62.5,Table 1.2,77
+Negeri Sembilan,Seremban,district,1,69.5,Table 1.2,77
+Negeri Sembilan,Seremban,district,2,72.2,Table 1.2,77
+Negeri Sembilan,Seremban,district,3,73.4,Table 1.2,77
+Negeri Sembilan,Seremban,district,4,73.8,Table 1.2,77
+Negeri Sembilan,Tampin,district,1,46.6,Table 1.2,77
+Negeri Sembilan,Tampin,district,2,49.3,Table 1.2,77
+Negeri Sembilan,Tampin,district,3,50.7,Table 1.2,77
+Negeri Sembilan,Tampin,district,4,51.2,Table 1.2,77
+Negeri Sembilan,Jempol,district,1,51.0,Table 1.2,77
+Negeri Sembilan,Jempol,district,2,53.6,Table 1.2,77
+Negeri Sembilan,Jempol,district,3,55.6,Table 1.2,77
+Negeri Sembilan,Jempol,district,4,55.2,Table 1.2,77
+Pahang,,state,1,58.0,Table 1.2,78
+Pahang,,state,2,61.2,Table 1.2,78
+Pahang,,state,3,62.2,Table 1.2,78
+Pahang,,state,4,63.3,Table 1.2,78
+Pahang,Bentong,district,1,63.2,Table 1.2,78
+Pahang,Bentong,district,2,66.4,Table 1.2,78
+Pahang,Bentong,district,3,65.6,Table 1.2,78
+Pahang,Bentong,district,4,65.2,Table 1.2,78
+Pahang,Cameron Highlands,district,1,53.7,Table 1.2,78
+Pahang,Cameron Highlands,district,2,55.1,Table 1.2,78
+Pahang,Cameron Highlands,district,3,55.6,Table 1.2,78
+Pahang,Cameron Highlands,district,4,56.4,Table 1.2,78
+Pahang,Jerantut,district,1,46.7,Table 1.2,78
+Pahang,Jerantut,district,2,49.2,Table 1.2,78
+Pahang,Jerantut,district,3,51.9,Table 1.2,78
+Pahang,Jerantut,district,4,51.4,Table 1.2,78
+Pahang,Kuantan,district,1,66.1,Table 1.2,78
+Pahang,Kuantan,district,2,69.0,Table 1.2,78
+Pahang,Kuantan,district,3,71.0,Table 1.2,78
+Pahang,Kuantan,district,4,71.0,Table 1.2,78
+Pahang,Lipis,district,1,53.3,Table 1.2,78
+Pahang,Lipis,district,2,54.0,Table 1.2,78
+Pahang,Lipis,district,3,55.6,Table 1.2,78
+Pahang,Lipis,district,4,57.7,Table 1.2,78
+Pahang,Pekan,district,1,50.6,Table 1.2,78
+Pahang,Pekan,district,2,53.6,Table 1.2,78
+Pahang,Pekan,district,3,55.6,Table 1.2,78
+Pahang,Pekan,district,4,55.8,Table 1.2,78
+Pahang,Raub,district,1,48.5,Table 1.2,78
+Pahang,Raub,district,2,51.1,Table 1.2,78
+Pahang,Raub,district,3,52.6,Table 1.2,78
+Pahang,Raub,district,4,52.7,Table 1.2,78
+Pahang,Temerloh,district,1,53.8,Table 1.2,78
+Pahang,Temerloh,district,2,58.9,Table 1.2,78
+Pahang,Temerloh,district,3,58.7,Table 1.2,78
+Pahang,Temerloh,district,4,61.2,Table 1.2,78
+Pahang,Rompin,district,1,59.5,Table 1.2,78
+Pahang,Rompin,district,2,62.1,Table 1.2,78
+Pahang,Rompin,district,3,63.9,Table 1.2,78
+Pahang,Rompin,district,4,65.1,Table 1.2,78
+Pahang,Maran,district,1,57.4,Table 1.2,78
+Pahang,Maran,district,2,60.7,Table 1.2,78
+Pahang,Maran,district,3,63.0,Table 1.2,78
+Pahang,Maran,district,4,63.0,Table 1.2,78
+Pahang,Bera,district,1,50.8,Table 1.2,78
+Pahang,Bera,district,2,53.0,Table 1.2,78
+Pahang,Bera,district,3,55.3,Table 1.2,78
+Pahang,Bera,district,4,56.5,Table 1.2,78
+Pulau Pinang,,state,1,84.2,Table 1.2,78
+Pulau Pinang,,state,2,84.6,Table 1.2,78
+Pulau Pinang,,state,3,83.7,Table 1.2,78
+Pulau Pinang,,state,4,83.0,Table 1.2,78
+Pulau Pinang,Seberang Perai Tengah,district,1,77.7,Table 1.2,78
+Pulau Pinang,Seberang Perai Tengah,district,2,79.5,Table 1.2,78
+Pulau Pinang,Seberang Perai Tengah,district,3,80.3,Table 1.2,78
+Pulau Pinang,Seberang Perai Tengah,district,4,80.6,Table 1.2,78
+Pulau Pinang,Seberang Perai Utara,district,1,80.7,Table 1.2,78
+Pulau Pinang,Seberang Perai Utara,district,2,82.6,Table 1.2,78
+Pulau Pinang,Seberang Perai Utara,district,3,82.8,Table 1.2,78
+Pulau Pinang,Seberang Perai Utara,district,4,84.0,Table 1.2,78
+Pulau Pinang,Seberang Perai Selatan,district,1,57.2,Table 1.2,78
+Pulau Pinang,Seberang Perai Selatan,district,2,59.5,Table 1.2,78
+Pulau Pinang,Seberang Perai Selatan,district,3,61.5,Table 1.2,78
+Pulau Pinang,Seberang Perai Selatan,district,4,62.6,Table 1.2,78
+Pulau Pinang,Timur Laut,district,1,92.0,Table 1.2,78
+Pulau Pinang,Timur Laut,district,2,94.9,Table 1.2,78
+Pulau Pinang,Timur Laut,district,3,97.0,Table 1.2,78
+Pulau Pinang,Timur Laut,district,4,97.9,Table 1.2,78
+Pulau Pinang,Barat Daya,district,1,76.4,Table 1.2,78
+Pulau Pinang,Barat Daya,district,2,77.0,Table 1.2,78
+Pulau Pinang,Barat Daya,district,3,78.3,Table 1.2,78
+Pulau Pinang,Barat Daya,district,4,79.1,Table 1.2,78
+Perak,,state,1,59.6,Table 1.2,78
+Perak,,state,2,63.3,Table 1.2,78
+Perak,,state,3,65.0,Table 1.2,78
+Perak,,state,4,65.2,Table 1.2,78
+Perak,Batang Padang,district,1,50.7,Table 1.2,78
+Perak,Batang Padang,district,2,54.2,Table 1.2,78
+Perak,Batang Padang,district,3,56.2,Table 1.2,78
+Perak,Batang Padang,district,4,56.9,Table 1.2,78
+Perak,Manjung,district,1,54.9,Table 1.2,78
+Perak,Manjung,district,2,58.0,Table 1.2,78
+Perak,Manjung,district,3,59.5,Table 1.2,78
+Perak,Manjung,district,4,61.1,Table 1.2,78
+Perak,Kinta,district,1,73.9,Table 1.2,78
+Perak,Kinta,district,2,76.5,Table 1.2,78
+Perak,Kinta,district,3,78.1,Table 1.2,78
+Perak,Kinta,district,4,78.4,Table 1.2,78
+Perak,Kerian,district,1,49.7,Table 1.2,78
+Perak,Kerian,district,2,52.5,Table 1.2,78
+Perak,Kerian,district,3,53.5,Table 1.2,78
+Perak,Kerian,district,4,55.5,Table 1.2,78
+Perak,Kuala Kangsar,district,1,47.7,Table 1.2,78
+Perak,Kuala Kangsar,district,2,51.9,Table 1.2,78
+Perak,Kuala Kangsar,district,3,53.8,Table 1.2,78
+Perak,Kuala Kangsar,district,4,53.9,Table 1.2,78
+Perak,Larut & Matang,district,1,52.6,Table 1.2,78
+Perak,Larut & Matang,district,2,56.3,Table 1.2,78
+Perak,Larut & Matang,district,3,58.5,Table 1.2,78
+Perak,Larut & Matang,district,4,59.3,Table 1.2,78
+Perak,Hilir Perak,district,1,48.6,Table 1.2,78
+Perak,Hilir Perak,district,2,50.9,Table 1.2,78
+Perak,Hilir Perak,district,3,52.0,Table 1.2,78
+Perak,Hilir Perak,district,4,52.3,Table 1.2,78
+Perak,Hulu Perak,district,1,47.9,Table 1.2,78
+Perak,Hulu Perak,district,2,50.1,Table 1.2,78
+Perak,Hulu Perak,district,3,51.5,Table 1.2,78
+Perak,Hulu Perak,district,4,51.5,Table 1.2,78
+Perak,Perak Tengah,district,1,46.9,Table 1.2,78
+Perak,Perak Tengah,district,2,49.7,Table 1.2,78
+Perak,Perak Tengah,district,3,51.2,Table 1.2,78
+Perak,Perak Tengah,district,4,52.0,Table 1.2,78
+Perak,Kampar,district,1,54.8,Table 1.2,78
+Perak,Kampar,district,2,58.9,Table 1.2,78
+Perak,Kampar,district,3,61.0,Table 1.2,78
+Perak,Kampar,district,4,61.3,Table 1.2,78
+Perak,Muallim,district,1,49.9,Table 1.2,78
+Perak,Muallim,district,2,52.4,Table 1.2,78
+Perak,Muallim,district,3,53.4,Table 1.2,78
+Perak,Muallim,district,4,54.3,Table 1.2,78
+Perak,Bagan Datuk,district,1,42.8,Table 1.2,78
+Perak,Bagan Datuk,district,2,45.3,Table 1.2,78
+Perak,Bagan Datuk,district,3,46.9,Table 1.2,78
+Perak,Bagan Datuk,district,4,48.1,Table 1.2,78
+Perak,Selama,district,1,43.9,Table 1.2,78
+Perak,Selama,district,2,46.8,Table 1.2,78
+Perak,Selama,district,3,49.3,Table 1.2,78
+Perak,Selama,district,4,48.9,Table 1.2,78
+Perlis,,state,1,57.0,Table 1.2,78
+Perlis,,state,2,58.8,Table 1.2,78
+Perlis,,state,3,60.6,Table 1.2,78
+Perlis,,state,4,60.9,Table 1.2,78
+Selangor,,state,1,92.0,Table 1.2,78
+Selangor,,state,2,91.4,Table 1.2,78
+Selangor,,state,3,92.4,Table 1.2,78
+Selangor,,state,4,91.3,Table 1.2,78
+Selangor,Gombak,district,1,94.9,Table 1.2,78
+Selangor,Gombak,district,2,94.6,Table 1.2,78
+Selangor,Gombak,district,3,94.1,Table 1.2,78
+Selangor,Gombak,district,4,94.1,Table 1.2,78
+Selangor,Klang,district,1,83.8,Table 1.2,78
+Selangor,Klang,district,2,86.4,Table 1.2,78
+Selangor,Klang,district,3,88.0,Table 1.2,78
+Selangor,Klang,district,4,88.0,Table 1.2,78
+Selangor,Kuala Langat,district,1,66.6,Table 1.2,78
+Selangor,Kuala Langat,district,2,69.6,Table 1.2,78
+Selangor,Kuala Langat,district,3,72.4,Table 1.2,78
+Selangor,Kuala Langat,district,4,72.7,Table 1.2,78
+Selangor,Kuala Selangor,district,1,63.5,Table 1.2,78
+Selangor,Kuala Selangor,district,2,66.0,Table 1.2,78
+Selangor,Kuala Selangor,district,3,65.7,Table 1.2,78
+Selangor,Kuala Selangor,district,4,68.3,Table 1.2,78
+Selangor,Petaling,district,1,103.3,Table 1.2,78
+Selangor,Petaling,district,2,104.8,Table 1.2,78
+Selangor,Petaling,district,3,105.7,Table 1.2,78
+Selangor,Petaling,district,4,106.0,Table 1.2,78
+Selangor,Sabak Bernam,district,1,51.4,Table 1.2,78
+Selangor,Sabak Bernam,district,2,56.0,Table 1.2,78
+Selangor,Sabak Bernam,district,3,55.9,Table 1.2,78
+Selangor,Sabak Bernam,district,4,57.1,Table 1.2,78
+Selangor,Sepang,district,1,75.0,Table 1.2,78
+Selangor,Sepang,district,2,75.3,Table 1.2,78
+Selangor,Sepang,district,3,75.5,Table 1.2,78
+Selangor,Sepang,district,4,76.0,Table 1.2,78
+Selangor,Ulu Langat,district,1,87.6,Table 1.2,78
+Selangor,Ulu Langat,district,2,88.5,Table 1.2,78
+Selangor,Ulu Langat,district,3,89.8,Table 1.2,78
+Selangor,Ulu Langat,district,4,90.2,Table 1.2,78
+Selangor,Ulu Selangor,district,1,57.6,Table 1.2,78
+Selangor,Ulu Selangor,district,2,60.4,Table 1.2,78
+Selangor,Ulu Selangor,district,3,63.0,Table 1.2,78
+Selangor,Ulu Selangor,district,4,64.5,Table 1.2,78
+Terengganu,,state,1,56.9,Table 1.2,78
+Terengganu,,state,2,60.2,Table 1.2,78
+Terengganu,,state,3,61.3,Table 1.2,78
+Terengganu,,state,4,61.9,Table 1.2,78
+Terengganu,Besut,district,1,48.4,Table 1.2,78
+Terengganu,Besut,district,2,48.9,Table 1.2,78
+Terengganu,Besut,district,3,49.9,Table 1.2,78
+Terengganu,Besut,district,4,51.8,Table 1.2,78
+Terengganu,Dungun,district,1,55.0,Table 1.2,78
+Terengganu,Dungun,district,2,60.8,Table 1.2,78
+Terengganu,Dungun,district,3,63.6,Table 1.2,78
+Terengganu,Dungun,district,4,63.6,Table 1.2,78
+Terengganu,Kemaman,district,1,56.6,Table 1.2,78
+Terengganu,Kemaman,district,2,58.4,Table 1.2,78
+Terengganu,Kemaman,district,3,59.4,Table 1.2,78
+Terengganu,Kemaman,district,4,60.1,Table 1.2,78
+Terengganu,Kuala Terengganu,district,1,68.9,Table 1.2,78
+Terengganu,Kuala Terengganu,district,2,70.5,Table 1.2,78
+Terengganu,Kuala Terengganu,district,3,71.3,Table 1.2,78
+Terengganu,Kuala Terengganu,district,4,71.2,Table 1.2,78
+Terengganu,Marang,district,1,50.9,Table 1.2,79
+Terengganu,Marang,district,2,54.1,Table 1.2,79
+Terengganu,Marang,district,3,55.8,Table 1.2,79
+Terengganu,Marang,district,4,56.3,Table 1.2,79
+Terengganu,Hulu Terengganu,district,1,52.3,Table 1.2,79
+Terengganu,Hulu Terengganu,district,2,55.3,Table 1.2,79
+Terengganu,Hulu Terengganu,district,3,57.6,Table 1.2,79
+Terengganu,Hulu Terengganu,district,4,58.2,Table 1.2,79
+Terengganu,Setiu,district,1,52.3,Table 1.2,79
+Terengganu,Setiu,district,2,55.6,Table 1.2,79
+Terengganu,Setiu,district,3,56.9,Table 1.2,79
+Terengganu,Setiu,district,4,58.0,Table 1.2,79
+Terengganu,Kuala Nerus,district,1,60.6,Table 1.2,79
+Terengganu,Kuala Nerus,district,2,63.4,Table 1.2,79
+Terengganu,Kuala Nerus,district,3,65.0,Table 1.2,79
+Terengganu,Kuala Nerus,district,4,65.5,Table 1.2,79
+Sabah,,state,1,58.2,Table 1.2,79
+Sabah,,state,2,58.9,Table 1.2,79
+Sabah,,state,3,59.6,Table 1.2,79
+Sabah,,state,4,59.4,Table 1.2,79
+Sabah,Tawau,district,1,46.4,Table 1.2,79
+Sabah,Tawau,district,2,47.7,Table 1.2,79
+Sabah,Tawau,district,3,48.7,Table 1.2,79
+Sabah,Tawau,district,4,48.9,Table 1.2,79
+Sabah,Lahad Datu,district,1,54.3,Table 1.2,79
+Sabah,Lahad Datu,district,2,56.6,Table 1.2,79
+Sabah,Lahad Datu,district,3,57.7,Table 1.2,79
+Sabah,Lahad Datu,district,4,57.9,Table 1.2,79
+Sabah,Semporna,district,1,37.1,Table 1.2,79
+Sabah,Semporna,district,2,42.3,Table 1.2,79
+Sabah,Semporna,district,3,43.5,Table 1.2,79
+Sabah,Semporna,district,4,43.0,Table 1.2,79
+Sabah,Sandakan,district,1,61.0,Table 1.2,79
+Sabah,Sandakan,district,2,60.9,Table 1.2,79
+Sabah,Sandakan,district,3,61.2,Table 1.2,79
+Sabah,Sandakan,district,4,60.1,Table 1.2,79
+Sabah,Kinabatangan,district,1,41.0,Table 1.2,79
+Sabah,Kinabatangan,district,2,42.7,Table 1.2,79
+Sabah,Kinabatangan,district,3,44.6,Table 1.2,79
+Sabah,Kinabatangan,district,4,44.9,Table 1.2,79
+Sabah,Beluran,district,1,46.0,Table 1.2,79
+Sabah,Beluran,district,2,49.6,Table 1.2,79
+Sabah,Beluran,district,3,51.5,Table 1.2,79
+Sabah,Beluran,district,4,51.2,Table 1.2,79
+Sabah,Kota Kinabalu,district,1,80.5,Table 1.2,79
+Sabah,Kota Kinabalu,district,2,80.4,Table 1.2,79
+Sabah,Kota Kinabalu,district,3,80.2,Table 1.2,79
+Sabah,Kota Kinabalu,district,4,80.1,Table 1.2,79
+Sabah,Ranau,district,1,41.9,Table 1.2,79
+Sabah,Ranau,district,2,47.2,Table 1.2,79
+Sabah,Ranau,district,3,49.2,Table 1.2,79
+Sabah,Ranau,district,4,49.4,Table 1.2,79
+Sabah,Kota Belud,district,1,43.1,Table 1.2,79
+Sabah,Kota Belud,district,2,46.4,Table 1.2,79
+Sabah,Kota Belud,district,3,48.0,Table 1.2,79
+Sabah,Kota Belud,district,4,48.6,Table 1.2,79
+Sabah,Tuaran,district,1,49.2,Table 1.2,79
+Sabah,Tuaran,district,2,51.8,Table 1.2,79
+Sabah,Tuaran,district,3,53.4,Table 1.2,79
+Sabah,Tuaran,district,4,53.8,Table 1.2,79
+Sabah,Penampang,district,1,78.2,Table 1.2,79
+Sabah,Penampang,district,2,78.5,Table 1.2,79
+Sabah,Penampang,district,3,80.2,Table 1.2,79
+Sabah,Penampang,district,4,80.3,Table 1.2,79
+Sabah,Papar,district,1,52.1,Table 1.2,79
+Sabah,Papar,district,2,55.3,Table 1.2,79
+Sabah,Papar,district,3,56.1,Table 1.2,79
+Sabah,Papar,district,4,57.5,Table 1.2,79
+Sabah,Kudat,district,1,41.5,Table 1.2,79
+Sabah,Kudat,district,2,41.7,Table 1.2,79
+Sabah,Kudat,district,3,44.6,Table 1.2,79
+Sabah,Kudat,district,4,45.0,Table 1.2,79
+Sabah,Kota Marudu,district,1,43.3,Table 1.2,79
+Sabah,Kota Marudu,district,2,45.0,Table 1.2,79
+Sabah,Kota Marudu,district,3,47.4,Table 1.2,79
+Sabah,Kota Marudu,district,4,47.0,Table 1.2,79
+Sabah,Pitas,district,1,40.5,Table 1.2,79
+Sabah,Pitas,district,2,42.2,Table 1.2,79
+Sabah,Pitas,district,3,43.6,Table 1.2,79
+Sabah,Pitas,district,4,44.1,Table 1.2,79
+Sabah,Beaufort,district,1,40.5,Table 1.2,79
+Sabah,Beaufort,district,2,43.6,Table 1.2,79
+Sabah,Beaufort,district,3,45.6,Table 1.2,79
+Sabah,Beaufort,district,4,46.2,Table 1.2,79
+Sabah,Kuala Penyu,district,1,35.6,Table 1.2,79
+Sabah,Kuala Penyu,district,2,39.1,Table 1.2,79
+Sabah,Kuala Penyu,district,3,40.9,Table 1.2,79
+Sabah,Kuala Penyu,district,4,41.8,Table 1.2,79
+Sabah,Sipitang,district,1,43.3,Table 1.2,79
+Sabah,Sipitang,district,2,47.3,Table 1.2,79
+Sabah,Sipitang,district,3,49.5,Table 1.2,79
+Sabah,Sipitang,district,4,49.0,Table 1.2,79
+Sabah,Tenom,district,1,46.5,Table 1.2,79
+Sabah,Tenom,district,2,49.4,Table 1.2,79
+Sabah,Tenom,district,3,50.9,Table 1.2,79
+Sabah,Tenom,district,4,51.8,Table 1.2,79
+Sabah,Nabawan,district,1,38.4,Table 1.2,79
+Sabah,Nabawan,district,2,42.0,Table 1.2,79
+Sabah,Nabawan,district,3,43.8,Table 1.2,79
+Sabah,Nabawan,district,4,44.3,Table 1.2,79
+Sabah,Keningau,district,1,50.3,Table 1.2,79
+Sabah,Keningau,district,2,52.1,Table 1.2,79
+Sabah,Keningau,district,3,53.0,Table 1.2,79
+Sabah,Keningau,district,4,53.8,Table 1.2,79
+Sabah,Tambunan,district,1,33.6,Table 1.2,79
+Sabah,Tambunan,district,2,36.9,Table 1.2,79
+Sabah,Tambunan,district,3,38.8,Table 1.2,79
+Sabah,Tambunan,district,4,39.8,Table 1.2,79
+Sabah,Kunak,district,1,37.2,Table 1.2,79
+Sabah,Kunak,district,2,39.8,Table 1.2,79
+Sabah,Kunak,district,3,41.3,Table 1.2,79
+Sabah,Kunak,district,4,41.4,Table 1.2,79
+Sabah,Tongod,district,1,42.9,Table 1.2,79
+Sabah,Tongod,district,2,45.2,Table 1.2,79
+Sabah,Tongod,district,3,47.4,Table 1.2,79
+Sabah,Tongod,district,4,48.6,Table 1.2,79
+Sabah,Putatan,district,1,52.3,Table 1.2,79
+Sabah,Putatan,district,2,53.6,Table 1.2,79
+Sabah,Putatan,district,3,54.4,Table 1.2,79
+Sabah,Putatan,district,4,55.4,Table 1.2,79
+Sabah,Telupid,district,1,37.9,Table 1.2,79
+Sabah,Telupid,district,2,41.3,Table 1.2,79
+Sabah,Telupid,district,3,43.4,Table 1.2,79
+Sabah,Telupid,district,4,44.9,Table 1.2,79
+Sabah,Kalabakan,district,1,43.8,Table 1.2,79
+Sabah,Kalabakan,district,2,45.6,Table 1.2,79
+Sabah,Kalabakan,district,3,47.4,Table 1.2,79
+Sabah,Kalabakan,district,4,47.5,Table 1.2,79
+Sabah,Membakut,district,1,29.6,Table 1.2,79
+Sabah,Membakut,district,2,31.2,Table 1.2,79
+Sabah,Membakut,district,3,33.2,Table 1.2,79
+Sabah,Membakut,district,4,33.2,Table 1.2,79
+Sarawak,,state,1,53.7,Table 1.2,79
+Sarawak,,state,2,59.5,Table 1.2,79
+Sarawak,,state,3,62.7,Table 1.2,79
+Sarawak,,state,4,64.3,Table 1.2,79
+Sarawak,Kuching,district,1,78.3,Table 1.2,79
+Sarawak,Kuching,district,2,80.2,Table 1.2,79
+Sarawak,Kuching,district,3,81.4,Table 1.2,79
+Sarawak,Kuching,district,4,82.2,Table 1.2,79
+Sarawak,Bau,district,1,47.9,Table 1.2,79
+Sarawak,Bau,district,2,52.5,Table 1.2,79
+Sarawak,Bau,district,3,55.6,Table 1.2,79
+Sarawak,Bau,district,4,56.8,Table 1.2,79
+Sarawak,Lundu,district,1,39.3,Table 1.2,79
+Sarawak,Lundu,district,2,42.7,Table 1.2,79
+Sarawak,Lundu,district,3,44.5,Table 1.2,79
+Sarawak,Lundu,district,4,46.0,Table 1.2,79
+Sarawak,Samarahan,district,1,66.0,Table 1.2,79
+Sarawak,Samarahan,district,2,67.5,Table 1.2,79
+Sarawak,Samarahan,district,3,69.3,Table 1.2,79
+Sarawak,Samarahan,district,4,66.4,Table 1.2,79
+Sarawak,Serian,district,1,44.5,Table 1.2,79
+Sarawak,Serian,district,2,47.4,Table 1.2,79
+Sarawak,Serian,district,3,49.6,Table 1.2,79
+Sarawak,Serian,district,4,50.4,Table 1.2,79
+Sarawak,Simunjan,district,1,38.1,Table 1.2,79
+Sarawak,Simunjan,district,2,41.7,Table 1.2,79
+Sarawak,Simunjan,district,3,44.4,Table 1.2,79
+Sarawak,Simunjan,district,4,44.8,Table 1.2,79
+Sarawak,Sri Aman,district,1,41.5,Table 1.2,79
+Sarawak,Sri Aman,district,2,42.2,Table 1.2,79
+Sarawak,Sri Aman,district,3,45.0,Table 1.2,79
+Sarawak,Sri Aman,district,4,45.7,Table 1.2,79
+Sarawak,Lubok antu,district,1,40.2,Table 1.2,79
+Sarawak,Lubok antu,district,2,41.6,Table 1.2,79
+Sarawak,Lubok antu,district,3,43.5,Table 1.2,79
+Sarawak,Lubok antu,district,4,44.0,Table 1.2,79
+Sarawak,Betong,district,1,46.6,Table 1.2,79
+Sarawak,Betong,district,2,49.1,Table 1.2,79
+Sarawak,Betong,district,3,51.0,Table 1.2,79
+Sarawak,Betong,district,4,52.1,Table 1.2,79
+Sarawak,Saratok,district,1,44.8,Table 1.2,79
+Sarawak,Saratok,district,2,47.7,Table 1.2,79
+Sarawak,Saratok,district,3,49.9,Table 1.2,79
+Sarawak,Saratok,district,4,49.4,Table 1.2,79
+Sarawak,Sarikei,district,1,43.8,Table 1.2,79
+Sarawak,Sarikei,district,2,45.9,Table 1.2,79
+Sarawak,Sarikei,district,3,47.6,Table 1.2,79
+Sarawak,Sarikei,district,4,49.0,Table 1.2,79
+Sarawak,Maradong,district,1,40.5,Table 1.2,79
+Sarawak,Maradong,district,2,43.5,Table 1.2,79
+Sarawak,Maradong,district,3,45.2,Table 1.2,79
+Sarawak,Maradong,district,4,47.5,Table 1.2,79
+Sarawak,Daro,district,1,41.1,Table 1.2,79
+Sarawak,Daro,district,2,44.1,Table 1.2,79
+Sarawak,Daro,district,3,46.1,Table 1.2,79
+Sarawak,Daro,district,4,47.5,Table 1.2,79
+Sarawak,Julau,district,1,40.9,Table 1.2,79
+Sarawak,Julau,district,2,42.7,Table 1.2,79
+Sarawak,Julau,district,3,44.3,Table 1.2,79
+Sarawak,Julau,district,4,45.3,Table 1.2,79
+Sarawak,Sibu,district,1,60.3,Table 1.2,80
+Sarawak,Sibu,district,2,64.3,Table 1.2,80
+Sarawak,Sibu,district,3,66.4,Table 1.2,80
+Sarawak,Sibu,district,4,65.8,Table 1.2,80
+Sarawak,Dalat,district,1,40.9,Table 1.2,80
+Sarawak,Dalat,district,2,44.7,Table 1.2,80
+Sarawak,Dalat,district,3,47.0,Table 1.2,80
+Sarawak,Dalat,district,4,48.1,Table 1.2,80
+Sarawak,Mukah,district,1,42.3,Table 1.2,80
+Sarawak,Mukah,district,2,44.7,Table 1.2,80
+Sarawak,Mukah,district,3,46.1,Table 1.2,80
+Sarawak,Mukah,district,4,46.5,Table 1.2,80
+Sarawak,Kanowit,district,1,47.4,Table 1.2,80
+Sarawak,Kanowit,district,2,49.7,Table 1.2,80
+Sarawak,Kanowit,district,3,50.9,Table 1.2,80
+Sarawak,Kanowit,district,4,52.4,Table 1.2,80
+Sarawak,Bintulu,district,1,67.5,Table 1.2,80
+Sarawak,Bintulu,district,2,69.5,Table 1.2,80
+Sarawak,Bintulu,district,3,71.3,Table 1.2,80
+Sarawak,Bintulu,district,4,72.0,Table 1.2,80
+Sarawak,Tatau,district,1,48.4,Table 1.2,80
+Sarawak,Tatau,district,2,50.8,Table 1.2,80
+Sarawak,Tatau,district,3,52.5,Table 1.2,80
+Sarawak,Tatau,district,4,52.8,Table 1.2,80
+Sarawak,Kapit,district,1,48.4,Table 1.2,80
+Sarawak,Kapit,district,2,52.3,Table 1.2,80
+Sarawak,Kapit,district,3,53.5,Table 1.2,80
+Sarawak,Kapit,district,4,55.2,Table 1.2,80
+Sarawak,Song,district,1,44.6,Table 1.2,80
+Sarawak,Song,district,2,47.3,Table 1.2,80
+Sarawak,Song,district,3,47.9,Table 1.2,80
+Sarawak,Song,district,4,48.6,Table 1.2,80
+Sarawak,Belaga,district,1,39.2,Table 1.2,80
+Sarawak,Belaga,district,2,41.7,Table 1.2,80
+Sarawak,Belaga,district,3,43.4,Table 1.2,80
+Sarawak,Belaga,district,4,44.8,Table 1.2,80
+Sarawak,Miri,district,1,58.4,Table 1.2,80
+Sarawak,Miri,district,2,61.2,Table 1.2,80
+Sarawak,Miri,district,3,62.8,Table 1.2,80
+Sarawak,Miri,district,4,63.5,Table 1.2,80
+Sarawak,Marudi,district,1,47.0,Table 1.2,80
+Sarawak,Marudi,district,2,48.9,Table 1.2,80
+Sarawak,Marudi,district,3,49.6,Table 1.2,80
+Sarawak,Marudi,district,4,50.2,Table 1.2,80
+Sarawak,Limbang,district,1,48.7,Table 1.2,80
+Sarawak,Limbang,district,2,50.8,Table 1.2,80
+Sarawak,Limbang,district,3,52.9,Table 1.2,80
+Sarawak,Limbang,district,4,54.2,Table 1.2,80
+Sarawak,Lawas,district,1,53.9,Table 1.2,80
+Sarawak,Lawas,district,2,56.8,Table 1.2,80
+Sarawak,Lawas,district,3,58.8,Table 1.2,80
+Sarawak,Lawas,district,4,58.8,Table 1.2,80
+Sarawak,Matu,district,1,42.4,Table 1.2,80
+Sarawak,Matu,district,2,45.5,Table 1.2,80
+Sarawak,Matu,district,3,47.2,Table 1.2,80
+Sarawak,Matu,district,4,48.6,Table 1.2,80
+Sarawak,Asajaya,district,1,39.8,Table 1.2,80
+Sarawak,Asajaya,district,2,43.6,Table 1.2,80
+Sarawak,Asajaya,district,3,46.3,Table 1.2,80
+Sarawak,Asajaya,district,4,48.0,Table 1.2,80
+Sarawak,Pakan,district,1,33.7,Table 1.2,80
+Sarawak,Pakan,district,2,37.3,Table 1.2,80
+Sarawak,Pakan,district,3,39.1,Table 1.2,80
+Sarawak,Pakan,district,4,39.8,Table 1.2,80
+Sarawak,Selangau,district,1,42.0,Table 1.2,80
+Sarawak,Selangau,district,2,44.3,Table 1.2,80
+Sarawak,Selangau,district,3,45.6,Table 1.2,80
+Sarawak,Selangau,district,4,46.1,Table 1.2,80
+Sarawak,Tebedu,district,1,35.7,Table 1.2,80
+Sarawak,Tebedu,district,2,38.0,Table 1.2,80
+Sarawak,Tebedu,district,3,39.2,Table 1.2,80
+Sarawak,Tebedu,district,4,40.0,Table 1.2,80
+Sarawak,Pusa,district,1,41.0,Table 1.2,80
+Sarawak,Pusa,district,2,44.1,Table 1.2,80
+Sarawak,Pusa,district,3,46.2,Table 1.2,80
+Sarawak,Pusa,district,4,47.2,Table 1.2,80
+Sarawak,Kabong,district,1,35.7,Table 1.2,80
+Sarawak,Kabong,district,2,38.8,Table 1.2,80
+Sarawak,Kabong,district,3,41.1,Table 1.2,80
+Sarawak,Kabong,district,4,42.0,Table 1.2,80
+Sarawak,Tanjung Manis,district,1,40.1,Table 1.2,80
+Sarawak,Tanjung Manis,district,2,43.3,Table 1.2,80
+Sarawak,Tanjung Manis,district,3,44.6,Table 1.2,80
+Sarawak,Tanjung Manis,district,4,46.0,Table 1.2,80
+Sarawak,Sebauh,district,1,40.0,Table 1.2,80
+Sarawak,Sebauh,district,2,42.5,Table 1.2,80
+Sarawak,Sebauh,district,3,44.5,Table 1.2,80
+Sarawak,Sebauh,district,4,44.3,Table 1.2,80
+Sarawak,Bukit Mabong,district,1,43.7,Table 1.2,80
+Sarawak,Bukit Mabong,district,2,47.7,Table 1.2,80
+Sarawak,Bukit Mabong,district,3,50.3,Table 1.2,80
+Sarawak,Bukit Mabong,district,4,45.1,Table 1.2,80
+Sarawak,Subis,district,1,41.7,Table 1.2,80
+Sarawak,Subis,district,2,44.1,Table 1.2,80
+Sarawak,Subis,district,3,45.8,Table 1.2,80
+Sarawak,Subis,district,4,46.9,Table 1.2,80
+Sarawak,Beluru,district,1,37.1,Table 1.2,80
+Sarawak,Beluru,district,2,40.1,Table 1.2,80
+Sarawak,Beluru,district,3,41.8,Table 1.2,80
+Sarawak,Beluru,district,4,42.6,Table 1.2,80
+Sarawak,Telang Usan,district,1,45.0,Table 1.2,80
+Sarawak,Telang Usan,district,2,47.4,Table 1.2,80
+Sarawak,Telang Usan,district,3,48.7,Table 1.2,80
+Sarawak,Telang Usan,district,4,48.5,Table 1.2,80
+Sarawak,Gedong,district,1,31.0,Table 1.2,80
+Sarawak,Gedong,district,2,33.3,Table 1.2,80
+Sarawak,Gedong,district,3,35.1,Table 1.2,80
+Sarawak,Gedong,district,4,36.4,Table 1.2,80
+Sarawak,Sebuyau,district,1,29.1,Table 1.2,80
+Sarawak,Sebuyau,district,2,31.5,Table 1.2,80
+Sarawak,Sebuyau,district,3,33.1,Table 1.2,80
+Sarawak,Sebuyau,district,4,33.3,Table 1.2,80
+Sarawak,Siburan,district,1,32.7,Table 1.2,80
+Sarawak,Siburan,district,2,35.5,Table 1.2,80
+Sarawak,Siburan,district,3,38.1,Table 1.2,80
+Sarawak,Siburan,district,4,39.0,Table 1.2,80
+Sarawak,Pantu,district,1,27.8,Table 1.2,80
+Sarawak,Pantu,district,2,29.9,Table 1.2,80
+Sarawak,Pantu,district,3,31.0,Table 1.2,80
+Sarawak,Pantu,district,4,31.9,Table 1.2,80
+Sarawak,Lingga,district,1,28.3,Table 1.2,80
+Sarawak,Lingga,district,2,31.0,Table 1.2,80
+Sarawak,Lingga,district,3,33.3,Table 1.2,80
+Sarawak,Lingga,district,4,33.0,Table 1.2,80
+W.P. Kuala Lumpur,,state,1,100.0,Table 1.2,80
+W.P. Kuala Lumpur,,state,2,100.0,Table 1.2,80
+W.P. Kuala Lumpur,,state,3,100.0,Table 1.2,80
+W.P. Kuala Lumpur,,state,4,100.0,Table 1.2,80
+W.P. Labuan,,state,1,72.1,Table 1.2,80
+W.P. Labuan,,state,2,75.4,Table 1.2,80
+W.P. Labuan,,state,3,77.9,Table 1.2,80
+W.P. Labuan,,state,4,77.7,Table 1.2,80
+W.P. Putrajaya,,state,1,83.1,Table 1.2,80
+W.P. Putrajaya,,state,2,84.6,Table 1.2,80
+W.P. Putrajaya,,state,3,84.8,Table 1.2,80
+W.P. Putrajaya,,state,4,84.7,Table 1.2,80

@@ -1,0 +1,12 @@
+field_code,field_name_en,field_name_ms,classification
+00,Generic programmes and qualifications,Program dan kelayakan generik,ISCED-F 2013 broad field
+01,Education,Pendidikan,ISCED-F 2013 broad field
+02,Arts and humanities,Sastera dan kemanusiaan,ISCED-F 2013 broad field
+03,"Social sciences, journalism and information","Sains sosial, kewartawanan dan maklumat",ISCED-F 2013 broad field
+04,"Business, administration and law","Perniagaan, pentadbiran dan perundangan",ISCED-F 2013 broad field
+05,"Natural sciences, mathematics and statistics","Sains semulajadi, matematik dan statistik",ISCED-F 2013 broad field
+06,Information and communication technologies,Teknologi maklumat dan komunikasi,ISCED-F 2013 broad field
+07,"Engineering, manufacturing and construction","Kejuruteraan, pembuatan dan pembinaan",ISCED-F 2013 broad field
+08,"Agriculture, forestry, fisheries and veterinary","Pertanian, perhutanan, perikanan dan veterinar",ISCED-F 2013 broad field
+09,Health and welfare,Kesihatan dan kebajikan,ISCED-F 2013 broad field
+10,Services,Perkhidmatan,ISCED-F 2013 broad field

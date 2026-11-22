@@ -1,0 +1,17 @@
+state_code,state_name,is_federal_territory,mycol_region,mycol_region_note
+01,Johor,False,Southern,As defined in MyCOL 2024/2025
+02,Kedah,False,Northern,As defined in MyCOL 2024/2025
+03,Kelantan,False,Eastern,As defined in MyCOL 2024/2025
+04,Melaka,False,Central,As defined in MyCOL 2024/2025
+05,Negeri Sembilan,False,Central,As defined in MyCOL 2024/2025
+06,Pahang,False,Eastern,As defined in MyCOL 2024/2025
+07,Pulau Pinang,False,Northern,As defined in MyCOL 2024/2025
+08,Perak,False,Northern,As defined in MyCOL 2024/2025
+09,Perlis,False,Northern,As defined in MyCOL 2024/2025
+10,Selangor,False,Central,As defined in MyCOL 2024/2025
+11,Terengganu,False,Eastern,As defined in MyCOL 2024/2025
+12,Sabah,False,Sabah,As defined in MyCOL 2024/2025
+13,Sarawak,False,Sarawak,As defined in MyCOL 2024/2025
+14,W.P. Kuala Lumpur,True,Central,As defined in MyCOL 2024/2025
+15,W.P. Labuan,True,,Not assigned to a region in MyCOL 2024/2025
+16,W.P. Putrajaya,True,Central,As defined in MyCOL 2024/2025

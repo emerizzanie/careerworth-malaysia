@@ -1,0 +1,786 @@
+table,group,category_ms,category_en,level,year,value,unit,source_page,masco_major,state
+6i,Jumlah,Jumlah,Total,group,2020,1195.5,thousand persons,93,,
+6i,Jumlah,Jumlah,Total,group,2021,1446.3,thousand persons,93,,
+6i,Jumlah,Jumlah,Total,group,2022,1552.1,thousand persons,93,,
+6i,Jumlah,Jumlah,Total,group,2023,1540.9,thousand persons,93,,
+6i,Jumlah,Jumlah,Total,group,2024,1600.4,thousand persons,93,,
+6i,Jumlah,≤ 24,<=24,item,2020,198.7,thousand persons,93,,
+6i,Jumlah,≤ 24,<=24,item,2021,173.4,thousand persons,93,,
+6i,Jumlah,≤ 24,<=24,item,2022,192.3,thousand persons,93,,
+6i,Jumlah,≤ 24,<=24,item,2023,226.1,thousand persons,93,,
+6i,Jumlah,≤ 24,<=24,item,2024,260.1,thousand persons,93,,
+6i,Jumlah,25 - 34,25-34,item,2020,567.4,thousand persons,93,,
+6i,Jumlah,25 - 34,25-34,item,2021,709.6,thousand persons,93,,
+6i,Jumlah,25 - 34,25-34,item,2022,696.0,thousand persons,93,,
+6i,Jumlah,25 - 34,25-34,item,2023,700.9,thousand persons,93,,
+6i,Jumlah,25 - 34,25-34,item,2024,675.4,thousand persons,93,,
+6i,Jumlah,35 - 44,35-44,item,2020,291.6,thousand persons,93,,
+6i,Jumlah,35 - 44,35-44,item,2021,386.7,thousand persons,93,,
+6i,Jumlah,35 - 44,35-44,item,2022,484.3,thousand persons,93,,
+6i,Jumlah,35 - 44,35-44,item,2023,438.5,thousand persons,93,,
+6i,Jumlah,35 - 44,35-44,item,2024,449.5,thousand persons,93,,
+6i,Jumlah,≥ 45,>=45,item,2020,137.8,thousand persons,93,,
+6i,Jumlah,≥ 45,>=45,item,2021,176.5,thousand persons,93,,
+6i,Jumlah,≥ 45,>=45,item,2022,179.6,thousand persons,93,,
+6i,Jumlah,≥ 45,>=45,item,2023,175.3,thousand persons,93,,
+6i,Jumlah,≥ 45,>=45,item,2024,215.4,thousand persons,93,,
+6i,Ijazah,Ijazah,Degree,group,2020,415.9,thousand persons,93,,
+6i,Ijazah,Ijazah,Degree,group,2021,519.8,thousand persons,93,,
+6i,Ijazah,Ijazah,Degree,group,2022,686.1,thousand persons,93,,
+6i,Ijazah,Ijazah,Degree,group,2023,643.2,thousand persons,93,,
+6i,Ijazah,Ijazah,Degree,group,2024,598.3,thousand persons,93,,
+6i,Ijazah,≤ 24,<=24,item,2020,38.7,thousand persons,93,,
+6i,Ijazah,≤ 24,<=24,item,2021,29.4,thousand persons,93,,
+6i,Ijazah,≤ 24,<=24,item,2022,40.0,thousand persons,93,,
+6i,Ijazah,≤ 24,<=24,item,2023,52.4,thousand persons,93,,
+6i,Ijazah,≤ 24,<=24,item,2024,66.2,thousand persons,93,,
+6i,Ijazah,25 - 34,25-34,item,2020,224.8,thousand persons,93,,
+6i,Ijazah,25 - 34,25-34,item,2021,299.7,thousand persons,93,,
+6i,Ijazah,25 - 34,25-34,item,2022,318.0,thousand persons,93,,
+6i,Ijazah,25 - 34,25-34,item,2023,332.6,thousand persons,93,,
+6i,Ijazah,25 - 34,25-34,item,2024,267.1,thousand persons,93,,
+6i,Ijazah,35 - 44,35-44,item,2020,99.4,thousand persons,93,,
+6i,Ijazah,35 - 44,35-44,item,2021,135.2,thousand persons,93,,
+6i,Ijazah,35 - 44,35-44,item,2022,235.8,thousand persons,93,,
+6i,Ijazah,35 - 44,35-44,item,2023,176.7,thousand persons,93,,
+6i,Ijazah,35 - 44,35-44,item,2024,170.9,thousand persons,93,,
+6i,Ijazah,≥ 45,>=45,item,2020,53.0,thousand persons,93,,
+6i,Ijazah,≥ 45,>=45,item,2021,55.5,thousand persons,93,,
+6i,Ijazah,≥ 45,>=45,item,2022,92.3,thousand persons,93,,
+6i,Ijazah,≥ 45,>=45,item,2023,81.5,thousand persons,93,,
+6i,Ijazah,≥ 45,>=45,item,2024,94.1,thousand persons,93,,
+6i,Diploma,Diploma,Diploma,group,2020,779.6,thousand persons,93,,
+6i,Diploma,Diploma,Diploma,group,2021,926.5,thousand persons,93,,
+6i,Diploma,Diploma,Diploma,group,2022,866.0,thousand persons,93,,
+6i,Diploma,Diploma,Diploma,group,2023,897.7,thousand persons,93,,
+6i,Diploma,Diploma,Diploma,group,2024,1002.1,thousand persons,93,,
+6i,Diploma,≤ 24,<=24,item,2020,160.0,thousand persons,93,,
+6i,Diploma,≤ 24,<=24,item,2021,144.0,thousand persons,93,,
+6i,Diploma,≤ 24,<=24,item,2022,152.3,thousand persons,93,,
+6i,Diploma,≤ 24,<=24,item,2023,173.7,thousand persons,93,,
+6i,Diploma,≤ 24,<=24,item,2024,193.9,thousand persons,93,,
+6i,Diploma,25 - 34,25-34,item,2020,342.6,thousand persons,93,,
+6i,Diploma,25 - 34,25-34,item,2021,410.0,thousand persons,93,,
+6i,Diploma,25 - 34,25-34,item,2022,378.0,thousand persons,93,,
+6i,Diploma,25 - 34,25-34,item,2023,368.3,thousand persons,93,,
+6i,Diploma,25 - 34,25-34,item,2024,408.3,thousand persons,93,,
+6i,Diploma,35 - 44,35-44,item,2020,192.2,thousand persons,93,,
+6i,Diploma,35 - 44,35-44,item,2021,251.5,thousand persons,93,,
+6i,Diploma,35 - 44,35-44,item,2022,248.5,thousand persons,93,,
+6i,Diploma,35 - 44,35-44,item,2023,261.8,thousand persons,93,,
+6i,Diploma,35 - 44,35-44,item,2024,278.6,thousand persons,93,,
+6i,Diploma,≥ 45,>=45,item,2020,84.8,thousand persons,93,,
+6i,Diploma,≥ 45,>=45,item,2021,121.0,thousand persons,93,,
+6i,Diploma,≥ 45,>=45,item,2022,87.3,thousand persons,93,,
+6i,Diploma,≥ 45,>=45,item,2023,93.8,thousand persons,93,,
+6i,Diploma,≥ 45,>=45,item,2024,121.3,thousand persons,93,,
+6j,Jumlah,Jumlah,Total,group,2020,29.5,percent,94,,
+6j,Jumlah,Jumlah,Total,group,2021,33.8,percent,94,,
+6j,Jumlah,Jumlah,Total,group,2022,34.2,percent,94,,
+6j,Jumlah,Jumlah,Total,group,2023,32.4,percent,94,,
+6j,Jumlah,Jumlah,Total,group,2024,32.2,percent,94,,
+6j,Jumlah,≤ 24,<=24,item,2020,63.4,percent,94,,
+6j,Jumlah,≤ 24,<=24,item,2021,56.1,percent,94,,
+6j,Jumlah,≤ 24,<=24,item,2022,62.3,percent,94,,
+6j,Jumlah,≤ 24,<=24,item,2023,67.0,percent,94,,
+6j,Jumlah,≤ 24,<=24,item,2024,66.0,percent,94,,
+6j,Jumlah,25 - 34,25-34,item,2020,35.0,percent,94,,
+6j,Jumlah,25 - 34,25-34,item,2021,41.7,percent,94,,
+6j,Jumlah,25 - 34,25-34,item,2022,40.1,percent,94,,
+6j,Jumlah,25 - 34,25-34,item,2023,40.5,percent,94,,
+6j,Jumlah,25 - 34,25-34,item,2024,33.1,percent,94,,
+6j,Jumlah,35 - 44,35-44,item,2020,22.3,percent,94,,
+6j,Jumlah,35 - 44,35-44,item,2021,27.4,percent,94,,
+6j,Jumlah,35 - 44,35-44,item,2022,31.7,percent,94,,
+6j,Jumlah,35 - 44,35-44,item,2023,26.6,percent,94,,
+6j,Jumlah,35 - 44,35-44,item,2024,22.1,percent,94,,
+6j,Jumlah,≥ 45,>=45,item,2020,17.0,percent,94,,
+6j,Jumlah,≥ 45,>=45,item,2021,20.6,percent,94,,
+6j,Jumlah,≥ 45,>=45,item,2022,18.6,percent,94,,
+6j,Jumlah,≥ 45,>=45,item,2023,16.9,percent,94,,
+6j,Jumlah,≥ 45,>=45,item,2024,18.6,percent,94,,
+6j,Ijazah,Ijazah,Degree,group,2020,18.5,percent,94,,
+6j,Ijazah,Ijazah,Degree,group,2021,21.6,percent,94,,
+6j,Ijazah,Ijazah,Degree,group,2022,26.9,percent,94,,
+6j,Ijazah,Ijazah,Degree,group,2023,23.8,percent,94,,
+6j,Ijazah,Ijazah,Degree,group,2024,21.0,percent,94,,
+6j,Ijazah,≤ 24,<=24,item,2020,46.3,percent,94,,
+6j,Ijazah,≤ 24,<=24,item,2021,36.4,percent,94,,
+6j,Ijazah,≤ 24,<=24,item,2022,46.2,percent,94,,
+6j,Ijazah,≤ 24,<=24,item,2023,51.8,percent,94,,
+6j,Ijazah,≤ 24,<=24,item,2024,51.3,percent,94,,
+6j,Ijazah,25 - 34,25-34,item,2020,25.2,percent,94,,
+6j,Ijazah,25 - 34,25-34,item,2021,31.3,percent,94,,
+6j,Ijazah,25 - 34,25-34,item,2022,34.2,percent,94,,
+6j,Ijazah,25 - 34,25-34,item,2023,34.7,percent,94,,
+6j,Ijazah,25 - 34,25-34,item,2024,22.4,percent,94,,
+6j,Ijazah,35 - 44,35-44,item,2020,13.0,percent,94,,
+6j,Ijazah,35 - 44,35-44,item,2021,16.2,percent,94,,
+6j,Ijazah,35 - 44,35-44,item,2022,25.7,percent,94,,
+6j,Ijazah,35 - 44,35-44,item,2023,18.0,percent,94,,
+6j,Ijazah,35 - 44,35-44,item,2024,13.6,percent,94,,
+6j,Ijazah,≥ 45,>=45,item,2020,10.4,percent,94,,
+6j,Ijazah,≥ 45,>=45,item,2021,10.5,percent,94,,
+6j,Ijazah,≥ 45,>=45,item,2022,14.9,percent,94,,
+6j,Ijazah,≥ 45,>=45,item,2023,12.3,percent,94,,
+6j,Ijazah,≥ 45,>=45,item,2024,12.4,percent,94,,
+6j,Diploma,Diploma,Diploma,group,2020,43.3,percent,94,,
+6j,Diploma,Diploma,Diploma,group,2021,49.4,percent,94,,
+6j,Diploma,Diploma,Diploma,group,2022,43.7,percent,94,,
+6j,Diploma,Diploma,Diploma,group,2023,43.7,percent,94,,
+6j,Diploma,Diploma,Diploma,group,2024,47.1,percent,94,,
+6j,Diploma,≤ 24,<=24,item,2020,69.5,percent,94,,
+6j,Diploma,≤ 24,<=24,item,2021,63.1,percent,94,,
+6j,Diploma,≤ 24,<=24,item,2022,68.5,percent,94,,
+6j,Diploma,≤ 24,<=24,item,2023,73.5,percent,94,,
+6j,Diploma,≤ 24,<=24,item,2024,73.1,percent,94,,
+6j,Diploma,25 - 34,25-34,item,2020,47.0,percent,94,,
+6j,Diploma,25 - 34,25-34,item,2021,55.1,percent,94,,
+6j,Diploma,25 - 34,25-34,item,2022,47.0,percent,94,,
+6j,Diploma,25 - 34,25-34,item,2023,47.6,percent,94,,
+6j,Diploma,25 - 34,25-34,item,2024,46.8,percent,94,,
+6j,Diploma,35 - 44,35-44,item,2020,35.4,percent,94,,
+6j,Diploma,35 - 44,35-44,item,2021,43.8,percent,94,,
+6j,Diploma,35 - 44,35-44,item,2022,40.7,percent,94,,
+6j,Diploma,35 - 44,35-44,item,2023,39.2,percent,94,,
+6j,Diploma,35 - 44,35-44,item,2024,35.2,percent,94,,
+6j,Diploma,≥ 45,>=45,item,2020,28.2,percent,94,,
+6j,Diploma,≥ 45,>=45,item,2021,36.9,percent,94,,
+6j,Diploma,≥ 45,>=45,item,2022,25.4,percent,94,,
+6j,Diploma,≥ 45,>=45,item,2023,24.8,percent,94,,
+6j,Diploma,≥ 45,>=45,item,2024,29.1,percent,94,,
+10a,Jumlah,Jumlah,Total,group,2020,4466.0,RM/month (mean),141,,
+10a,Jumlah,Jumlah,Total,group,2021,4542.0,RM/month (mean),141,,
+10a,Jumlah,Jumlah,Total,group,2022,4747.0,RM/month (mean),141,,
+10a,Jumlah,Jumlah,Total,group,2023,4933.0,RM/month (mean),141,,
+10a,Jumlah,Jumlah,Total,group,2024,5330.0,RM/month (mean),141,,
+10a,Jumlah,≤ 24,<=24,item,2020,1951.0,RM/month (mean),141,,
+10a,Jumlah,≤ 24,<=24,item,2021,1976.0,RM/month (mean),141,,
+10a,Jumlah,≤ 24,<=24,item,2022,2088.0,RM/month (mean),141,,
+10a,Jumlah,≤ 24,<=24,item,2023,2242.0,RM/month (mean),141,,
+10a,Jumlah,≤ 24,<=24,item,2024,2456.0,RM/month (mean),141,,
+10a,Jumlah,25 - 34,25-34,item,2020,3413.0,RM/month (mean),141,,
+10a,Jumlah,25 - 34,25-34,item,2021,3522.0,RM/month (mean),141,,
+10a,Jumlah,25 - 34,25-34,item,2022,3580.0,RM/month (mean),141,,
+10a,Jumlah,25 - 34,25-34,item,2023,3820.0,RM/month (mean),141,,
+10a,Jumlah,25 - 34,25-34,item,2024,4126.0,RM/month (mean),141,,
+10a,Jumlah,35 - 44,35-44,item,2020,5358.0,RM/month (mean),141,,
+10a,Jumlah,35 - 44,35-44,item,2021,5362.0,RM/month (mean),141,,
+10a,Jumlah,35 - 44,35-44,item,2022,5475.0,RM/month (mean),141,,
+10a,Jumlah,35 - 44,35-44,item,2023,5663.0,RM/month (mean),141,,
+10a,Jumlah,35 - 44,35-44,item,2024,5970.0,RM/month (mean),141,,
+10a,Jumlah,≥ 45,>=45,item,2020,6914.0,RM/month (mean),141,,
+10a,Jumlah,≥ 45,>=45,item,2021,6987.0,RM/month (mean),141,,
+10a,Jumlah,≥ 45,>=45,item,2022,7159.0,RM/month (mean),141,,
+10a,Jumlah,≥ 45,>=45,item,2023,7442.0,RM/month (mean),141,,
+10a,Jumlah,≥ 45,>=45,item,2024,7660.0,RM/month (mean),141,,
+10b,Jumlah,Jumlah,Total,group,2020,3711.0,RM/month (median),141,,
+10b,Jumlah,Jumlah,Total,group,2021,3956.0,RM/month (median),141,,
+10b,Jumlah,Jumlah,Total,group,2022,4265.0,RM/month (median),141,,
+10b,Jumlah,Jumlah,Total,group,2023,4409.0,RM/month (median),141,,
+10b,Jumlah,Jumlah,Total,group,2024,4521.0,RM/month (median),141,,
+10b,Jumlah,≤ 24,<=24,item,2020,1520.0,RM/month (median),141,,
+10b,Jumlah,≤ 24,<=24,item,2021,1618.0,RM/month (median),141,,
+10b,Jumlah,≤ 24,<=24,item,2022,1689.0,RM/month (median),141,,
+10b,Jumlah,≤ 24,<=24,item,2023,1747.0,RM/month (median),141,,
+10b,Jumlah,≤ 24,<=24,item,2024,2031.0,RM/month (median),141,,
+10b,Jumlah,25 - 34,25-34,item,2020,3005.0,RM/month (median),141,,
+10b,Jumlah,25 - 34,25-34,item,2021,3245.0,RM/month (median),141,,
+10b,Jumlah,25 - 34,25-34,item,2022,3368.0,RM/month (median),141,,
+10b,Jumlah,25 - 34,25-34,item,2023,3468.0,RM/month (median),141,,
+10b,Jumlah,25 - 34,25-34,item,2024,3505.0,RM/month (median),141,,
+10b,Jumlah,35 - 44,35-44,item,2020,4838.0,RM/month (median),141,,
+10b,Jumlah,35 - 44,35-44,item,2021,5061.0,RM/month (median),141,,
+10b,Jumlah,35 - 44,35-44,item,2022,5305.0,RM/month (median),141,,
+10b,Jumlah,35 - 44,35-44,item,2023,5361.0,RM/month (median),141,,
+10b,Jumlah,35 - 44,35-44,item,2024,5522.0,RM/month (median),141,,
+10b,Jumlah,≥ 45,>=45,item,2020,6189.0,RM/month (median),141,,
+10b,Jumlah,≥ 45,>=45,item,2021,6538.0,RM/month (median),141,,
+10b,Jumlah,≥ 45,>=45,item,2022,6975.0,RM/month (median),141,,
+10b,Jumlah,≥ 45,>=45,item,2023,7050.0,RM/month (median),141,,
+10b,Jumlah,≥ 45,>=45,item,2024,7191.0,RM/month (median),141,,
+10e,Jumlah,Jumlah,Total,group,2020,4466.0,RM/month (mean),142,,
+10e,Jumlah,Jumlah,Total,group,2021,4542.0,RM/month (mean),142,,
+10e,Jumlah,Jumlah,Total,group,2022,4747.0,RM/month (mean),142,,
+10e,Jumlah,Jumlah,Total,group,2023,4933.0,RM/month (mean),142,,
+10e,Jumlah,Jumlah,Total,group,2024,5330.0,RM/month (mean),142,,
+10e,Jumlah,Lelaki,Male,item,2020,4910.0,RM/month (mean),142,,
+10e,Jumlah,Lelaki,Male,item,2021,5004.0,RM/month (mean),142,,
+10e,Jumlah,Lelaki,Male,item,2022,5199.0,RM/month (mean),142,,
+10e,Jumlah,Lelaki,Male,item,2023,5541.0,RM/month (mean),142,,
+10e,Jumlah,Lelaki,Male,item,2024,5816.0,RM/month (mean),142,,
+10e,Jumlah,Perempuan,Female,item,2020,4190.0,RM/month (mean),142,,
+10e,Jumlah,Perempuan,Female,item,2021,4254.0,RM/month (mean),142,,
+10e,Jumlah,Perempuan,Female,item,2022,4435.0,RM/month (mean),142,,
+10e,Jumlah,Perempuan,Female,item,2023,4683.0,RM/month (mean),142,,
+10e,Jumlah,Perempuan,Female,item,2024,4910.0,RM/month (mean),142,,
+10e,Ijazah,Ijazah,Degree,group,2020,5492.0,RM/month (mean),142,,
+10e,Ijazah,Ijazah,Degree,group,2021,5519.0,RM/month (mean),142,,
+10e,Ijazah,Ijazah,Degree,group,2022,5607.0,RM/month (mean),142,,
+10e,Ijazah,Ijazah,Degree,group,2023,5979.0,RM/month (mean),142,,
+10e,Ijazah,Ijazah,Degree,group,2024,6247.0,RM/month (mean),142,,
+10e,Ijazah,Lelaki,Male,item,2020,6291.0,RM/month (mean),142,,
+10e,Ijazah,Lelaki,Male,item,2021,6323.0,RM/month (mean),142,,
+10e,Ijazah,Lelaki,Male,item,2022,6334.0,RM/month (mean),142,,
+10e,Ijazah,Lelaki,Male,item,2023,6514.0,RM/month (mean),142,,
+10e,Ijazah,Lelaki,Male,item,2024,6949.0,RM/month (mean),142,,
+10e,Ijazah,Perempuan,Female,item,2020,4898.0,RM/month (mean),142,,
+10e,Ijazah,Perempuan,Female,item,2021,4927.0,RM/month (mean),142,,
+10e,Ijazah,Perempuan,Female,item,2022,5016.0,RM/month (mean),142,,
+10e,Ijazah,Perempuan,Female,item,2023,5284.0,RM/month (mean),142,,
+10e,Ijazah,Perempuan,Female,item,2024,5697.0,RM/month (mean),142,,
+10e,Diploma,Diploma,Diploma,group,2020,3172.0,RM/month (mean),142,,
+10e,Diploma,Diploma,Diploma,group,2021,3343.0,RM/month (mean),142,,
+10e,Diploma,Diploma,Diploma,group,2022,3533.0,RM/month (mean),142,,
+10e,Diploma,Diploma,Diploma,group,2023,3769.0,RM/month (mean),142,,
+10e,Diploma,Diploma,Diploma,group,2024,4080.0,RM/month (mean),142,,
+10e,Diploma,Lelaki,Male,item,2020,3327.0,RM/month (mean),142,,
+10e,Diploma,Lelaki,Male,item,2021,3518.0,RM/month (mean),142,,
+10e,Diploma,Lelaki,Male,item,2022,3771.0,RM/month (mean),142,,
+10e,Diploma,Lelaki,Male,item,2023,4201.0,RM/month (mean),142,,
+10e,Diploma,Lelaki,Male,item,2024,4451.0,RM/month (mean),142,,
+10e,Diploma,Perempuan,Female,item,2020,3071.0,RM/month (mean),142,,
+10e,Diploma,Perempuan,Female,item,2021,3220.0,RM/month (mean),142,,
+10e,Diploma,Perempuan,Female,item,2022,3376.0,RM/month (mean),142,,
+10e,Diploma,Perempuan,Female,item,2023,3516.0,RM/month (mean),142,,
+10e,Diploma,Perempuan,Female,item,2024,3712.0,RM/month (mean),142,,
+10f,Jumlah,Jumlah,Total,group,2020,3711.0,RM/month (median),143,,
+10f,Jumlah,Jumlah,Total,group,2021,3956.0,RM/month (median),143,,
+10f,Jumlah,Jumlah,Total,group,2022,4265.0,RM/month (median),143,,
+10f,Jumlah,Jumlah,Total,group,2023,4409.0,RM/month (median),143,,
+10f,Jumlah,Jumlah,Total,group,2024,4521.0,RM/month (median),143,,
+10f,Jumlah,Lelaki,Male,item,2020,3948.0,RM/month (median),143,,
+10f,Jumlah,Lelaki,Male,item,2021,4155.0,RM/month (median),143,,
+10f,Jumlah,Lelaki,Male,item,2022,4457.0,RM/month (median),143,,
+10f,Jumlah,Lelaki,Male,item,2023,4800.0,RM/month (median),143,,
+10f,Jumlah,Lelaki,Male,item,2024,5206.0,RM/month (median),143,,
+10f,Jumlah,Perempuan,Female,item,2020,3627.0,RM/month (median),143,,
+10f,Jumlah,Perempuan,Female,item,2021,3798.0,RM/month (median),143,,
+10f,Jumlah,Perempuan,Female,item,2022,4049.0,RM/month (median),143,,
+10f,Jumlah,Perempuan,Female,item,2023,4350.0,RM/month (median),143,,
+10f,Jumlah,Perempuan,Female,item,2024,4508.0,RM/month (median),143,,
+10f,Ijazah,Ijazah,Degree,group,2020,4661.0,RM/month (median),143,,
+10f,Ijazah,Ijazah,Degree,group,2021,4825.0,RM/month (median),143,,
+10f,Ijazah,Ijazah,Degree,group,2022,5024.0,RM/month (median),143,,
+10f,Ijazah,Ijazah,Degree,group,2023,5146.0,RM/month (median),143,,
+10f,Ijazah,Ijazah,Degree,group,2024,5724.0,RM/month (median),143,,
+10f,Ijazah,Lelaki,Male,item,2020,5146.0,RM/month (median),143,,
+10f,Ijazah,Lelaki,Male,item,2021,5339.0,RM/month (median),143,,
+10f,Ijazah,Lelaki,Male,item,2022,5373.0,RM/month (median),143,,
+10f,Ijazah,Lelaki,Male,item,2023,5465.0,RM/month (median),143,,
+10f,Ijazah,Lelaki,Male,item,2024,5910.0,RM/month (median),143,,
+10f,Ijazah,Perempuan,Female,item,2020,4322.0,RM/month (median),143,,
+10f,Ijazah,Perempuan,Female,item,2021,4449.0,RM/month (median),143,,
+10f,Ijazah,Perempuan,Female,item,2022,4675.0,RM/month (median),143,,
+10f,Ijazah,Perempuan,Female,item,2023,4945.0,RM/month (median),143,,
+10f,Ijazah,Perempuan,Female,item,2024,5227.0,RM/month (median),143,,
+10f,Diploma,Diploma,Diploma,group,2020,2796.0,RM/month (median),143,,
+10f,Diploma,Diploma,Diploma,group,2021,2823.0,RM/month (median),143,,
+10f,Diploma,Diploma,Diploma,group,2022,3072.0,RM/month (median),143,,
+10f,Diploma,Diploma,Diploma,group,2023,3121.0,RM/month (median),143,,
+10f,Diploma,Diploma,Diploma,group,2024,3390.0,RM/month (median),143,,
+10f,Diploma,Lelaki,Male,item,2020,2868.0,RM/month (median),143,,
+10f,Diploma,Lelaki,Male,item,2021,2902.0,RM/month (median),143,,
+10f,Diploma,Lelaki,Male,item,2022,3204.0,RM/month (median),143,,
+10f,Diploma,Lelaki,Male,item,2023,3393.0,RM/month (median),143,,
+10f,Diploma,Lelaki,Male,item,2024,3590.0,RM/month (median),143,,
+10f,Diploma,Perempuan,Female,item,2020,2755.0,RM/month (median),143,,
+10f,Diploma,Perempuan,Female,item,2021,2771.0,RM/month (median),143,,
+10f,Diploma,Perempuan,Female,item,2022,2901.0,RM/month (median),143,,
+10f,Diploma,Perempuan,Female,item,2023,3024.0,RM/month (median),143,,
+10f,Diploma,Perempuan,Female,item,2024,3182.0,RM/month (median),143,,
+10g,Jumlah,Jumlah,Total,group,2020,4466.0,RM/month (mean),143,,
+10g,Jumlah,Jumlah,Total,group,2021,4542.0,RM/month (mean),143,,
+10g,Jumlah,Jumlah,Total,group,2022,4747.0,RM/month (mean),143,,
+10g,Jumlah,Jumlah,Total,group,2023,4933.0,RM/month (mean),143,,
+10g,Jumlah,Jumlah,Total,group,2024,5330.0,RM/month (mean),143,,
+10g,Jumlah,Bandar,Urban,item,2020,4697.0,RM/month (mean),143,,
+10g,Jumlah,Bandar,Urban,item,2021,4767.0,RM/month (mean),143,,
+10g,Jumlah,Bandar,Urban,item,2022,4906.0,RM/month (mean),143,,
+10g,Jumlah,Bandar,Urban,item,2023,5209.0,RM/month (mean),143,,
+10g,Jumlah,Bandar,Urban,item,2024,5428.0,RM/month (mean),143,,
+10g,Jumlah,Luar Bandar,Rural,item,2020,3664.0,RM/month (mean),143,,
+10g,Jumlah,Luar Bandar,Rural,item,2021,3758.0,RM/month (mean),143,,
+10g,Jumlah,Luar Bandar,Rural,item,2022,3846.0,RM/month (mean),143,,
+10g,Jumlah,Luar Bandar,Rural,item,2023,4019.0,RM/month (mean),143,,
+10g,Jumlah,Luar Bandar,Rural,item,2024,4283.0,RM/month (mean),143,,
+10g,Ijazah,Ijazah,Degree,group,2020,5492.0,RM/month (mean),143,,
+10g,Ijazah,Ijazah,Degree,group,2021,5519.0,RM/month (mean),143,,
+10g,Ijazah,Ijazah,Degree,group,2022,5607.0,RM/month (mean),143,,
+10g,Ijazah,Ijazah,Degree,group,2023,5979.0,RM/month (mean),143,,
+10g,Ijazah,Ijazah,Degree,group,2024,6247.0,RM/month (mean),143,,
+10g,Ijazah,Bandar,Urban,item,2020,5656.0,RM/month (mean),143,,
+10g,Ijazah,Bandar,Urban,item,2021,5680.0,RM/month (mean),143,,
+10g,Ijazah,Bandar,Urban,item,2022,5698.0,RM/month (mean),143,,
+10g,Ijazah,Bandar,Urban,item,2023,6069.0,RM/month (mean),143,,
+10g,Ijazah,Bandar,Urban,item,2024,6335.0,RM/month (mean),143,,
+10g,Ijazah,Luar Bandar,Rural,item,2020,4657.0,RM/month (mean),143,,
+10g,Ijazah,Luar Bandar,Rural,item,2021,4732.0,RM/month (mean),143,,
+10g,Ijazah,Luar Bandar,Rural,item,2022,4722.0,RM/month (mean),143,,
+10g,Ijazah,Luar Bandar,Rural,item,2023,4834.0,RM/month (mean),143,,
+10g,Ijazah,Luar Bandar,Rural,item,2024,5172.0,RM/month (mean),143,,
+10g,Diploma,Diploma,Diploma,group,2020,3172.0,RM/month (mean),143,,
+10g,Diploma,Diploma,Diploma,group,2021,3343.0,RM/month (mean),143,,
+10g,Diploma,Diploma,Diploma,group,2022,3533.0,RM/month (mean),143,,
+10g,Diploma,Diploma,Diploma,group,2023,3769.0,RM/month (mean),143,,
+10g,Diploma,Diploma,Diploma,group,2024,4080.0,RM/month (mean),143,,
+10g,Diploma,Bandar,Urban,item,2020,3308.0,RM/month (mean),143,,
+10g,Diploma,Bandar,Urban,item,2021,3480.0,RM/month (mean),143,,
+10g,Diploma,Bandar,Urban,item,2022,3615.0,RM/month (mean),143,,
+10g,Diploma,Bandar,Urban,item,2023,3784.0,RM/month (mean),143,,
+10g,Diploma,Bandar,Urban,item,2024,4160.0,RM/month (mean),143,,
+10g,Diploma,Luar Bandar,Rural,item,2020,2606.0,RM/month (mean),143,,
+10g,Diploma,Luar Bandar,Rural,item,2021,2694.0,RM/month (mean),143,,
+10g,Diploma,Luar Bandar,Rural,item,2022,2924.0,RM/month (mean),143,,
+10g,Diploma,Luar Bandar,Rural,item,2023,3024.0,RM/month (mean),143,,
+10g,Diploma,Luar Bandar,Rural,item,2024,3339.0,RM/month (mean),143,,
+10h,Jumlah,Jumlah,Total,group,2020,3711.0,RM/month (median),144,,
+10h,Jumlah,Jumlah,Total,group,2021,3956.0,RM/month (median),144,,
+10h,Jumlah,Jumlah,Total,group,2022,4265.0,RM/month (median),144,,
+10h,Jumlah,Jumlah,Total,group,2023,4409.0,RM/month (median),144,,
+10h,Jumlah,Jumlah,Total,group,2024,4521.0,RM/month (median),144,,
+10h,Jumlah,Bandar,Urban,item,2020,3928.0,RM/month (median),144,,
+10h,Jumlah,Bandar,Urban,item,2021,4140.0,RM/month (median),144,,
+10h,Jumlah,Bandar,Urban,item,2022,4403.0,RM/month (median),144,,
+10h,Jumlah,Bandar,Urban,item,2023,4637.0,RM/month (median),144,,
+10h,Jumlah,Bandar,Urban,item,2024,4706.0,RM/month (median),144,,
+10h,Jumlah,Luar Bandar,Rural,item,2020,3026.0,RM/month (median),144,,
+10h,Jumlah,Luar Bandar,Rural,item,2021,3164.0,RM/month (median),144,,
+10h,Jumlah,Luar Bandar,Rural,item,2022,3391.0,RM/month (median),144,,
+10h,Jumlah,Luar Bandar,Rural,item,2023,3426.0,RM/month (median),144,,
+10h,Jumlah,Luar Bandar,Rural,item,2024,3503.0,RM/month (median),144,,
+10h,Ijazah,Ijazah,Degree,group,2020,4661.0,RM/month (median),144,,
+10h,Ijazah,Ijazah,Degree,group,2021,4825.0,RM/month (median),144,,
+10h,Ijazah,Ijazah,Degree,group,2022,5024.0,RM/month (median),144,,
+10h,Ijazah,Ijazah,Degree,group,2023,5146.0,RM/month (median),144,,
+10h,Ijazah,Ijazah,Degree,group,2024,5724.0,RM/month (median),144,,
+10h,Ijazah,Bandar,Urban,item,2020,4763.0,RM/month (median),144,,
+10h,Ijazah,Bandar,Urban,item,2021,4938.0,RM/month (median),144,,
+10h,Ijazah,Bandar,Urban,item,2022,5075.0,RM/month (median),144,,
+10h,Ijazah,Bandar,Urban,item,2023,5340.0,RM/month (median),144,,
+10h,Ijazah,Bandar,Urban,item,2024,5724.0,RM/month (median),144,,
+10h,Ijazah,Luar Bandar,Rural,item,2020,4226.0,RM/month (median),144,,
+10h,Ijazah,Luar Bandar,Rural,item,2021,4368.0,RM/month (median),144,,
+10h,Ijazah,Luar Bandar,Rural,item,2022,4207.0,RM/month (median),144,,
+10h,Ijazah,Luar Bandar,Rural,item,2023,4352.0,RM/month (median),144,,
+10h,Ijazah,Luar Bandar,Rural,item,2024,4587.0,RM/month (median),144,,
+10h,Diploma,Diploma,Diploma,group,2020,2796.0,RM/month (median),144,,
+10h,Diploma,Diploma,Diploma,group,2021,2823.0,RM/month (median),144,,
+10h,Diploma,Diploma,Diploma,group,2022,3072.0,RM/month (median),144,,
+10h,Diploma,Diploma,Diploma,group,2023,3121.0,RM/month (median),144,,
+10h,Diploma,Diploma,Diploma,group,2024,3390.0,RM/month (median),144,,
+10h,Diploma,Bandar,Urban,item,2020,2942.0,RM/month (median),144,,
+10h,Diploma,Bandar,Urban,item,2021,2969.0,RM/month (median),144,,
+10h,Diploma,Bandar,Urban,item,2022,3149.0,RM/month (median),144,,
+10h,Diploma,Bandar,Urban,item,2023,3291.0,RM/month (median),144,,
+10h,Diploma,Bandar,Urban,item,2024,3454.0,RM/month (median),144,,
+10h,Diploma,Luar Bandar,Rural,item,2020,2185.0,RM/month (median),144,,
+10h,Diploma,Luar Bandar,Rural,item,2021,2201.0,RM/month (median),144,,
+10h,Diploma,Luar Bandar,Rural,item,2022,2403.0,RM/month (median),144,,
+10h,Diploma,Luar Bandar,Rural,item,2023,2417.0,RM/month (median),144,,
+10h,Diploma,Luar Bandar,Rural,item,2024,2723.0,RM/month (median),144,,
+10i,Jumlah,Jumlah,Total,group,2020,4466.0,RM/month (mean),144,,
+10i,Jumlah,Jumlah,Total,group,2021,4542.0,RM/month (mean),144,,
+10i,Jumlah,Jumlah,Total,group,2022,4747.0,RM/month (mean),144,,
+10i,Jumlah,Jumlah,Total,group,2023,4933.0,RM/month (mean),144,,
+10i,Jumlah,Jumlah,Total,group,2024,5330.0,RM/month (mean),144,,
+10i,Jumlah,Mahir,Skilled,item,2020,5398.0,RM/month (mean),144,,
+10i,Jumlah,Mahir,Skilled,item,2021,5525.0,RM/month (mean),144,,
+10i,Jumlah,Mahir,Skilled,item,2022,5848.0,RM/month (mean),144,,
+10i,Jumlah,Mahir,Skilled,item,2023,6149.0,RM/month (mean),144,,
+10i,Jumlah,Mahir,Skilled,item,2024,6243.0,RM/month (mean),144,,
+10i,Jumlah,Separuh mahir,Semi-skilled,item,2020,2444.0,RM/month (mean),144,,
+10i,Jumlah,Separuh mahir,Semi-skilled,item,2021,2506.0,RM/month (mean),144,,
+10i,Jumlah,Separuh mahir,Semi-skilled,item,2022,2733.0,RM/month (mean),144,,
+10i,Jumlah,Separuh mahir,Semi-skilled,item,2023,2851.0,RM/month (mean),144,,
+10i,Jumlah,Separuh mahir,Semi-skilled,item,2024,2953.0,RM/month (mean),144,,
+10i,Jumlah,Berkemahiran rendah,Low-skilled,item,2020,1933.0,RM/month (mean),144,,
+10i,Jumlah,Berkemahiran rendah,Low-skilled,item,2021,2002.0,RM/month (mean),144,,
+10i,Jumlah,Berkemahiran rendah,Low-skilled,item,2022,2199.0,RM/month (mean),144,,
+10i,Jumlah,Berkemahiran rendah,Low-skilled,item,2023,2271.0,RM/month (mean),144,,
+10i,Jumlah,Berkemahiran rendah,Low-skilled,item,2024,2370.0,RM/month (mean),144,,
+10j,Jumlah,Jumlah,Total,group,2020,3711.0,RM/month (median),144,,
+10j,Jumlah,Jumlah,Total,group,2021,3956.0,RM/month (median),144,,
+10j,Jumlah,Jumlah,Total,group,2022,4265.0,RM/month (median),144,,
+10j,Jumlah,Jumlah,Total,group,2023,4409.0,RM/month (median),144,,
+10j,Jumlah,Jumlah,Total,group,2024,4521.0,RM/month (median),144,,
+10j,Jumlah,Mahir,Skilled,item,2020,4711.0,RM/month (median),144,,
+10j,Jumlah,Mahir,Skilled,item,2021,4975.0,RM/month (median),144,,
+10j,Jumlah,Mahir,Skilled,item,2022,5467.0,RM/month (median),144,,
+10j,Jumlah,Mahir,Skilled,item,2023,5663.0,RM/month (median),144,,
+10j,Jumlah,Mahir,Skilled,item,2024,5723.0,RM/month (median),144,,
+10j,Jumlah,Separuh mahir,Semi-skilled,item,2020,2002.0,RM/month (median),144,,
+10j,Jumlah,Separuh mahir,Semi-skilled,item,2021,2112.0,RM/month (median),144,,
+10j,Jumlah,Separuh mahir,Semi-skilled,item,2022,2276.0,RM/month (median),144,,
+10j,Jumlah,Separuh mahir,Semi-skilled,item,2023,2375.0,RM/month (median),144,,
+10j,Jumlah,Separuh mahir,Semi-skilled,item,2024,2550.0,RM/month (median),144,,
+10j,Jumlah,Berkemahiran rendah,Low-skilled,item,2020,1636.0,RM/month (median),144,,
+10j,Jumlah,Berkemahiran rendah,Low-skilled,item,2021,1720.0,RM/month (median),144,,
+10j,Jumlah,Berkemahiran rendah,Low-skilled,item,2022,1880.0,RM/month (median),144,,
+10j,Jumlah,Berkemahiran rendah,Low-skilled,item,2023,1915.0,RM/month (median),144,,
+10j,Jumlah,Berkemahiran rendah,Low-skilled,item,2024,1990.0,RM/month (median),144,,
+10m,Jumlah,Jumlah,Total,group,2020,4466.0,RM/month (mean),146,,Malaysia
+10m,Jumlah,Jumlah,Total,group,2021,4542.0,RM/month (mean),146,,Malaysia
+10m,Jumlah,Jumlah,Total,group,2022,4747.0,RM/month (mean),146,,Malaysia
+10m,Jumlah,Jumlah,Total,group,2023,4933.0,RM/month (mean),146,,Malaysia
+10m,Jumlah,Jumlah,Total,group,2024,5330.0,RM/month (mean),146,,Malaysia
+10m,Jumlah,Johor,Johor,item,2020,4443.0,RM/month (mean),146,,Johor
+10m,Jumlah,Johor,Johor,item,2021,4514.0,RM/month (mean),146,,Johor
+10m,Jumlah,Johor,Johor,item,2022,4689.0,RM/month (mean),146,,Johor
+10m,Jumlah,Johor,Johor,item,2023,4855.0,RM/month (mean),146,,Johor
+10m,Jumlah,Johor,Johor,item,2024,5046.0,RM/month (mean),146,,Johor
+10m,Jumlah,Kedah,Kedah,item,2020,3717.0,RM/month (mean),146,,Kedah
+10m,Jumlah,Kedah,Kedah,item,2021,3780.0,RM/month (mean),146,,Kedah
+10m,Jumlah,Kedah,Kedah,item,2022,3999.0,RM/month (mean),146,,Kedah
+10m,Jumlah,Kedah,Kedah,item,2023,4289.0,RM/month (mean),146,,Kedah
+10m,Jumlah,Kedah,Kedah,item,2024,4498.0,RM/month (mean),146,,Kedah
+10m,Jumlah,Kelantan,Kelantan,item,2020,4234.0,RM/month (mean),146,,Kelantan
+10m,Jumlah,Kelantan,Kelantan,item,2021,4294.0,RM/month (mean),146,,Kelantan
+10m,Jumlah,Kelantan,Kelantan,item,2022,4316.0,RM/month (mean),146,,Kelantan
+10m,Jumlah,Kelantan,Kelantan,item,2023,4469.0,RM/month (mean),146,,Kelantan
+10m,Jumlah,Kelantan,Kelantan,item,2024,4505.0,RM/month (mean),146,,Kelantan
+10m,Jumlah,Melaka,Melaka,item,2020,4067.0,RM/month (mean),146,,Melaka
+10m,Jumlah,Melaka,Melaka,item,2021,4225.0,RM/month (mean),146,,Melaka
+10m,Jumlah,Melaka,Melaka,item,2022,4545.0,RM/month (mean),146,,Melaka
+10m,Jumlah,Melaka,Melaka,item,2023,4705.0,RM/month (mean),146,,Melaka
+10m,Jumlah,Melaka,Melaka,item,2024,5215.0,RM/month (mean),146,,Melaka
+10m,Jumlah,Negeri Sembilan,Negeri Sembilan,item,2020,4408.0,RM/month (mean),146,,Negeri Sembilan
+10m,Jumlah,Negeri Sembilan,Negeri Sembilan,item,2021,4531.0,RM/month (mean),146,,Negeri Sembilan
+10m,Jumlah,Negeri Sembilan,Negeri Sembilan,item,2022,4586.0,RM/month (mean),146,,Negeri Sembilan
+10m,Jumlah,Negeri Sembilan,Negeri Sembilan,item,2023,4723.0,RM/month (mean),146,,Negeri Sembilan
+10m,Jumlah,Negeri Sembilan,Negeri Sembilan,item,2024,4931.0,RM/month (mean),146,,Negeri Sembilan
+10m,Jumlah,Pahang,Pahang,item,2020,4375.0,RM/month (mean),146,,Pahang
+10m,Jumlah,Pahang,Pahang,item,2021,4536.0,RM/month (mean),146,,Pahang
+10m,Jumlah,Pahang,Pahang,item,2022,4711.0,RM/month (mean),146,,Pahang
+10m,Jumlah,Pahang,Pahang,item,2023,4908.0,RM/month (mean),146,,Pahang
+10m,Jumlah,Pahang,Pahang,item,2024,5005.0,RM/month (mean),146,,Pahang
+10m,Jumlah,Pulau Pinang,Pulau Pinang,item,2020,4478.0,RM/month (mean),146,,Pulau Pinang
+10m,Jumlah,Pulau Pinang,Pulau Pinang,item,2021,4640.0,RM/month (mean),146,,Pulau Pinang
+10m,Jumlah,Pulau Pinang,Pulau Pinang,item,2022,4788.0,RM/month (mean),146,,Pulau Pinang
+10m,Jumlah,Pulau Pinang,Pulau Pinang,item,2023,4912.0,RM/month (mean),146,,Pulau Pinang
+10m,Jumlah,Pulau Pinang,Pulau Pinang,item,2024,5334.0,RM/month (mean),146,,Pulau Pinang
+10m,Jumlah,Perak,Perak,item,2020,3943.0,RM/month (mean),146,,Perak
+10m,Jumlah,Perak,Perak,item,2021,4172.0,RM/month (mean),146,,Perak
+10m,Jumlah,Perak,Perak,item,2022,4303.0,RM/month (mean),146,,Perak
+10m,Jumlah,Perak,Perak,item,2023,4577.0,RM/month (mean),146,,Perak
+10m,Jumlah,Perak,Perak,item,2024,4858.0,RM/month (mean),146,,Perak
+10m,Jumlah,Perlis,Perlis,item,2020,4294.0,RM/month (mean),146,,Perlis
+10m,Jumlah,Perlis,Perlis,item,2021,4342.0,RM/month (mean),146,,Perlis
+10m,Jumlah,Perlis,Perlis,item,2022,4367.0,RM/month (mean),146,,Perlis
+10m,Jumlah,Perlis,Perlis,item,2023,4591.0,RM/month (mean),146,,Perlis
+10m,Jumlah,Perlis,Perlis,item,2024,4662.0,RM/month (mean),146,,Perlis
+10m,Jumlah,Selangor,Selangor,item,2020,4796.0,RM/month (mean),146,,Selangor
+10m,Jumlah,Selangor,Selangor,item,2021,4848.0,RM/month (mean),146,,Selangor
+10m,Jumlah,Selangor,Selangor,item,2022,5117.0,RM/month (mean),146,,Selangor
+10m,Jumlah,Selangor,Selangor,item,2023,5356.0,RM/month (mean),146,,Selangor
+10m,Jumlah,Selangor,Selangor,item,2024,5694.0,RM/month (mean),146,,Selangor
+10m,Jumlah,Terengganu,Terengganu,item,2020,4041.0,RM/month (mean),146,,Terengganu
+10m,Jumlah,Terengganu,Terengganu,item,2021,4090.0,RM/month (mean),146,,Terengganu
+10m,Jumlah,Terengganu,Terengganu,item,2022,4288.0,RM/month (mean),146,,Terengganu
+10m,Jumlah,Terengganu,Terengganu,item,2023,4598.0,RM/month (mean),146,,Terengganu
+10m,Jumlah,Terengganu,Terengganu,item,2024,4800.0,RM/month (mean),146,,Terengganu
+10m,Jumlah,Sabah,Sabah,item,2020,3889.0,RM/month (mean),146,,Sabah
+10m,Jumlah,Sabah,Sabah,item,2021,3898.0,RM/month (mean),146,,Sabah
+10m,Jumlah,Sabah,Sabah,item,2022,4159.0,RM/month (mean),146,,Sabah
+10m,Jumlah,Sabah,Sabah,item,2023,4413.0,RM/month (mean),146,,Sabah
+10m,Jumlah,Sabah,Sabah,item,2024,4535.0,RM/month (mean),146,,Sabah
+10m,Jumlah,Sarawak,Sarawak,item,2020,4286.0,RM/month (mean),146,,Sarawak
+10m,Jumlah,Sarawak,Sarawak,item,2021,4318.0,RM/month (mean),146,,Sarawak
+10m,Jumlah,Sarawak,Sarawak,item,2022,4547.0,RM/month (mean),146,,Sarawak
+10m,Jumlah,Sarawak,Sarawak,item,2023,4805.0,RM/month (mean),146,,Sarawak
+10m,Jumlah,Sarawak,Sarawak,item,2024,5087.0,RM/month (mean),146,,Sarawak
+10m,Jumlah,W.P. Kuala Lumpur,W.P. Kuala Lumpur,item,2020,5430.0,RM/month (mean),146,,W.P. Kuala Lumpur
+10m,Jumlah,W.P. Kuala Lumpur,W.P. Kuala Lumpur,item,2021,5436.0,RM/month (mean),146,,W.P. Kuala Lumpur
+10m,Jumlah,W.P. Kuala Lumpur,W.P. Kuala Lumpur,item,2022,5558.0,RM/month (mean),146,,W.P. Kuala Lumpur
+10m,Jumlah,W.P. Kuala Lumpur,W.P. Kuala Lumpur,item,2023,5779.0,RM/month (mean),146,,W.P. Kuala Lumpur
+10m,Jumlah,W.P. Kuala Lumpur,W.P. Kuala Lumpur,item,2024,6212.0,RM/month (mean),146,,W.P. Kuala Lumpur
+10m,Jumlah,W.P. Labuan,W.P. Labuan,item,2020,4332.0,RM/month (mean),146,,W.P. Labuan
+10m,Jumlah,W.P. Labuan,W.P. Labuan,item,2021,4339.0,RM/month (mean),146,,W.P. Labuan
+10m,Jumlah,W.P. Labuan,W.P. Labuan,item,2022,4518.0,RM/month (mean),146,,W.P. Labuan
+10m,Jumlah,W.P. Labuan,W.P. Labuan,item,2023,4766.0,RM/month (mean),146,,W.P. Labuan
+10m,Jumlah,W.P. Labuan,W.P. Labuan,item,2024,5083.0,RM/month (mean),146,,W.P. Labuan
+10m,Jumlah,W.P. Putrajaya,W.P. Putrajaya,item,2020,5338.0,RM/month (mean),146,,W.P. Putrajaya
+10m,Jumlah,W.P. Putrajaya,W.P. Putrajaya,item,2021,5482.0,RM/month (mean),146,,W.P. Putrajaya
+10m,Jumlah,W.P. Putrajaya,W.P. Putrajaya,item,2022,5682.0,RM/month (mean),146,,W.P. Putrajaya
+10m,Jumlah,W.P. Putrajaya,W.P. Putrajaya,item,2023,6084.0,RM/month (mean),146,,W.P. Putrajaya
+10m,Jumlah,W.P. Putrajaya,W.P. Putrajaya,item,2024,6471.0,RM/month (mean),146,,W.P. Putrajaya
+10n,Jumlah,Jumlah,Total,group,2020,3711.0,RM/month (median),147,,Malaysia
+10n,Jumlah,Jumlah,Total,group,2021,3956.0,RM/month (median),147,,Malaysia
+10n,Jumlah,Jumlah,Total,group,2022,4265.0,RM/month (median),147,,Malaysia
+10n,Jumlah,Jumlah,Total,group,2023,4409.0,RM/month (median),147,,Malaysia
+10n,Jumlah,Jumlah,Total,group,2024,4521.0,RM/month (median),147,,Malaysia
+10n,Jumlah,Johor,Johor,item,2020,3730.0,RM/month (median),147,,Johor
+10n,Jumlah,Johor,Johor,item,2021,3932.0,RM/month (median),147,,Johor
+10n,Jumlah,Johor,Johor,item,2022,4050.0,RM/month (median),147,,Johor
+10n,Jumlah,Johor,Johor,item,2023,4247.0,RM/month (median),147,,Johor
+10n,Jumlah,Johor,Johor,item,2024,4367.0,RM/month (median),147,,Johor
+10n,Jumlah,Kedah,Kedah,item,2020,2976.0,RM/month (median),147,,Kedah
+10n,Jumlah,Kedah,Kedah,item,2021,3182.0,RM/month (median),147,,Kedah
+10n,Jumlah,Kedah,Kedah,item,2022,3385.0,RM/month (median),147,,Kedah
+10n,Jumlah,Kedah,Kedah,item,2023,3541.0,RM/month (median),147,,Kedah
+10n,Jumlah,Kedah,Kedah,item,2024,3616.0,RM/month (median),147,,Kedah
+10n,Jumlah,Kelantan,Kelantan,item,2020,3716.0,RM/month (median),147,,Kelantan
+10n,Jumlah,Kelantan,Kelantan,item,2021,3948.0,RM/month (median),147,,Kelantan
+10n,Jumlah,Kelantan,Kelantan,item,2022,3764.0,RM/month (median),147,,Kelantan
+10n,Jumlah,Kelantan,Kelantan,item,2023,3985.0,RM/month (median),147,,Kelantan
+10n,Jumlah,Kelantan,Kelantan,item,2024,4132.0,RM/month (median),147,,Kelantan
+10n,Jumlah,Melaka,Melaka,item,2020,3332.0,RM/month (median),147,,Melaka
+10n,Jumlah,Melaka,Melaka,item,2021,3552.0,RM/month (median),147,,Melaka
+10n,Jumlah,Melaka,Melaka,item,2022,3954.0,RM/month (median),147,,Melaka
+10n,Jumlah,Melaka,Melaka,item,2023,4084.0,RM/month (median),147,,Melaka
+10n,Jumlah,Melaka,Melaka,item,2024,4202.0,RM/month (median),147,,Melaka
+10n,Jumlah,Negeri Sembilan,Negeri Sembilan,item,2020,3540.0,RM/month (median),147,,Negeri Sembilan
+10n,Jumlah,Negeri Sembilan,Negeri Sembilan,item,2021,3744.0,RM/month (median),147,,Negeri Sembilan
+10n,Jumlah,Negeri Sembilan,Negeri Sembilan,item,2022,4175.0,RM/month (median),147,,Negeri Sembilan
+10n,Jumlah,Negeri Sembilan,Negeri Sembilan,item,2023,4194.0,RM/month (median),147,,Negeri Sembilan
+10n,Jumlah,Negeri Sembilan,Negeri Sembilan,item,2024,4236.0,RM/month (median),147,,Negeri Sembilan
+10n,Jumlah,Pahang,Pahang,item,2020,3751.0,RM/month (median),147,,Pahang
+10n,Jumlah,Pahang,Pahang,item,2021,3984.0,RM/month (median),147,,Pahang
+10n,Jumlah,Pahang,Pahang,item,2022,4218.0,RM/month (median),147,,Pahang
+10n,Jumlah,Pahang,Pahang,item,2023,4580.0,RM/month (median),147,,Pahang
+10n,Jumlah,Pahang,Pahang,item,2024,4769.0,RM/month (median),147,,Pahang
+10n,Jumlah,Pulau Pinang,Pulau Pinang,item,2020,3401.0,RM/month (median),147,,Pulau Pinang
+10n,Jumlah,Pulau Pinang,Pulau Pinang,item,2021,3663.0,RM/month (median),147,,Pulau Pinang
+10n,Jumlah,Pulau Pinang,Pulau Pinang,item,2022,3955.0,RM/month (median),147,,Pulau Pinang
+10n,Jumlah,Pulau Pinang,Pulau Pinang,item,2023,4102.0,RM/month (median),147,,Pulau Pinang
+10n,Jumlah,Pulau Pinang,Pulau Pinang,item,2024,4581.0,RM/month (median),147,,Pulau Pinang
+10n,Jumlah,Perak,Perak,item,2020,3319.0,RM/month (median),147,,Perak
+10n,Jumlah,Perak,Perak,item,2021,3486.0,RM/month (median),147,,Perak
+10n,Jumlah,Perak,Perak,item,2022,3886.0,RM/month (median),147,,Perak
+10n,Jumlah,Perak,Perak,item,2023,4160.0,RM/month (median),147,,Perak
+10n,Jumlah,Perak,Perak,item,2024,4262.0,RM/month (median),147,,Perak
+10n,Jumlah,Perlis,Perlis,item,2020,3978.0,RM/month (median),147,,Perlis
+10n,Jumlah,Perlis,Perlis,item,2021,4235.0,RM/month (median),147,,Perlis
+10n,Jumlah,Perlis,Perlis,item,2022,4330.0,RM/month (median),147,,Perlis
+10n,Jumlah,Perlis,Perlis,item,2023,4522.0,RM/month (median),147,,Perlis
+10n,Jumlah,Perlis,Perlis,item,2024,4636.0,RM/month (median),147,,Perlis
+10n,Jumlah,Selangor,Selangor,item,2020,3975.0,RM/month (median),147,,Selangor
+10n,Jumlah,Selangor,Selangor,item,2021,4224.0,RM/month (median),147,,Selangor
+10n,Jumlah,Selangor,Selangor,item,2022,4734.0,RM/month (median),147,,Selangor
+10n,Jumlah,Selangor,Selangor,item,2023,4792.0,RM/month (median),147,,Selangor
+10n,Jumlah,Selangor,Selangor,item,2024,5207.0,RM/month (median),147,,Selangor
+10n,Jumlah,Terengganu,Terengganu,item,2020,3115.0,RM/month (median),147,,Terengganu
+10n,Jumlah,Terengganu,Terengganu,item,2021,3270.0,RM/month (median),147,,Terengganu
+10n,Jumlah,Terengganu,Terengganu,item,2022,3656.0,RM/month (median),147,,Terengganu
+10n,Jumlah,Terengganu,Terengganu,item,2023,3867.0,RM/month (median),147,,Terengganu
+10n,Jumlah,Terengganu,Terengganu,item,2024,3958.0,RM/month (median),147,,Terengganu
+10n,Jumlah,Sabah,Sabah,item,2020,3531.0,RM/month (median),147,,Sabah
+10n,Jumlah,Sabah,Sabah,item,2021,3686.0,RM/month (median),147,,Sabah
+10n,Jumlah,Sabah,Sabah,item,2022,4079.0,RM/month (median),147,,Sabah
+10n,Jumlah,Sabah,Sabah,item,2023,4219.0,RM/month (median),147,,Sabah
+10n,Jumlah,Sabah,Sabah,item,2024,4319.0,RM/month (median),147,,Sabah
+10n,Jumlah,Sarawak,Sarawak,item,2020,3816.0,RM/month (median),147,,Sarawak
+10n,Jumlah,Sarawak,Sarawak,item,2021,3971.0,RM/month (median),147,,Sarawak
+10n,Jumlah,Sarawak,Sarawak,item,2022,4376.0,RM/month (median),147,,Sarawak
+10n,Jumlah,Sarawak,Sarawak,item,2023,4502.0,RM/month (median),147,,Sarawak
+10n,Jumlah,Sarawak,Sarawak,item,2024,4508.0,RM/month (median),147,,Sarawak
+10n,Jumlah,W.P. Kuala Lumpur,W.P. Kuala Lumpur,item,2020,4856.0,RM/month (median),147,,W.P. Kuala Lumpur
+10n,Jumlah,W.P. Kuala Lumpur,W.P. Kuala Lumpur,item,2021,5164.0,RM/month (median),147,,W.P. Kuala Lumpur
+10n,Jumlah,W.P. Kuala Lumpur,W.P. Kuala Lumpur,item,2022,5270.0,RM/month (median),147,,W.P. Kuala Lumpur
+10n,Jumlah,W.P. Kuala Lumpur,W.P. Kuala Lumpur,item,2023,5694.0,RM/month (median),147,,W.P. Kuala Lumpur
+10n,Jumlah,W.P. Kuala Lumpur,W.P. Kuala Lumpur,item,2024,5888.0,RM/month (median),147,,W.P. Kuala Lumpur
+10n,Jumlah,W.P. Labuan,W.P. Labuan,item,2020,3437.0,RM/month (median),147,,W.P. Labuan
+10n,Jumlah,W.P. Labuan,W.P. Labuan,item,2021,3602.0,RM/month (median),147,,W.P. Labuan
+10n,Jumlah,W.P. Labuan,W.P. Labuan,item,2022,3758.0,RM/month (median),147,,W.P. Labuan
+10n,Jumlah,W.P. Labuan,W.P. Labuan,item,2023,3802.0,RM/month (median),147,,W.P. Labuan
+10n,Jumlah,W.P. Labuan,W.P. Labuan,item,2024,4105.0,RM/month (median),147,,W.P. Labuan
+10n,Jumlah,W.P. Putrajaya,W.P. Putrajaya,item,2020,4238.0,RM/month (median),147,,W.P. Putrajaya
+10n,Jumlah,W.P. Putrajaya,W.P. Putrajaya,item,2021,4428.0,RM/month (median),147,,W.P. Putrajaya
+10n,Jumlah,W.P. Putrajaya,W.P. Putrajaya,item,2022,4756.0,RM/month (median),147,,W.P. Putrajaya
+10n,Jumlah,W.P. Putrajaya,W.P. Putrajaya,item,2023,4963.0,RM/month (median),147,,W.P. Putrajaya
+10n,Jumlah,W.P. Putrajaya,W.P. Putrajaya,item,2024,5723.0,RM/month (median),147,,W.P. Putrajaya
+6d,Total,Jumlah,Total,total,2020,4053.1,thousand persons,85,,
+6d,Total,Jumlah,Total,total,2021,4278.7,thousand persons,85,,
+6d,Total,Jumlah,Total,total,2022,4534.4,thousand persons,85,,
+6d,Total,Jumlah,Total,total,2023,4755.8,thousand persons,85,,
+6d,Total,Jumlah,Total,total,2024,4976.7,thousand persons,85,,
+6d,Total,Mahir,Skilled,skill_level,2020,2857.6,thousand persons,85,,
+6d,Total,Mahir,Skilled,skill_level,2021,2832.4,thousand persons,85,,
+6d,Total,Mahir,Skilled,skill_level,2022,2982.3,thousand persons,85,,
+6d,Total,Mahir,Skilled,skill_level,2023,3214.9,thousand persons,85,,
+6d,Total,Mahir,Skilled,skill_level,2024,3376.3,thousand persons,85,,
+6d,Total,Pengurus,Managers,occupation,2020,449.2,thousand persons,85,1,
+6d,Total,Pengurus,Managers,occupation,2021,346.6,thousand persons,85,1,
+6d,Total,Pengurus,Managers,occupation,2022,441.5,thousand persons,85,1,
+6d,Total,Pengurus,Managers,occupation,2023,593.6,thousand persons,85,1,
+6d,Total,Pengurus,Managers,occupation,2024,621.5,thousand persons,85,1,
+6d,Total,Profesional,Professionals,occupation,2020,1713.6,thousand persons,85,2,
+6d,Total,Profesional,Professionals,occupation,2021,1697.3,thousand persons,85,2,
+6d,Total,Profesional,Professionals,occupation,2022,1738.9,thousand persons,85,2,
+6d,Total,Profesional,Professionals,occupation,2023,1844.2,thousand persons,85,2,
+6d,Total,Profesional,Professionals,occupation,2024,1932.3,thousand persons,85,2,
+6d,Total,Juruteknik dan profesional bersekutu,Technicians and associate professionals,occupation,2020,694.8,thousand persons,85,3,
+6d,Total,Juruteknik dan profesional bersekutu,Technicians and associate professionals,occupation,2021,788.6,thousand persons,85,3,
+6d,Total,Juruteknik dan profesional bersekutu,Technicians and associate professionals,occupation,2022,801.9,thousand persons,85,3,
+6d,Total,Juruteknik dan profesional bersekutu,Technicians and associate professionals,occupation,2023,777.1,thousand persons,85,3,
+6d,Total,Juruteknik dan profesional bersekutu,Technicians and associate professionals,occupation,2024,822.5,thousand persons,85,3,
+6d,Total,Separuh mahir,Semi-skilled,skill_level,2020,1110.4,thousand persons,85,,
+6d,Total,Separuh mahir,Semi-skilled,skill_level,2021,1345.2,thousand persons,85,,
+6d,Total,Separuh mahir,Semi-skilled,skill_level,2022,1485.7,thousand persons,85,,
+6d,Total,Separuh mahir,Semi-skilled,skill_level,2023,1489.0,thousand persons,85,,
+6d,Total,Separuh mahir,Semi-skilled,skill_level,2024,1542.9,thousand persons,85,,
+6d,Total,Pekerja sokongan perkeranian,Clerical support workers,occupation,2020,382.3,thousand persons,85,4,
+6d,Total,Pekerja sokongan perkeranian,Clerical support workers,occupation,2021,579.2,thousand persons,85,4,
+6d,Total,Pekerja sokongan perkeranian,Clerical support workers,occupation,2022,486.1,thousand persons,85,4,
+6d,Total,Pekerja sokongan perkeranian,Clerical support workers,occupation,2023,511.5,thousand persons,85,4,
+6d,Total,Pekerja sokongan perkeranian,Clerical support workers,occupation,2024,530.3,thousand persons,85,4,
+6d,Total,Pekerja perkhidmatan dan jualan,Service and sales workers,occupation,2020,449.8,thousand persons,85,5,
+6d,Total,Pekerja perkhidmatan dan jualan,Service and sales workers,occupation,2021,440.4,thousand persons,85,5,
+6d,Total,Pekerja perkhidmatan dan jualan,Service and sales workers,occupation,2022,639.1,thousand persons,85,5,
+6d,Total,Pekerja perkhidmatan dan jualan,Service and sales workers,occupation,2023,664.8,thousand persons,85,5,
+6d,Total,Pekerja perkhidmatan dan jualan,Service and sales workers,occupation,2024,714.0,thousand persons,85,5,
+6d,Total,penternakan dan perikanan,"Skilled agricultural, forestry, livestock and fishery workers",occupation,2020,42.4,thousand persons,85,6,
+6d,Total,penternakan dan perikanan,"Skilled agricultural, forestry, livestock and fishery workers",occupation,2021,15.8,thousand persons,85,6,
+6d,Total,penternakan dan perikanan,"Skilled agricultural, forestry, livestock and fishery workers",occupation,2022,50.3,thousand persons,85,6,
+6d,Total,penternakan dan perikanan,"Skilled agricultural, forestry, livestock and fishery workers",occupation,2023,39.3,thousand persons,85,6,
+6d,Total,penternakan dan perikanan,"Skilled agricultural, forestry, livestock and fishery workers",occupation,2024,32.8,thousand persons,85,6,
+6d,Total,yang berkaitan,Craft and related trades workers,occupation,2020,129.6,thousand persons,85,7,
+6d,Total,yang berkaitan,Craft and related trades workers,occupation,2021,177.1,thousand persons,85,7,
+6d,Total,yang berkaitan,Craft and related trades workers,occupation,2022,224.7,thousand persons,85,7,
+6d,Total,yang berkaitan,Craft and related trades workers,occupation,2023,208.1,thousand persons,85,7,
+6d,Total,yang berkaitan,Craft and related trades workers,occupation,2024,198.5,thousand persons,85,7,
+6d,Total,"Operator mesin dan loji, dan pemasang",Plant and machine operators and assemblers,occupation,2020,106.3,thousand persons,85,8,
+6d,Total,"Operator mesin dan loji, dan pemasang",Plant and machine operators and assemblers,occupation,2021,132.8,thousand persons,85,8,
+6d,Total,"Operator mesin dan loji, dan pemasang",Plant and machine operators and assemblers,occupation,2022,85.5,thousand persons,85,8,
+6d,Total,"Operator mesin dan loji, dan pemasang",Plant and machine operators and assemblers,occupation,2023,65.3,thousand persons,85,8,
+6d,Total,"Operator mesin dan loji, dan pemasang",Plant and machine operators and assemblers,occupation,2024,67.2,thousand persons,85,8,
+6d,Total,Berkemahiran rendah,Low-skilled,skill_level,2020,85.0,thousand persons,85,,
+6d,Total,Berkemahiran rendah,Low-skilled,skill_level,2021,101.1,thousand persons,85,,
+6d,Total,Berkemahiran rendah,Low-skilled,skill_level,2022,66.4,thousand persons,85,,
+6d,Total,Berkemahiran rendah,Low-skilled,skill_level,2023,51.8,thousand persons,85,,
+6d,Total,Berkemahiran rendah,Low-skilled,skill_level,2024,57.5,thousand persons,85,,
+6d,Total,Pekerja asas,Elementary occupations,occupation,2020,85.0,thousand persons,85,9,
+6d,Total,Pekerja asas,Elementary occupations,occupation,2021,101.1,thousand persons,85,9,
+6d,Total,Pekerja asas,Elementary occupations,occupation,2022,66.4,thousand persons,85,9,
+6d,Total,Pekerja asas,Elementary occupations,occupation,2023,51.8,thousand persons,85,9,
+6d,Total,Pekerja asas,Elementary occupations,occupation,2024,57.5,thousand persons,85,9,
+6d,Male,Lelaki,Total,total,2020,1998.8,thousand persons,86,,
+6d,Male,Lelaki,Total,total,2021,2063.4,thousand persons,86,,
+6d,Male,Lelaki,Total,total,2022,2193.1,thousand persons,86,,
+6d,Male,Lelaki,Total,total,2023,2294.0,thousand persons,86,,
+6d,Male,Lelaki,Total,total,2024,2399.1,thousand persons,86,,
+6d,Male,Mahir,Skilled,skill_level,2020,1430.2,thousand persons,86,,
+6d,Male,Mahir,Skilled,skill_level,2021,1496.1,thousand persons,86,,
+6d,Male,Mahir,Skilled,skill_level,2022,1565.4,thousand persons,86,,
+6d,Male,Mahir,Skilled,skill_level,2023,1733.7,thousand persons,86,,
+6d,Male,Mahir,Skilled,skill_level,2024,1817.1,thousand persons,86,,
+6d,Male,Pengurus,Managers,occupation,2020,315.5,thousand persons,86,1,
+6d,Male,Pengurus,Managers,occupation,2021,225.5,thousand persons,86,1,
+6d,Male,Pengurus,Managers,occupation,2022,298.6,thousand persons,86,1,
+6d,Male,Pengurus,Managers,occupation,2023,418.7,thousand persons,86,1,
+6d,Male,Pengurus,Managers,occupation,2024,441.0,thousand persons,86,1,
+6d,Male,Profesional,Professionals,occupation,2020,705.5,thousand persons,86,2,
+6d,Male,Profesional,Professionals,occupation,2021,794.8,thousand persons,86,2,
+6d,Male,Profesional,Professionals,occupation,2022,755.6,thousand persons,86,2,
+6d,Male,Profesional,Professionals,occupation,2023,850.9,thousand persons,86,2,
+6d,Male,Profesional,Professionals,occupation,2024,885.1,thousand persons,86,2,
+6d,Male,Juruteknik dan profesional bersekutu,Technicians and associate professionals,occupation,2020,409.1,thousand persons,86,3,
+6d,Male,Juruteknik dan profesional bersekutu,Technicians and associate professionals,occupation,2021,475.8,thousand persons,86,3,
+6d,Male,Juruteknik dan profesional bersekutu,Technicians and associate professionals,occupation,2022,511.2,thousand persons,86,3,
+6d,Male,Juruteknik dan profesional bersekutu,Technicians and associate professionals,occupation,2023,464.1,thousand persons,86,3,
+6d,Male,Juruteknik dan profesional bersekutu,Technicians and associate professionals,occupation,2024,490.9,thousand persons,86,3,
+6d,Male,Separuh mahir,Semi-skilled,skill_level,2020,513.6,thousand persons,86,,
+6d,Male,Separuh mahir,Semi-skilled,skill_level,2021,494.4,thousand persons,86,,
+6d,Male,Separuh mahir,Semi-skilled,skill_level,2022,582.5,thousand persons,86,,
+6d,Male,Separuh mahir,Semi-skilled,skill_level,2023,520.3,thousand persons,86,,
+6d,Male,Separuh mahir,Semi-skilled,skill_level,2024,542.7,thousand persons,86,,
+6d,Male,Pekerja sokongan perkeranian,Clerical support workers,occupation,2020,105.2,thousand persons,86,4,
+6d,Male,Pekerja sokongan perkeranian,Clerical support workers,occupation,2021,134.0,thousand persons,86,4,
+6d,Male,Pekerja sokongan perkeranian,Clerical support workers,occupation,2022,128.0,thousand persons,86,4,
+6d,Male,Pekerja sokongan perkeranian,Clerical support workers,occupation,2023,128.0,thousand persons,86,4,
+6d,Male,Pekerja sokongan perkeranian,Clerical support workers,occupation,2024,125.2,thousand persons,86,4,
+6d,Male,Pekerja perkhidmatan dan jualan,Service and sales workers,occupation,2020,222.2,thousand persons,86,5,
+6d,Male,Pekerja perkhidmatan dan jualan,Service and sales workers,occupation,2021,164.4,thousand persons,86,5,
+6d,Male,Pekerja perkhidmatan dan jualan,Service and sales workers,occupation,2022,204.9,thousand persons,86,5,
+6d,Male,Pekerja perkhidmatan dan jualan,Service and sales workers,occupation,2023,216.8,thousand persons,86,5,
+6d,Male,Pekerja perkhidmatan dan jualan,Service and sales workers,occupation,2024,233.5,thousand persons,86,5,
+6d,Male,penternakan dan perikanan,"Skilled agricultural, forestry, livestock and fishery workers",occupation,2020,29.8,thousand persons,86,6,
+6d,Male,penternakan dan perikanan,"Skilled agricultural, forestry, livestock and fishery workers",occupation,2021,13.7,thousand persons,86,6,
+6d,Male,penternakan dan perikanan,"Skilled agricultural, forestry, livestock and fishery workers",occupation,2022,43.6,thousand persons,86,6,
+6d,Male,penternakan dan perikanan,"Skilled agricultural, forestry, livestock and fishery workers",occupation,2023,32.5,thousand persons,86,6,
+6d,Male,penternakan dan perikanan,"Skilled agricultural, forestry, livestock and fishery workers",occupation,2024,27.1,thousand persons,86,6,
+6d,Male,yang berkaitan,Craft and related trades workers,occupation,2020,87.5,thousand persons,86,7,
+6d,Male,yang berkaitan,Craft and related trades workers,occupation,2021,104.9,thousand persons,86,7,
+6d,Male,yang berkaitan,Craft and related trades workers,occupation,2022,151.6,thousand persons,86,7,
+6d,Male,yang berkaitan,Craft and related trades workers,occupation,2023,110.5,thousand persons,86,7,
+6d,Male,yang berkaitan,Craft and related trades workers,occupation,2024,121.0,thousand persons,86,7,
+6d,Male,"Operator mesin dan loji, dan pemasang",Plant and machine operators and assemblers,occupation,2020,68.9,thousand persons,86,8,
+6d,Male,"Operator mesin dan loji, dan pemasang",Plant and machine operators and assemblers,occupation,2021,77.5,thousand persons,86,8,
+6d,Male,"Operator mesin dan loji, dan pemasang",Plant and machine operators and assemblers,occupation,2022,54.4,thousand persons,86,8,
+6d,Male,"Operator mesin dan loji, dan pemasang",Plant and machine operators and assemblers,occupation,2023,32.5,thousand persons,86,8,
+6d,Male,"Operator mesin dan loji, dan pemasang",Plant and machine operators and assemblers,occupation,2024,35.9,thousand persons,86,8,
+6d,Male,Berkemahiran rendah,Low-skilled,skill_level,2020,55.0,thousand persons,86,,
+6d,Male,Berkemahiran rendah,Low-skilled,skill_level,2021,72.9,thousand persons,86,,
+6d,Male,Berkemahiran rendah,Low-skilled,skill_level,2022,45.2,thousand persons,86,,
+6d,Male,Berkemahiran rendah,Low-skilled,skill_level,2023,40.1,thousand persons,86,,
+6d,Male,Berkemahiran rendah,Low-skilled,skill_level,2024,39.2,thousand persons,86,,
+6d,Male,Pekerja asas,Elementary occupations,occupation,2020,55.0,thousand persons,86,9,
+6d,Male,Pekerja asas,Elementary occupations,occupation,2021,72.9,thousand persons,86,9,
+6d,Male,Pekerja asas,Elementary occupations,occupation,2022,45.2,thousand persons,86,9,
+6d,Male,Pekerja asas,Elementary occupations,occupation,2023,40.1,thousand persons,86,9,
+6d,Male,Pekerja asas,Elementary occupations,occupation,2024,39.2,thousand persons,86,9,
+6d,Female,Perempuan,Total,total,2020,2054.2,thousand persons,86,,
+6d,Female,Perempuan,Total,total,2021,2215.3,thousand persons,86,,
+6d,Female,Perempuan,Total,total,2022,2341.3,thousand persons,86,,
+6d,Female,Perempuan,Total,total,2023,2461.8,thousand persons,86,,
+6d,Female,Perempuan,Total,total,2024,2577.6,thousand persons,86,,
+6d,Female,Mahir,Skilled,skill_level,2020,1427.4,thousand persons,86,,
+6d,Female,Mahir,Skilled,skill_level,2021,1336.3,thousand persons,86,,
+6d,Female,Mahir,Skilled,skill_level,2022,1416.9,thousand persons,86,,
+6d,Female,Mahir,Skilled,skill_level,2023,1481.2,thousand persons,86,,
+6d,Female,Mahir,Skilled,skill_level,2024,1559.2,thousand persons,86,,
+6d,Female,Pengurus,Managers,occupation,2020,133.7,thousand persons,86,1,
+6d,Female,Pengurus,Managers,occupation,2021,121.1,thousand persons,86,1,
+6d,Female,Pengurus,Managers,occupation,2022,142.9,thousand persons,86,1,
+6d,Female,Pengurus,Managers,occupation,2023,174.9,thousand persons,86,1,
+6d,Female,Pengurus,Managers,occupation,2024,180.4,thousand persons,86,1,
+6d,Female,Profesional,Professionals,occupation,2020,1008.1,thousand persons,86,2,
+6d,Female,Profesional,Professionals,occupation,2021,902.5,thousand persons,86,2,
+6d,Female,Profesional,Professionals,occupation,2022,983.3,thousand persons,86,2,
+6d,Female,Profesional,Professionals,occupation,2023,993.2,thousand persons,86,2,
+6d,Female,Profesional,Professionals,occupation,2024,1047.2,thousand persons,86,2,
+6d,Female,Juruteknik dan profesional bersekutu,Technicians and associate professionals,occupation,2020,285.7,thousand persons,86,3,
+6d,Female,Juruteknik dan profesional bersekutu,Technicians and associate professionals,occupation,2021,312.8,thousand persons,86,3,
+6d,Female,Juruteknik dan profesional bersekutu,Technicians and associate professionals,occupation,2022,290.7,thousand persons,86,3,
+6d,Female,Juruteknik dan profesional bersekutu,Technicians and associate professionals,occupation,2023,313.1,thousand persons,86,3,
+6d,Female,Juruteknik dan profesional bersekutu,Technicians and associate professionals,occupation,2024,331.6,thousand persons,86,3,
+6d,Female,Separuh mahir,Semi-skilled,skill_level,2020,596.8,thousand persons,86,,
+6d,Female,Separuh mahir,Semi-skilled,skill_level,2021,850.8,thousand persons,86,,
+6d,Female,Separuh mahir,Semi-skilled,skill_level,2022,903.2,thousand persons,86,,
+6d,Female,Separuh mahir,Semi-skilled,skill_level,2023,968.8,thousand persons,86,,
+6d,Female,Separuh mahir,Semi-skilled,skill_level,2024,1000.1,thousand persons,86,,
+6d,Female,Pekerja sokongan perkeranian,Clerical support workers,occupation,2020,277.1,thousand persons,86,4,
+6d,Female,Pekerja sokongan perkeranian,Clerical support workers,occupation,2021,445.2,thousand persons,86,4,
+6d,Female,Pekerja sokongan perkeranian,Clerical support workers,occupation,2022,358.0,thousand persons,86,4,
+6d,Female,Pekerja sokongan perkeranian,Clerical support workers,occupation,2023,383.5,thousand persons,86,4,
+6d,Female,Pekerja sokongan perkeranian,Clerical support workers,occupation,2024,405.1,thousand persons,86,4,
+6d,Female,Pekerja perkhidmatan dan jualan,Service and sales workers,occupation,2020,227.6,thousand persons,86,5,
+6d,Female,Pekerja perkhidmatan dan jualan,Service and sales workers,occupation,2021,276.0,thousand persons,86,5,
+6d,Female,Pekerja perkhidmatan dan jualan,Service and sales workers,occupation,2022,434.2,thousand persons,86,5,
+6d,Female,Pekerja perkhidmatan dan jualan,Service and sales workers,occupation,2023,448.0,thousand persons,86,5,
+6d,Female,Pekerja perkhidmatan dan jualan,Service and sales workers,occupation,2024,480.4,thousand persons,86,5,
+6d,Female,,"Skilled agricultural, forestry, livestock and fishery workers",occupation,2020,12.6,thousand persons,86,6,
+6d,Female,,"Skilled agricultural, forestry, livestock and fishery workers",occupation,2021,2.1,thousand persons,86,6,
+6d,Female,,"Skilled agricultural, forestry, livestock and fishery workers",occupation,2022,6.7,thousand persons,86,6,
+6d,Female,,"Skilled agricultural, forestry, livestock and fishery workers",occupation,2023,6.8,thousand persons,86,6,
+6d,Female,,"Skilled agricultural, forestry, livestock and fishery workers",occupation,2024,5.7,thousand persons,86,6,
+6d,Female,berkaitan,Craft and related trades workers,occupation,2020,42.1,thousand persons,86,7,
+6d,Female,berkaitan,Craft and related trades workers,occupation,2021,72.2,thousand persons,86,7,
+6d,Female,berkaitan,Craft and related trades workers,occupation,2022,73.2,thousand persons,86,7,
+6d,Female,berkaitan,Craft and related trades workers,occupation,2023,97.6,thousand persons,86,7,
+6d,Female,berkaitan,Craft and related trades workers,occupation,2024,77.6,thousand persons,86,7,
+6d,Female,"Operator mesin dan loji, dan pemasang",Plant and machine operators and assemblers,occupation,2020,37.3,thousand persons,86,8,
+6d,Female,"Operator mesin dan loji, dan pemasang",Plant and machine operators and assemblers,occupation,2021,55.3,thousand persons,86,8,
+6d,Female,"Operator mesin dan loji, dan pemasang",Plant and machine operators and assemblers,occupation,2022,31.0,thousand persons,86,8,
+6d,Female,"Operator mesin dan loji, dan pemasang",Plant and machine operators and assemblers,occupation,2023,32.8,thousand persons,86,8,
+6d,Female,"Operator mesin dan loji, dan pemasang",Plant and machine operators and assemblers,occupation,2024,31.3,thousand persons,86,8,
+6d,Female,Berkemahiran rendah,Low-skilled,skill_level,2020,30.1,thousand persons,86,,
+6d,Female,Berkemahiran rendah,Low-skilled,skill_level,2021,28.2,thousand persons,86,,
+6d,Female,Berkemahiran rendah,Low-skilled,skill_level,2022,21.3,thousand persons,86,,
+6d,Female,Berkemahiran rendah,Low-skilled,skill_level,2023,11.8,thousand persons,86,,
+6d,Female,Berkemahiran rendah,Low-skilled,skill_level,2024,18.3,thousand persons,86,,
+6d,Female,Pekerja asas,Elementary occupations,occupation,2020,30.1,thousand persons,86,9,
+6d,Female,Pekerja asas,Elementary occupations,occupation,2021,28.2,thousand persons,86,9,
+6d,Female,Pekerja asas,Elementary occupations,occupation,2022,21.3,thousand persons,86,9,
+6d,Female,Pekerja asas,Elementary occupations,occupation,2023,11.8,thousand persons,86,9,
+6d,Female,Pekerja asas,Elementary occupations,occupation,2024,18.3,thousand persons,86,9,

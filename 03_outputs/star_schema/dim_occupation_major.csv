@@ -1,0 +1,11 @@
+masco_major,occupation_name_en,dosm_skill_level,opendosm_wages_key,jmi_label,skpg_label_ms
+1,Managers,Skilled,managers,Managers,Pengurus
+2,Professionals,Skilled,professionals,Professionals,Profesional
+3,Technicians and associate professionals,Skilled,technicians,Technicians and associate professionals,Juruteknik dan profesional bersekutu
+4,Clerical support workers,Semi-skilled,clerical,Clerical support workers,Pekerja sokongan perkeranian
+5,Service and sales workers,Semi-skilled,service_sales,Service and sales workers,Pekerja perkhidmatan dan jualan
+6,"Skilled agricultural, forestry, livestock and fishery workers",Semi-skilled,agriculture,"Skilled agricultural, forestry, livestock and fishery workers","Pekerja mahir pertanian, perhutanan, penternakan dan perikanan"
+7,Craft and related trades workers,Semi-skilled,craft,Craft and related trades workers,Pekerja kemahiran dan pekerja pertukangan yang berkaitan
+8,Plant and machine operators and assemblers,Semi-skilled,operators,Plant and machine operators and assemblers,"Operator mesin dan loji, dan pemasang"
+9,Elementary occupations,Low-skilled,elementary,Elementary Occupations,Pekerja asas
+0,Armed forces occupations,Not classified by DOSM skill level,,,Angkatan tentera

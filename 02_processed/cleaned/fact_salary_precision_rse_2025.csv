@@ -1,0 +1,28 @@
+dimension,category_ms,category_en,state,year,wages_mean_rm,rse_pct,standard_error_rm,ci95_low_rm,ci95_high_rm,source_table
+state,Malaysia,Malaysia,Malaysia,2025,3803.0,0.4241691932066415,16.13100915304464,3771.0,3835.0,SWS 2025 Jadual E1
+state,Johor,Johor,Johor,2025,3609.0,1.0150469383167873,36.63143200794757,3537.0,3681.0,SWS 2025 Jadual E1
+state,Kedah,Kedah,Kedah,2025,3148.0,1.2125182117733568,38.17573943762161,3074.0,3223.0,SWS 2025 Jadual E1
+state,Kelantan,Kelantan,Kelantan,2025,3214.0,1.6708973251208867,53.703579616081626,3109.0,3319.0,SWS 2025 Jadual E1
+state,Melaka,Melaka,Melaka,2025,3549.0,1.5569231868831688,55.2498189529343,3440.0,3657.0,SWS 2025 Jadual E1
+state,Negeri Sembilan,Negeri Sembilan,Negeri Sembilan,2025,3730.0,1.4694185080340563,54.80766905678722,3622.0,3837.0,SWS 2025 Jadual E1
+state,Pahang,Pahang,Pahang,2025,3434.0,1.2163421743964624,41.77404312667433,3353.0,3516.0,SWS 2025 Jadual E1
+state,Pulau Pinang,Pulau Pinang,Pulau Pinang,2025,3912.0,1.2633158792659664,49.415262608314535,3815.0,4008.0,SWS 2025 Jadual E1
+state,Perak,Perak,Perak,2025,3233.0,1.4266283887304025,46.122984881586525,3143.0,3323.0,SWS 2025 Jadual E1
+state,Perlis,Perlis,Perlis,2025,3401.0,2.7595033612619564,93.8630047103631,3217.0,3585.0,SWS 2025 Jadual E1
+state,Selangor,Selangor,Selangor,2025,4258.0,1.034832282664163,44.061498637711175,4171.0,4344.0,SWS 2025 Jadual E1
+state,Terengganu,Terengganu,Terengganu,2025,3208.0,1.4885370898650063,47.748239795063064,3114.0,3301.0,SWS 2025 Jadual E1
+state,Sabah,Sabah,Sabah,2025,3421.0,1.4327612813374657,49.015210471778694,3325.0,3517.0,SWS 2025 Jadual E1
+state,Sarawak,Sarawak,Sarawak,2025,3645.0,1.1836354731437602,43.14691560444744,3561.0,3730.0,SWS 2025 Jadual E1
+state,W.P. Kuala Lumpur,W.P. Kuala Lumpur,W.P. Kuala Lumpur,2025,4955.0,1.7450007402855805,86.45638538506358,4785.0,5124.0,SWS 2025 Jadual E1
+state,W.P. Labuan,W.P. Labuan,W.P. Labuan,2025,3887.0,2.915350200455825,113.32512393158662,3665.0,4109.0,SWS 2025 Jadual E1
+state,W.P. Putrajaya,W.P. Putrajaya,W.P. Putrajaya,2025,5417.0,2.015151651242431,109.16486017326363,5203.0,5631.0,SWS 2025 Jadual E1
+occupation,Jumlah,Total,,2025,3803.0,0.4241691932066415,16.13100915304464,3771.0,3835.0,SWS 2025 JADUAL E2
+occupation,Pengurus,Managers,,2025,7344.0,1.877637342345904,137.89582629773653,7074.0,7614.0,SWS 2025 JADUAL E2
+occupation,Profesional,Professionals,,2025,6747.0,0.6869150429160287,46.348662570319114,6657.0,6838.0,SWS 2025 JADUAL E2
+occupation,Juruteknik dan profesional bersekutu,Technicians and associate professionals,,2025,4256.0,0.6563931429654862,27.93780535643163,4202.0,4311.0,SWS 2025 JADUAL E2
+occupation,Pekerja sokongan perkeranian,Clerical support workers,,2025,3029.0,0.6104750629586082,18.49305868588673,2993.0,3066.0,SWS 2025 JADUAL E2
+occupation,Pekerja perkhidmatan dan jualan,Service and sales workers,,2025,2687.0,0.6013436082811521,16.15945696381183,2656.0,2719.0,SWS 2025 JADUAL E2
+occupation,"Pekerja mahir pertanian, perhutanan, penternakan dan perikanan","Skilled agricultural, forestry, livestock and fishery workers",,2025,2658.0,2.1764460951796316,57.850922717329354,2545.0,2771.0,SWS 2025 JADUAL E2
+occupation,Pekerja kemahiran dan pekerja pertukangan yang berkaitan,Craft and related trades workers,,2025,2619.0,1.126468825860088,29.501328878336835,2561.0,2677.0,SWS 2025 JADUAL E2
+occupation,"Operator mesin dan loji, dan pemasang",Plant and machine-operators and assemblers,,2025,2488.0,0.6544795897372158,16.282766313481556,2456.0,2520.0,SWS 2025 JADUAL E2
+occupation,Pekerja asas,Elementary occupations,,2025,2184.0,0.6839102193084863,14.93360797954503,2154.0,2213.0,SWS 2025 JADUAL E2

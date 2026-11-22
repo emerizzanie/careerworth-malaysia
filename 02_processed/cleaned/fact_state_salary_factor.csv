@@ -1,0 +1,17 @@
+state,state_salary_factor,state_salary_factor_sd,state_salary_factor_2024,graduate_median_salary_all_ages_2024_rm,state_factor_stability,all_worker_salary_factor_2024,graduate_vs_all_worker_factor_gap
+Johor,0.976,0.023,0.966,4367.0,STABLE,0.924,0.052
+Kedah,0.801,0.004,0.8,3616.0,STABLE,0.734,0.067
+Kelantan,0.94,0.056,0.914,4132.0,LESS STABLE (sd>0.04),0.685,0.255
+Melaka,0.916,0.016,0.929,4202.0,STABLE,0.905,0.011
+Negeri Sembilan,0.953,0.016,0.937,4236.0,STABLE,0.896,0.057
+Pahang,1.02,0.026,1.055,4769.0,STABLE,0.892,0.128
+Perak,0.915,0.028,0.943,4262.0,STABLE,0.734,0.181
+Perlis,1.042,0.027,1.025,4636.0,STABLE,0.73,0.312
+Pulau Pinang,0.943,0.04,1.013,4581.0,STABLE,1.05,-0.107
+Sabah,0.95,0.011,0.955,4319.0,STABLE,0.801,0.149
+Sarawak,1.015,0.014,0.997,4508.0,STABLE,0.892,0.123
+Selangor,1.097,0.035,1.152,5207.0,STABLE,1.199,-0.102
+Terengganu,0.855,0.022,0.875,3958.0,STABLE,0.724,0.131
+W.P. Kuala Lumpur,1.289,0.03,1.302,5888.0,STABLE,1.32,-0.031
+W.P. Labuan,0.898,0.026,0.908,4105.0,STABLE,1.049,-0.151
+W.P. Putrajaya,1.154,0.064,1.266,5723.0,LESS STABLE (sd>0.04),1.646,-0.492

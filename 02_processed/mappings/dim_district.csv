@@ -1,0 +1,163 @@
+district_id,state_code,state,district
+01-01,01,Johor,Batu Pahat
+01-02,01,Johor,Johor Bahru
+01-03,01,Johor,Kluang
+01-04,01,Johor,Kota Tinggi
+01-05,01,Johor,Kulai
+01-06,01,Johor,Mersing
+01-07,01,Johor,Muar
+01-08,01,Johor,Pontian
+01-09,01,Johor,Segamat
+01-10,01,Johor,Tangkak
+02-01,02,Kedah,Baling
+02-02,02,Kedah,Bandar Baharu
+02-03,02,Kedah,Kota Setar
+02-04,02,Kedah,Kuala Muda
+02-05,02,Kedah,Kubang Pasu
+02-06,02,Kedah,Kulim
+02-07,02,Kedah,Langkawi
+02-08,02,Kedah,Padang Terap
+02-09,02,Kedah,Pendang
+02-10,02,Kedah,Pokok Sena
+02-11,02,Kedah,Sik
+02-12,02,Kedah,Yan
+03-01,03,Kelantan,Bachok
+03-02,03,Kelantan,Gua Musang
+03-03,03,Kelantan,Jeli
+03-04,03,Kelantan,Kecil Lojing
+03-05,03,Kelantan,Kota Bharu
+03-06,03,Kelantan,Kuala Krai
+03-07,03,Kelantan,Machang
+03-08,03,Kelantan,Pasir Mas
+03-09,03,Kelantan,Pasir Puteh
+03-10,03,Kelantan,Tanah Merah
+03-11,03,Kelantan,Tumpat
+04-01,04,Melaka,Alor Gajah
+04-02,04,Melaka,Jasin
+04-03,04,Melaka,Melaka Tengah
+05-01,05,Negeri Sembilan,Jelebu
+05-02,05,Negeri Sembilan,Jempol
+05-03,05,Negeri Sembilan,Kuala Pilah
+05-04,05,Negeri Sembilan,Port Dickson
+05-05,05,Negeri Sembilan,Rembau
+05-06,05,Negeri Sembilan,Seremban
+05-07,05,Negeri Sembilan,Tampin
+06-01,06,Pahang,Bentong
+06-02,06,Pahang,Bera
+06-03,06,Pahang,Cameron Highlands
+06-04,06,Pahang,Jerantut
+06-05,06,Pahang,Kuantan
+06-06,06,Pahang,Lipis
+06-07,06,Pahang,Maran
+06-08,06,Pahang,Pekan
+06-09,06,Pahang,Raub
+06-10,06,Pahang,Rompin
+06-11,06,Pahang,Temerloh
+07-01,07,Pulau Pinang,Barat Daya
+07-02,07,Pulau Pinang,Seberang Perai Selatan
+07-03,07,Pulau Pinang,Seberang Perai Tengah
+07-04,07,Pulau Pinang,Seberang Perai Utara
+07-05,07,Pulau Pinang,Timur Laut
+08-01,08,Perak,Bagan Datuk
+08-02,08,Perak,Batang Padang
+08-03,08,Perak,Hilir Perak
+08-04,08,Perak,Hulu Perak
+08-05,08,Perak,Kampar
+08-06,08,Perak,Kerian
+08-07,08,Perak,Kinta
+08-08,08,Perak,Kuala Kangsar
+08-09,08,Perak,Larut & Matang
+08-10,08,Perak,Manjung
+08-11,08,Perak,Muallim
+08-12,08,Perak,Perak Tengah
+08-13,08,Perak,Selama
+10-01,10,Selangor,Gombak
+10-02,10,Selangor,Klang
+10-03,10,Selangor,Kuala Langat
+10-04,10,Selangor,Kuala Selangor
+10-05,10,Selangor,Petaling
+10-06,10,Selangor,Sabak Bernam
+10-07,10,Selangor,Sepang
+10-08,10,Selangor,Ulu Langat
+10-09,10,Selangor,Ulu Selangor
+11-01,11,Terengganu,Besut
+11-02,11,Terengganu,Dungun
+11-03,11,Terengganu,Hulu Terengganu
+11-04,11,Terengganu,Kemaman
+11-05,11,Terengganu,Kuala Nerus
+11-06,11,Terengganu,Kuala Terengganu
+11-07,11,Terengganu,Marang
+11-08,11,Terengganu,Setiu
+12-01,12,Sabah,Beaufort
+12-02,12,Sabah,Beluran
+12-03,12,Sabah,Kalabakan
+12-04,12,Sabah,Keningau
+12-05,12,Sabah,Kinabatangan
+12-06,12,Sabah,Kota Belud
+12-07,12,Sabah,Kota Kinabalu
+12-08,12,Sabah,Kota Marudu
+12-09,12,Sabah,Kuala Penyu
+12-10,12,Sabah,Kudat
+12-11,12,Sabah,Kunak
+12-12,12,Sabah,Lahad Datu
+12-13,12,Sabah,Membakut
+12-14,12,Sabah,Nabawan
+12-15,12,Sabah,Papar
+12-16,12,Sabah,Penampang
+12-17,12,Sabah,Pitas
+12-18,12,Sabah,Putatan
+12-19,12,Sabah,Ranau
+12-20,12,Sabah,Sandakan
+12-21,12,Sabah,Semporna
+12-22,12,Sabah,Sipitang
+12-23,12,Sabah,Tambunan
+12-24,12,Sabah,Tawau
+12-25,12,Sabah,Telupid
+12-26,12,Sabah,Tenom
+12-27,12,Sabah,Tongod
+12-28,12,Sabah,Tuaran
+13-01,13,Sarawak,Asajaya
+13-02,13,Sarawak,Bau
+13-03,13,Sarawak,Belaga
+13-04,13,Sarawak,Beluru
+13-05,13,Sarawak,Betong
+13-06,13,Sarawak,Bintulu
+13-07,13,Sarawak,Bukit Mabong
+13-08,13,Sarawak,Dalat
+13-09,13,Sarawak,Daro
+13-10,13,Sarawak,Gedong
+13-11,13,Sarawak,Julau
+13-12,13,Sarawak,Kabong
+13-13,13,Sarawak,Kanowit
+13-14,13,Sarawak,Kapit
+13-15,13,Sarawak,Kuching
+13-16,13,Sarawak,Lawas
+13-17,13,Sarawak,Limbang
+13-18,13,Sarawak,Lingga
+13-19,13,Sarawak,Lubok antu
+13-20,13,Sarawak,Lundu
+13-21,13,Sarawak,Maradong
+13-22,13,Sarawak,Marudi
+13-23,13,Sarawak,Matu
+13-24,13,Sarawak,Miri
+13-25,13,Sarawak,Mukah
+13-26,13,Sarawak,Pakan
+13-27,13,Sarawak,Pantu
+13-28,13,Sarawak,Pusa
+13-29,13,Sarawak,Samarahan
+13-30,13,Sarawak,Saratok
+13-31,13,Sarawak,Sarikei
+13-32,13,Sarawak,Sebauh
+13-33,13,Sarawak,Sebuyau
+13-34,13,Sarawak,Selangau
+13-35,13,Sarawak,Serian
+13-36,13,Sarawak,Sibu
+13-37,13,Sarawak,Siburan
+13-38,13,Sarawak,Simunjan
+13-39,13,Sarawak,Song
+13-40,13,Sarawak,Sri Aman
+13-41,13,Sarawak,Subis
+13-42,13,Sarawak,Tanjung Manis
+13-43,13,Sarawak,Tatau
+13-44,13,Sarawak,Tebedu
+13-45,13,Sarawak,Telang Usan

@@ -1,0 +1,29 @@
+# --- Large source documents (download links in 01_raw/DATA_SOURCES.md) ---
+*.pdf
+
+# --- Handover copies (duplicates of 03_outputs + documentation) ---
+Pass/
+Pass.zip
+*.zip
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# --- Virtual environments ---
+venv/
+.venv/
+env/
+
+# --- Secrets ---
+.env
+*.env
+
+# --- Editors / OS ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*

@@ -1,0 +1,14 @@
+check,value_a,value_b,abs_diff,tolerance,result,note
+PAKW: RM table (App.1.7) reproduces published state index (Table 1.2),0.05781047165729092,0.0,0.058,0.15,PASS,max abs difference over 16 states x 4 household sizes; rounding only
+"Fresh-graduate median (MOHE bands, degree+diploma) vs DOSM median salary of graduates aged <=24",2200.0,2031.0,169.0,203.10000000000002,PASS,independent surveys; tolerance 10%. MOHE excludes unpaid family workers and covers 2024 leavers only
+MOHE employed graduates: field table total vs state-of-residence table total,214398.0,214341.0,57.0,100.0,PASS,57 graduates without a recorded state of residence (incl. 268 living abroad in state table)
+SKPG occupation-table respondents vs SPT employed (same survey),214398.0,214398.0,0.0,0.0,PASS,identical by construction - confirms correct table pairing
+DOSM employed graduates 2024: sum of 9 occupation groups vs total,4976.6,4976.7,0.1,0.5,PASS,'000 persons; rounding
+Job ads: occupation groups sum to total (all years),0.0,0.0,0.0,0.0,PASS,
+Job ads: quarterly totals sum to annual totals (2020-2025),0.0,0.0,0.0,1.0,PASS,
+Job ads: monthly totals sum to quarterly totals,0.0,0.0,0.0,1.0,PASS,27 quarters compared
+"DOSM graduate median salary 2024 (Table 10n total) vs press-release headline RM4,521",4521.0,4521.0,0.0,0.0,PASS,
+Degree holders' median salary 2024: SWS (citizen employees) vs Graduates Statistics,5110.0,5724.0,614.0,858.6,PASS,"different populations/definitions (GS: graduates incl. TVET tertiary, principal occupation). Do not mix in one chart"
+"Income tax function vs published YA2025 worked example (chargeable RM52,580)",1783.8,1784.0,0.2,1.0,PASS,
+MyCOL Table 10: manual transcription vs pixel-level tick detection,354.0,354.0,0.0,0.0,PASS,354 cells (59 occupations x 6 regions); 0 mismatches
+MyCOL Table 7: manual transcription vs OCR of code column + subset tests,66.0,61.0,5.0,,PASS (manual verified),"OCR misses '11' ligature codes (1211,1311,2511,3111) and reads 2152 as 2182; Tables 8 & 9 are subsets; codes ascending; 66 unique"

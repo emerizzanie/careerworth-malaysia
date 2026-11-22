@@ -1,0 +1,24 @@
+dataset,records,columns,missing_cells,duplicate_keys,key,negative_values,missing_explained
+dim_occupation_4d_mycol,70,9,0,0,masco_4d,0,
+fact_cost_of_living_capital_index,56,6,0,0,"capital,household_size",0,
+fact_cost_of_living_district,162,20,102,0,"state,district",0,urban/rural split n.a. where a district has no urban or no rural households
+fact_cost_of_living_state,306,10,12,0,"state,household_size,strata",0,rural values n.a. for W.P. Kuala Lumpur and W.P. Putrajaya (fully urban)
+fact_critical_occupation_by_region,159,5,0,0,"masco_4d,mycol_region",0,
+fact_employed_graduates_by_occupation,195,7,60,0,"sex,category,year",0,masco_major blank on total and skill-level subtotal rows
+fact_fresh_graduate_salary_by_field,34,12,0,0,"qualification,field_code",0,p75 can be blank only if it falls in the open top band
+fact_graduate_employment_by_state,18,10,1,0,state,0,state_code blank for 'Abroad' row
+fact_graduate_income_bands,306,10,34,0,"qualification,field_code,band_min_rm",0,"band_max_rm blank for the open top band (> RM10,000)"
+fact_graduate_occupation_by_field,120,8,0,0,"field_code,masco_major",0,none
+fact_graduate_outcomes_by_field,12,23,0,0,field_code,0,
+fact_graduate_salary_all_ages,440,11,540,0,"source_table,group,category_en,year",0,state blank for non-state breakdowns
+fact_graduate_underemployment_annual,75,7,0,0,"qualification,age_group,year",0,
+fact_household_expenditure_parlimen,666,6,0,0,"parlimen,year",0,
+fact_job_ads_online,3833,13,8936,0,"dimension,category,period_type,year,quarter,month",0,quarter/month blank for annual rows; mapping codes blank for the other dimension; note blank when no caveat
+fact_salary_by_certificate,80,7,0,0,"certificate_ms,year",0,
+fact_salary_by_education,240,7,0,0,"education,sex,year",0,
+fact_salary_by_occupation,480,8,0,0,"occupation,sex,year",0,
+fact_salary_by_sector,288,6,0,0,"sector,sex,year",0,
+fact_salary_by_state,816,12,1632,0,"state,sex,year",0,real salary only published for sex='both'; population_real blank for male/female rows
+fact_salary_precision_rse_2025,27,11,10,0,"dimension,category_ms",0,state blank for occupation rows
+fact_state_salary_factor,16,8,0,0,state,5,negative values are valid: graduate-vs-all-worker factor gap can be negative
+fact_underemployment_quarterly,312,7,0,0,"dimension,category,year,quarter",0,

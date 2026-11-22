@@ -1,0 +1,535 @@
+state,district,geo_level,strata,pakw_rm_per_capita,source_table,source_page
+Johor,,state,total,1356.0,Appendix 1.11,136
+Johor,,state,urban,1419.0,Appendix 1.11,136
+Johor,,state,rural,1407.0,Appendix 1.11,136
+Johor,Batu Pahat,district,total,1120.0,Appendix 1.11,136
+Johor,Batu Pahat,district,urban,1174.0,Appendix 1.11,136
+Johor,Batu Pahat,district,rural,1198.0,Appendix 1.11,136
+Johor,Johor Bahru,district,total,1531.0,Appendix 1.11,136
+Johor,Johor Bahru,district,urban,1531.0,Appendix 1.11,136
+Johor,Johor Bahru,district,rural,1568.0,Appendix 1.11,136
+Johor,Kluang,district,total,1134.0,Appendix 1.11,136
+Johor,Kluang,district,urban,1208.0,Appendix 1.11,136
+Johor,Kluang,district,rural,1203.0,Appendix 1.11,136
+Johor,Kota Tinggi,district,total,1321.0,Appendix 1.11,136
+Johor,Kota Tinggi,district,urban,1332.0,Appendix 1.11,136
+Johor,Kota Tinggi,district,rural,1387.0,Appendix 1.11,136
+Johor,Mersing,district,total,1036.0,Appendix 1.11,136
+Johor,Mersing,district,urban,1090.0,Appendix 1.11,136
+Johor,Mersing,district,rural,1057.0,Appendix 1.11,136
+Johor,Muar,district,total,1234.0,Appendix 1.11,136
+Johor,Muar,district,urban,1202.0,Appendix 1.11,136
+Johor,Muar,district,rural,1257.0,Appendix 1.11,136
+Johor,Pontian,district,total,1228.0,Appendix 1.11,136
+Johor,Pontian,district,urban,1367.0,Appendix 1.11,136
+Johor,Pontian,district,rural,1366.0,Appendix 1.11,136
+Johor,Segamat,district,total,1087.0,Appendix 1.11,136
+Johor,Segamat,district,urban,1086.0,Appendix 1.11,136
+Johor,Segamat,district,rural,1121.0,Appendix 1.11,136
+Johor,Kulai,district,total,1449.0,Appendix 1.11,136
+Johor,Kulai,district,urban,1485.0,Appendix 1.11,136
+Johor,Kulai,district,rural,1506.0,Appendix 1.11,136
+Johor,Tangkak,district,total,1015.0,Appendix 1.11,136
+Johor,Tangkak,district,urban,1063.0,Appendix 1.11,136
+Johor,Tangkak,district,rural,1102.0,Appendix 1.11,136
+Kedah,,state,total,1050.0,Appendix 1.11,136
+Kedah,,state,urban,1114.0,Appendix 1.11,136
+Kedah,,state,rural,1094.0,Appendix 1.11,136
+Kedah,Baling,district,total,843.0,Appendix 1.11,136
+Kedah,Baling,district,urban,775.0,Appendix 1.11,136
+Kedah,Baling,district,rural,814.0,Appendix 1.11,136
+Kedah,Bandar Baharu,district,total,871.0,Appendix 1.11,136
+Kedah,Bandar Baharu,district,urban,815.0,Appendix 1.11,136
+Kedah,Bandar Baharu,district,rural,802.0,Appendix 1.11,136
+Kedah,Kota Setar,district,total,1154.0,Appendix 1.11,136
+Kedah,Kota Setar,district,urban,1196.0,Appendix 1.11,136
+Kedah,Kota Setar,district,rural,1172.0,Appendix 1.11,136
+Kedah,Kuala Muda,district,total,1073.0,Appendix 1.11,136
+Kedah,Kuala Muda,district,urban,1094.0,Appendix 1.11,136
+Kedah,Kuala Muda,district,rural,1092.0,Appendix 1.11,136
+Kedah,Kubang Pasu,district,total,1136.0,Appendix 1.11,136
+Kedah,Kubang Pasu,district,urban,1370.0,Appendix 1.11,136
+Kedah,Kubang Pasu,district,rural,1277.0,Appendix 1.11,136
+Kedah,Kulim,district,total,1065.0,Appendix 1.11,136
+Kedah,Kulim,district,urban,1073.0,Appendix 1.11,136
+Kedah,Kulim,district,rural,1086.0,Appendix 1.11,136
+Kedah,Langkawi,district,total,1005.0,Appendix 1.11,136
+Kedah,Langkawi,district,urban,1013.0,Appendix 1.11,136
+Kedah,Langkawi,district,rural,1025.0,Appendix 1.11,136
+Kedah,Padang Terap,district,total,873.0,Appendix 1.11,136
+Kedah,Padang Terap,district,urban,,Appendix 1.11,136
+Kedah,Padang Terap,district,rural,372.0,Appendix 1.11,136
+Kedah,Sik,district,total,1068.0,Appendix 1.11,136
+Kedah,Sik,district,urban,1221.0,Appendix 1.11,136
+Kedah,Sik,district,rural,1167.0,Appendix 1.11,136
+Kedah,Yan,district,total,937.0,Appendix 1.11,136
+Kedah,Yan,district,urban,1006.0,Appendix 1.11,136
+Kedah,Yan,district,rural,1087.0,Appendix 1.11,136
+Kedah,Pendang,district,total,947.0,Appendix 1.11,136
+Kedah,Pendang,district,urban,1038.0,Appendix 1.11,136
+Kedah,Pendang,district,rural,1001.0,Appendix 1.11,136
+Kedah,Pokok Sena,district,total,954.0,Appendix 1.11,136
+Kedah,Pokok Sena,district,urban,1059.0,Appendix 1.11,136
+Kedah,Pokok Sena,district,rural,1083.0,Appendix 1.11,136
+Kelantan,,state,total,1101.0,Appendix 1.11,136
+Kelantan,,state,urban,1204.0,Appendix 1.11,136
+Kelantan,,state,rural,1201.0,Appendix 1.11,136
+Kelantan,Bachok,district,total,1106.0,Appendix 1.11,136
+Kelantan,Bachok,district,urban,,Appendix 1.11,136
+Kelantan,Bachok,district,rural,451.0,Appendix 1.11,136
+Kelantan,Kota Bharu,district,total,1280.0,Appendix 1.11,136
+Kelantan,Kota Bharu,district,urban,1287.0,Appendix 1.11,136
+Kelantan,Kota Bharu,district,rural,1318.0,Appendix 1.11,136
+Kelantan,Machang,district,total,1067.0,Appendix 1.11,136
+Kelantan,Machang,district,urban,1190.0,Appendix 1.11,136
+Kelantan,Machang,district,rural,1214.0,Appendix 1.11,136
+Kelantan,Pasir Mas,district,total,907.0,Appendix 1.11,136
+Kelantan,Pasir Mas,district,urban,1017.0,Appendix 1.11,136
+Kelantan,Pasir Mas,district,rural,939.0,Appendix 1.11,136
+Kelantan,Pasir Puteh,district,total,1056.0,Appendix 1.11,136
+Kelantan,Pasir Puteh,district,urban,1081.0,Appendix 1.11,136
+Kelantan,Pasir Puteh,district,rural,1067.0,Appendix 1.11,136
+Kelantan,Tanah Merah,district,total,983.0,Appendix 1.11,136
+Kelantan,Tanah Merah,district,urban,1012.0,Appendix 1.11,136
+Kelantan,Tanah Merah,district,rural,999.0,Appendix 1.11,136
+Kelantan,Tumpat,district,total,1052.0,Appendix 1.11,136
+Kelantan,Tumpat,district,urban,1106.0,Appendix 1.11,136
+Kelantan,Tumpat,district,rural,1045.0,Appendix 1.11,136
+Kelantan,Gua Musang,district,total,1028.0,Appendix 1.11,136
+Kelantan,Gua Musang,district,urban,997.0,Appendix 1.11,136
+Kelantan,Gua Musang,district,rural,1027.0,Appendix 1.11,136
+Kelantan,Kuala Krai,district,total,1065.0,Appendix 1.11,136
+Kelantan,Kuala Krai,district,urban,978.0,Appendix 1.11,136
+Kelantan,Kuala Krai,district,rural,1009.0,Appendix 1.11,136
+Kelantan,Jeli,district,total,933.0,Appendix 1.11,136
+Kelantan,Jeli,district,urban,,Appendix 1.11,136
+Kelantan,Jeli,district,rural,411.0,Appendix 1.11,136
+Kelantan,Kecil Lojing,district,total,842.0,Appendix 1.11,136
+Kelantan,Kecil Lojing,district,urban,,Appendix 1.11,136
+Kelantan,Kecil Lojing,district,rural,466.0,Appendix 1.11,136
+Melaka,,state,total,1474.0,Appendix 1.11,136
+Melaka,,state,urban,1509.0,Appendix 1.11,136
+Melaka,,state,rural,1461.0,Appendix 1.11,136
+Melaka,Alor Gajah,district,total,1319.0,Appendix 1.11,136
+Melaka,Alor Gajah,district,urban,1393.0,Appendix 1.11,136
+Melaka,Alor Gajah,district,rural,1311.0,Appendix 1.11,136
+Melaka,Jasin,district,total,1404.0,Appendix 1.11,136
+Melaka,Jasin,district,urban,1475.0,Appendix 1.11,136
+Melaka,Jasin,district,rural,1442.0,Appendix 1.11,136
+Melaka,Melaka Tengah,district,total,1552.0,Appendix 1.11,136
+Melaka,Melaka Tengah,district,urban,1552.0,Appendix 1.11,136
+Melaka,Melaka Tengah,district,rural,1049.0,Appendix 1.11,136
+Negeri Sembilan,,state,total,1217.0,Appendix 1.11,136
+Negeri Sembilan,,state,urban,1339.0,Appendix 1.11,136
+Negeri Sembilan,,state,rural,1297.0,Appendix 1.11,136
+Negeri Sembilan,Jelebu,district,total,727.0,Appendix 1.11,136
+Negeri Sembilan,Jelebu,district,urban,,Appendix 1.11,136
+Negeri Sembilan,Jelebu,district,rural,361.0,Appendix 1.11,136
+Negeri Sembilan,Kuala Pilah,district,total,1005.0,Appendix 1.11,136
+Negeri Sembilan,Kuala Pilah,district,urban,1221.0,Appendix 1.11,136
+Negeri Sembilan,Kuala Pilah,district,rural,1217.0,Appendix 1.11,136
+Negeri Sembilan,Port Dickson,district,total,1235.0,Appendix 1.11,136
+Negeri Sembilan,Port Dickson,district,urban,1259.0,Appendix 1.11,136
+Negeri Sembilan,Port Dickson,district,rural,1286.0,Appendix 1.11,136
+Negeri Sembilan,Rembau,district,total,995.0,Appendix 1.11,136
+Negeri Sembilan,Rembau,district,urban,,Appendix 1.11,136
+Negeri Sembilan,Rembau,district,rural,412.0,Appendix 1.11,136
+Negeri Sembilan,Seremban,district,total,1384.0,Appendix 1.11,136
+Negeri Sembilan,Seremban,district,urban,1400.0,Appendix 1.11,136
+Negeri Sembilan,Seremban,district,rural,1392.0,Appendix 1.11,136
+Negeri Sembilan,Tampin,district,total,843.0,Appendix 1.11,136
+Negeri Sembilan,Tampin,district,urban,928.0,Appendix 1.11,136
+Negeri Sembilan,Tampin,district,rural,874.0,Appendix 1.11,136
+Negeri Sembilan,Jempol,district,total,825.0,Appendix 1.11,136
+Negeri Sembilan,Jempol,district,urban,865.0,Appendix 1.11,136
+Negeri Sembilan,Jempol,district,rural,854.0,Appendix 1.11,136
+Pahang,,state,total,1171.0,Appendix 1.11,137
+Pahang,,state,urban,1314.0,Appendix 1.11,137
+Pahang,,state,rural,1296.0,Appendix 1.11,137
+Pahang,Bentong,district,total,1103.0,Appendix 1.11,137
+Pahang,Bentong,district,urban,1303.0,Appendix 1.11,137
+Pahang,Bentong,district,rural,1215.0,Appendix 1.11,137
+Pahang,Cameron Highlands,district,total,1029.0,Appendix 1.11,137
+Pahang,Cameron Highlands,district,urban,1038.0,Appendix 1.11,137
+Pahang,Cameron Highlands,district,rural,1036.0,Appendix 1.11,137
+Pahang,Jerantut,district,total,837.0,Appendix 1.11,137
+Pahang,Jerantut,district,urban,905.0,Appendix 1.11,137
+Pahang,Jerantut,district,rural,909.0,Appendix 1.11,137
+Pahang,Kuantan,district,total,1382.0,Appendix 1.11,137
+Pahang,Kuantan,district,urban,1459.0,Appendix 1.11,137
+Pahang,Kuantan,district,rural,1423.0,Appendix 1.11,137
+Pahang,Lipis,district,total,956.0,Appendix 1.11,137
+Pahang,Lipis,district,urban,1386.0,Appendix 1.11,137
+Pahang,Lipis,district,rural,1240.0,Appendix 1.11,137
+Pahang,Pekan,district,total,1117.0,Appendix 1.11,137
+Pahang,Pekan,district,urban,1320.0,Appendix 1.11,137
+Pahang,Pekan,district,rural,1312.0,Appendix 1.11,137
+Pahang,Raub,district,total,1063.0,Appendix 1.11,137
+Pahang,Raub,district,urban,1099.0,Appendix 1.11,137
+Pahang,Raub,district,rural,1071.0,Appendix 1.11,137
+Pahang,Temerloh,district,total,1019.0,Appendix 1.11,137
+Pahang,Temerloh,district,urban,1044.0,Appendix 1.11,137
+Pahang,Temerloh,district,rural,1092.0,Appendix 1.11,137
+Pahang,Rompin,district,total,1168.0,Appendix 1.11,137
+Pahang,Rompin,district,urban,1286.0,Appendix 1.11,137
+Pahang,Rompin,district,rural,1256.0,Appendix 1.11,137
+Pahang,Maran,district,total,1133.0,Appendix 1.11,137
+Pahang,Maran,district,urban,889.0,Appendix 1.11,137
+Pahang,Maran,district,rural,917.0,Appendix 1.11,137
+Pahang,Bera,district,total,907.0,Appendix 1.11,137
+Pahang,Bera,district,urban,826.0,Appendix 1.11,137
+Pahang,Bera,district,rural,808.0,Appendix 1.11,137
+Pulau Pinang,,state,total,1613.0,Appendix 1.11,137
+Pulau Pinang,,state,urban,1657.0,Appendix 1.11,137
+Pulau Pinang,,state,rural,1592.0,Appendix 1.11,137
+Pulau Pinang,Seberang Perai Tengah,district,total,1336.0,Appendix 1.11,137
+Pulau Pinang,Seberang Perai Tengah,district,urban,1348.0,Appendix 1.11,137
+Pulau Pinang,Seberang Perai Tengah,district,rural,1265.0,Appendix 1.11,137
+Pulau Pinang,Seberang Perai Utara,district,total,1525.0,Appendix 1.11,137
+Pulau Pinang,Seberang Perai Utara,district,urban,1630.0,Appendix 1.11,137
+Pulau Pinang,Seberang Perai Utara,district,rural,1536.0,Appendix 1.11,137
+Pulau Pinang,Seberang Perai Selatan,district,total,1041.0,Appendix 1.11,137
+Pulau Pinang,Seberang Perai Selatan,district,urban,1026.0,Appendix 1.11,137
+Pulau Pinang,Seberang Perai Selatan,district,rural,1031.0,Appendix 1.11,137
+Pulau Pinang,Timur Laut,district,total,2052.0,Appendix 1.11,137
+Pulau Pinang,Timur Laut,district,urban,2052.0,Appendix 1.11,137
+Pulau Pinang,Timur Laut,district,rural,1473.0,Appendix 1.11,137
+Pulau Pinang,Barat Daya,district,total,1556.0,Appendix 1.11,137
+Pulau Pinang,Barat Daya,district,urban,1639.0,Appendix 1.11,137
+Pulau Pinang,Barat Daya,district,rural,1603.0,Appendix 1.11,137
+Perak,,state,total,1168.0,Appendix 1.11,137
+Perak,,state,urban,1238.0,Appendix 1.11,137
+Perak,,state,rural,1217.0,Appendix 1.11,137
+Perak,Batang Padang,district,total,1187.0,Appendix 1.11,137
+Perak,Batang Padang,district,urban,1275.0,Appendix 1.11,137
+Perak,Batang Padang,district,rural,1375.0,Appendix 1.11,137
+Perak,Manjung,district,total,1119.0,Appendix 1.11,137
+Perak,Manjung,district,urban,1177.0,Appendix 1.11,137
+Perak,Manjung,district,rural,1199.0,Appendix 1.11,137
+Perak,Kinta,district,total,1293.0,Appendix 1.11,137
+Perak,Kinta,district,urban,1318.0,Appendix 1.11,137
+Perak,Kinta,district,rural,1191.0,Appendix 1.11,137
+Perak,Kerian,district,total,1017.0,Appendix 1.11,137
+Perak,Kerian,district,urban,971.0,Appendix 1.11,137
+Perak,Kerian,district,rural,996.0,Appendix 1.11,137
+Perak,Kuala Kangsar,district,total,1074.0,Appendix 1.11,137
+Perak,Kuala Kangsar,district,urban,1101.0,Appendix 1.11,137
+Perak,Kuala Kangsar,district,rural,1119.0,Appendix 1.11,137
+Perak,Larut & Matang,district,total,1145.0,Appendix 1.11,137
+Perak,Larut & Matang,district,urban,1194.0,Appendix 1.11,137
+Perak,Larut & Matang,district,rural,1113.0,Appendix 1.11,137
+Perak,Hilir Perak,district,total,1015.0,Appendix 1.11,137
+Perak,Hilir Perak,district,urban,1045.0,Appendix 1.11,137
+Perak,Hilir Perak,district,rural,1030.0,Appendix 1.11,137
+Perak,Hulu Perak,district,total,943.0,Appendix 1.11,137
+Perak,Hulu Perak,district,urban,896.0,Appendix 1.11,137
+Perak,Hulu Perak,district,rural,905.0,Appendix 1.11,137
+Perak,Perak Tengah,district,total,1091.0,Appendix 1.11,137
+Perak,Perak Tengah,district,urban,910.0,Appendix 1.11,137
+Perak,Perak Tengah,district,rural,924.0,Appendix 1.11,137
+Perak,Kampar,district,total,1332.0,Appendix 1.11,137
+Perak,Kampar,district,urban,1351.0,Appendix 1.11,137
+Perak,Kampar,district,rural,1353.0,Appendix 1.11,137
+Perak,Muallim,district,total,1132.0,Appendix 1.11,137
+Perak,Muallim,district,urban,1210.0,Appendix 1.11,137
+Perak,Muallim,district,rural,1178.0,Appendix 1.11,137
+Perak,Bagan Datuk,district,total,915.0,Appendix 1.11,137
+Perak,Bagan Datuk,district,urban,995.0,Appendix 1.11,137
+Perak,Bagan Datuk,district,rural,959.0,Appendix 1.11,137
+Perak,Selama,district,total,614.0,Appendix 1.11,137
+Perak,Selama,district,urban,,Appendix 1.11,137
+Perak,Selama,district,rural,315.0,Appendix 1.11,137
+Perlis,,state,total,1043.0,Appendix 1.11,137
+Perlis,,state,urban,1120.0,Appendix 1.11,137
+Perlis,,state,rural,1060.0,Appendix 1.11,137
+Selangor,,state,total,1689.0,Appendix 1.11,137
+Selangor,,state,urban,1712.0,Appendix 1.11,137
+Selangor,,state,rural,1710.0,Appendix 1.11,137
+Selangor,Gombak,district,total,1409.0,Appendix 1.11,137
+Selangor,Gombak,district,urban,1411.0,Appendix 1.11,137
+Selangor,Gombak,district,rural,1460.0,Appendix 1.11,137
+Selangor,Klang,district,total,1764.0,Appendix 1.11,137
+Selangor,Klang,district,urban,1765.0,Appendix 1.11,137
+Selangor,Klang,district,rural,1916.0,Appendix 1.11,137
+Selangor,Kuala Langat,district,total,1197.0,Appendix 1.11,137
+Selangor,Kuala Langat,district,urban,1231.0,Appendix 1.11,137
+Selangor,Kuala Langat,district,rural,1220.0,Appendix 1.11,137
+Selangor,Kuala Selangor,district,total,1181.0,Appendix 1.11,137
+Selangor,Kuala Selangor,district,urban,1155.0,Appendix 1.11,137
+Selangor,Kuala Selangor,district,rural,1222.0,Appendix 1.11,137
+Selangor,Petaling,district,total,2122.0,Appendix 1.11,137
+Selangor,Petaling,district,urban,2122.0,Appendix 1.11,137
+Selangor,Petaling,district,rural,1556.0,Appendix 1.11,137
+Selangor,Sabak Bernam,district,total,1155.0,Appendix 1.11,137
+Selangor,Sabak Bernam,district,urban,1192.0,Appendix 1.11,137
+Selangor,Sabak Bernam,district,rural,1139.0,Appendix 1.11,137
+Selangor,Sepang,district,total,1306.0,Appendix 1.11,137
+Selangor,Sepang,district,urban,1320.0,Appendix 1.11,137
+Selangor,Sepang,district,rural,1278.0,Appendix 1.11,137
+Selangor,Ulu Langat,district,total,1591.0,Appendix 1.11,137
+Selangor,Ulu Langat,district,urban,1604.0,Appendix 1.11,137
+Selangor,Ulu Langat,district,rural,1515.0,Appendix 1.11,137
+Selangor,Ulu Selangor,district,total,969.0,Appendix 1.11,137
+Selangor,Ulu Selangor,district,urban,869.0,Appendix 1.11,137
+Selangor,Ulu Selangor,district,rural,1033.0,Appendix 1.11,137
+Terengganu,,state,total,1089.0,Appendix 1.11,137
+Terengganu,,state,urban,1192.0,Appendix 1.11,137
+Terengganu,,state,rural,1153.0,Appendix 1.11,137
+Terengganu,Besut,district,total,899.0,Appendix 1.11,137
+Terengganu,Besut,district,urban,1117.0,Appendix 1.11,137
+Terengganu,Besut,district,rural,999.0,Appendix 1.11,137
+Terengganu,Dungun,district,total,998.0,Appendix 1.11,137
+Terengganu,Dungun,district,urban,1060.0,Appendix 1.11,137
+Terengganu,Dungun,district,rural,1025.0,Appendix 1.11,137
+Terengganu,Kemaman,district,total,983.0,Appendix 1.11,137
+Terengganu,Kemaman,district,urban,1026.0,Appendix 1.11,137
+Terengganu,Kemaman,district,rural,1024.0,Appendix 1.11,137
+Terengganu,Kuala Terengganu,district,total,1383.0,Appendix 1.11,137
+Terengganu,Kuala Terengganu,district,urban,1417.0,Appendix 1.11,137
+Terengganu,Kuala Terengganu,district,rural,1408.0,Appendix 1.11,137
+Terengganu,Marang,district,total,1042.0,Appendix 1.11,138
+Terengganu,Marang,district,urban,1052.0,Appendix 1.11,138
+Terengganu,Marang,district,rural,1005.0,Appendix 1.11,138
+Terengganu,Hulu Terengganu,district,total,1061.0,Appendix 1.11,138
+Terengganu,Hulu Terengganu,district,urban,931.0,Appendix 1.11,138
+Terengganu,Hulu Terengganu,district,rural,947.0,Appendix 1.11,138
+Terengganu,Setiu,district,total,861.0,Appendix 1.11,138
+Terengganu,Setiu,district,urban,,Appendix 1.11,138
+Terengganu,Setiu,district,rural,397.0,Appendix 1.11,138
+Terengganu,Kuala Nerus,district,total,1295.0,Appendix 1.11,138
+Terengganu,Kuala Nerus,district,urban,1302.0,Appendix 1.11,138
+Terengganu,Kuala Nerus,district,rural,1290.0,Appendix 1.11,138
+Sabah,,state,total,1185.0,Appendix 1.11,138
+Sabah,,state,urban,1323.0,Appendix 1.11,138
+Sabah,,state,rural,1240.0,Appendix 1.11,138
+Sabah,Tawau,district,total,1184.0,Appendix 1.11,138
+Sabah,Tawau,district,urban,1234.0,Appendix 1.11,138
+Sabah,Tawau,district,rural,1151.0,Appendix 1.11,138
+Sabah,Lahad Datu,district,total,1308.0,Appendix 1.11,138
+Sabah,Lahad Datu,district,urban,1430.0,Appendix 1.11,138
+Sabah,Lahad Datu,district,rural,1363.0,Appendix 1.11,138
+Sabah,Semporna,district,total,874.0,Appendix 1.11,138
+Sabah,Semporna,district,urban,1024.0,Appendix 1.11,138
+Sabah,Semporna,district,rural,891.0,Appendix 1.11,138
+Sabah,Sandakan,district,total,1154.0,Appendix 1.11,138
+Sabah,Sandakan,district,urban,1239.0,Appendix 1.11,138
+Sabah,Sandakan,district,rural,1105.0,Appendix 1.11,138
+Sabah,Kinabatangan,district,total,972.0,Appendix 1.11,138
+Sabah,Kinabatangan,district,urban,1316.0,Appendix 1.11,138
+Sabah,Kinabatangan,district,rural,1108.0,Appendix 1.11,138
+Sabah,Beluran,district,total,933.0,Appendix 1.11,138
+Sabah,Beluran,district,urban,,Appendix 1.11,138
+Sabah,Beluran,district,rural,420.0,Appendix 1.11,138
+Sabah,Kota Kinabalu,district,total,1440.0,Appendix 1.11,138
+Sabah,Kota Kinabalu,district,urban,1448.0,Appendix 1.11,138
+Sabah,Kota Kinabalu,district,rural,1398.0,Appendix 1.11,138
+Sabah,Ranau,district,total,1248.0,Appendix 1.11,138
+Sabah,Ranau,district,urban,1110.0,Appendix 1.11,138
+Sabah,Ranau,district,rural,1146.0,Appendix 1.11,138
+Sabah,Kota Belud,district,total,857.0,Appendix 1.11,138
+Sabah,Kota Belud,district,urban,993.0,Appendix 1.11,138
+Sabah,Kota Belud,district,rural,923.0,Appendix 1.11,138
+Sabah,Tuaran,district,total,1067.0,Appendix 1.11,138
+Sabah,Tuaran,district,urban,911.0,Appendix 1.11,138
+Sabah,Tuaran,district,rural,954.0,Appendix 1.11,138
+Sabah,Penampang,district,total,1640.0,Appendix 1.11,138
+Sabah,Penampang,district,urban,1679.0,Appendix 1.11,138
+Sabah,Penampang,district,rural,1650.0,Appendix 1.11,138
+Sabah,Papar,district,total,1222.0,Appendix 1.11,138
+Sabah,Papar,district,urban,1290.0,Appendix 1.11,138
+Sabah,Papar,district,rural,1259.0,Appendix 1.11,138
+Sabah,Kudat,district,total,806.0,Appendix 1.11,138
+Sabah,Kudat,district,urban,797.0,Appendix 1.11,138
+Sabah,Kudat,district,rural,814.0,Appendix 1.11,138
+Sabah,Kota Marudu,district,total,903.0,Appendix 1.11,138
+Sabah,Kota Marudu,district,urban,1096.0,Appendix 1.11,138
+Sabah,Kota Marudu,district,rural,973.0,Appendix 1.11,138
+Sabah,Pitas,district,total,804.0,Appendix 1.11,138
+Sabah,Pitas,district,urban,,Appendix 1.11,138
+Sabah,Pitas,district,rural,346.0,Appendix 1.11,138
+Sabah,Beaufort,district,total,963.0,Appendix 1.11,138
+Sabah,Beaufort,district,urban,905.0,Appendix 1.11,138
+Sabah,Beaufort,district,rural,870.0,Appendix 1.11,138
+Sabah,Kuala Penyu,district,total,917.0,Appendix 1.11,138
+Sabah,Kuala Penyu,district,urban,,Appendix 1.11,138
+Sabah,Kuala Penyu,district,rural,411.0,Appendix 1.11,138
+Sabah,Sipitang,district,total,1267.0,Appendix 1.11,138
+Sabah,Sipitang,district,urban,1354.0,Appendix 1.11,138
+Sabah,Sipitang,district,rural,1308.0,Appendix 1.11,138
+Sabah,Tenom,district,total,916.0,Appendix 1.11,138
+Sabah,Tenom,district,urban,,Appendix 1.11,138
+Sabah,Tenom,district,rural,385.0,Appendix 1.11,138
+Sabah,Nabawan,district,total,874.0,Appendix 1.11,138
+Sabah,Nabawan,district,urban,,Appendix 1.11,138
+Sabah,Nabawan,district,rural,383.0,Appendix 1.11,138
+Sabah,Keningau,district,total,1207.0,Appendix 1.11,138
+Sabah,Keningau,district,urban,1359.0,Appendix 1.11,138
+Sabah,Keningau,district,rural,1316.0,Appendix 1.11,138
+Sabah,Tambunan,district,total,880.0,Appendix 1.11,138
+Sabah,Tambunan,district,urban,,Appendix 1.11,138
+Sabah,Tambunan,district,rural,381.0,Appendix 1.11,138
+Sabah,Kunak,district,total,880.0,Appendix 1.11,138
+Sabah,Kunak,district,urban,994.0,Appendix 1.11,138
+Sabah,Kunak,district,rural,904.0,Appendix 1.11,138
+Sabah,Tongod,district,total,961.0,Appendix 1.11,138
+Sabah,Tongod,district,urban,,Appendix 1.11,138
+Sabah,Tongod,district,rural,455.0,Appendix 1.11,138
+Sabah,Putatan,district,total,1132.0,Appendix 1.11,138
+Sabah,Putatan,district,urban,1132.0,Appendix 1.11,138
+Sabah,Putatan,district,rural,672.0,Appendix 1.11,138
+Sabah,Telupid,district,total,596.0,Appendix 1.11,138
+Sabah,Telupid,district,urban,,Appendix 1.11,138
+Sabah,Telupid,district,rural,305.0,Appendix 1.11,138
+Sabah,Kalabakan,district,total,1049.0,Appendix 1.11,138
+Sabah,Kalabakan,district,urban,,Appendix 1.11,138
+Sabah,Kalabakan,district,rural,380.0,Appendix 1.11,138
+Sabah,Membakut,district,total,1173.0,Appendix 1.11,138
+Sabah,Membakut,district,urban,925.0,Appendix 1.11,138
+Sabah,Membakut,district,rural,984.0,Appendix 1.11,138
+Sarawak,,state,total,1190.0,Appendix 1.11,138
+Sarawak,,state,urban,1296.0,Appendix 1.11,138
+Sarawak,,state,rural,1254.0,Appendix 1.11,138
+Sarawak,Kuching,district,total,1508.0,Appendix 1.11,138
+Sarawak,Kuching,district,urban,1538.0,Appendix 1.11,138
+Sarawak,Kuching,district,rural,1449.0,Appendix 1.11,138
+Sarawak,Bau,district,total,844.0,Appendix 1.11,138
+Sarawak,Bau,district,urban,,Appendix 1.11,138
+Sarawak,Bau,district,rural,401.0,Appendix 1.11,138
+Sarawak,Lundu,district,total,942.0,Appendix 1.11,138
+Sarawak,Lundu,district,urban,,Appendix 1.11,138
+Sarawak,Lundu,district,rural,414.0,Appendix 1.11,138
+Sarawak,Samarahan,district,total,1144.0,Appendix 1.11,138
+Sarawak,Samarahan,district,urban,1184.0,Appendix 1.11,138
+Sarawak,Samarahan,district,rural,1058.0,Appendix 1.11,138
+Sarawak,Serian,district,total,988.0,Appendix 1.11,138
+Sarawak,Serian,district,urban,1322.0,Appendix 1.11,138
+Sarawak,Serian,district,rural,1040.0,Appendix 1.11,138
+Sarawak,Simunjan,district,total,927.0,Appendix 1.11,138
+Sarawak,Simunjan,district,urban,,Appendix 1.11,138
+Sarawak,Simunjan,district,rural,461.0,Appendix 1.11,138
+Sarawak,Sri Aman,district,total,1012.0,Appendix 1.11,138
+Sarawak,Sri Aman,district,urban,1189.0,Appendix 1.11,138
+Sarawak,Sri Aman,district,rural,920.0,Appendix 1.11,138
+Sarawak,Lubok antu,district,total,852.0,Appendix 1.11,138
+Sarawak,Lubok antu,district,urban,,Appendix 1.11,138
+Sarawak,Lubok antu,district,rural,453.0,Appendix 1.11,138
+Sarawak,Betong,district,total,914.0,Appendix 1.11,138
+Sarawak,Betong,district,urban,,Appendix 1.11,138
+Sarawak,Betong,district,rural,427.0,Appendix 1.11,138
+Sarawak,Saratok,district,total,872.0,Appendix 1.11,138
+Sarawak,Saratok,district,urban,,Appendix 1.11,138
+Sarawak,Saratok,district,rural,391.0,Appendix 1.11,138
+Sarawak,Sarikei,district,total,1413.0,Appendix 1.11,138
+Sarawak,Sarikei,district,urban,1571.0,Appendix 1.11,138
+Sarawak,Sarikei,district,rural,1362.0,Appendix 1.11,138
+Sarawak,Maradong,district,total,1319.0,Appendix 1.11,138
+Sarawak,Maradong,district,urban,1158.0,Appendix 1.11,138
+Sarawak,Maradong,district,rural,1189.0,Appendix 1.11,138
+Sarawak,Daro,district,total,1244.0,Appendix 1.11,138
+Sarawak,Daro,district,urban,,Appendix 1.11,138
+Sarawak,Daro,district,rural,576.0,Appendix 1.11,138
+Sarawak,Julau,district,total,1011.0,Appendix 1.11,138
+Sarawak,Julau,district,urban,,Appendix 1.11,138
+Sarawak,Julau,district,rural,573.0,Appendix 1.11,138
+Sarawak,Sibu,district,total,1181.0,Appendix 1.11,139
+Sarawak,Sibu,district,urban,1161.0,Appendix 1.11,139
+Sarawak,Sibu,district,rural,1191.0,Appendix 1.11,139
+Sarawak,Dalat,district,total,1204.0,Appendix 1.11,139
+Sarawak,Dalat,district,urban,,Appendix 1.11,139
+Sarawak,Dalat,district,rural,540.0,Appendix 1.11,139
+Sarawak,Mukah,district,total,1034.0,Appendix 1.11,139
+Sarawak,Mukah,district,urban,965.0,Appendix 1.11,139
+Sarawak,Mukah,district,rural,1000.0,Appendix 1.11,139
+Sarawak,Kanowit,district,total,1015.0,Appendix 1.11,139
+Sarawak,Kanowit,district,urban,,Appendix 1.11,139
+Sarawak,Kanowit,district,rural,469.0,Appendix 1.11,139
+Sarawak,Bintulu,district,total,1129.0,Appendix 1.11,139
+Sarawak,Bintulu,district,urban,1104.0,Appendix 1.11,139
+Sarawak,Bintulu,district,rural,1127.0,Appendix 1.11,139
+Sarawak,Tatau,district,total,1148.0,Appendix 1.11,139
+Sarawak,Tatau,district,urban,,Appendix 1.11,139
+Sarawak,Tatau,district,rural,528.0,Appendix 1.11,139
+Sarawak,Kapit,district,total,1339.0,Appendix 1.11,139
+Sarawak,Kapit,district,urban,1312.0,Appendix 1.11,139
+Sarawak,Kapit,district,rural,1346.0,Appendix 1.11,139
+Sarawak,Song,district,total,1272.0,Appendix 1.11,139
+Sarawak,Song,district,urban,,Appendix 1.11,139
+Sarawak,Song,district,rural,611.0,Appendix 1.11,139
+Sarawak,Belaga,district,total,889.0,Appendix 1.11,139
+Sarawak,Belaga,district,urban,,Appendix 1.11,139
+Sarawak,Belaga,district,rural,498.0,Appendix 1.11,139
+Sarawak,Miri,district,total,1071.0,Appendix 1.11,139
+Sarawak,Miri,district,urban,1070.0,Appendix 1.11,139
+Sarawak,Miri,district,rural,1080.0,Appendix 1.11,139
+Sarawak,Marudi,district,total,1271.0,Appendix 1.11,139
+Sarawak,Marudi,district,urban,,Appendix 1.11,139
+Sarawak,Marudi,district,rural,638.0,Appendix 1.11,139
+Sarawak,Limbang,district,total,1149.0,Appendix 1.11,139
+Sarawak,Limbang,district,urban,1173.0,Appendix 1.11,139
+Sarawak,Limbang,district,rural,1089.0,Appendix 1.11,139
+Sarawak,Lawas,district,total,979.0,Appendix 1.11,139
+Sarawak,Lawas,district,urban,,Appendix 1.11,139
+Sarawak,Lawas,district,rural,384.0,Appendix 1.11,139
+Sarawak,Matu,district,total,1697.0,Appendix 1.11,139
+Sarawak,Matu,district,urban,,Appendix 1.11,139
+Sarawak,Matu,district,rural,764.0,Appendix 1.11,139
+Sarawak,Asajaya,district,total,929.0,Appendix 1.11,139
+Sarawak,Asajaya,district,urban,,Appendix 1.11,139
+Sarawak,Asajaya,district,rural,468.0,Appendix 1.11,139
+Sarawak,Pakan,district,total,1225.0,Appendix 1.11,139
+Sarawak,Pakan,district,urban,,Appendix 1.11,139
+Sarawak,Pakan,district,rural,635.0,Appendix 1.11,139
+Sarawak,Selangau,district,total,901.0,Appendix 1.11,139
+Sarawak,Selangau,district,urban,,Appendix 1.11,139
+Sarawak,Selangau,district,rural,398.0,Appendix 1.11,139
+Sarawak,Tebedu,district,total,777.0,Appendix 1.11,139
+Sarawak,Tebedu,district,urban,,Appendix 1.11,139
+Sarawak,Tebedu,district,rural,432.0,Appendix 1.11,139
+Sarawak,Pusa,district,total,833.0,Appendix 1.11,139
+Sarawak,Pusa,district,urban,,Appendix 1.11,139
+Sarawak,Pusa,district,rural,422.0,Appendix 1.11,139
+Sarawak,Kabong,district,total,901.0,Appendix 1.11,139
+Sarawak,Kabong,district,urban,,Appendix 1.11,139
+Sarawak,Kabong,district,rural,448.0,Appendix 1.11,139
+Sarawak,Tanjung Manis,district,total,1242.0,Appendix 1.11,139
+Sarawak,Tanjung Manis,district,urban,,Appendix 1.11,139
+Sarawak,Tanjung Manis,district,rural,573.0,Appendix 1.11,139
+Sarawak,Sebauh,district,total,897.0,Appendix 1.11,139
+Sarawak,Sebauh,district,urban,,Appendix 1.11,139
+Sarawak,Sebauh,district,rural,475.0,Appendix 1.11,139
+Sarawak,Bukit Mabong,district,total,1089.0,Appendix 1.11,139
+Sarawak,Bukit Mabong,district,urban,,Appendix 1.11,139
+Sarawak,Bukit Mabong,district,rural,525.0,Appendix 1.11,139
+Sarawak,Subis,district,total,968.0,Appendix 1.11,139
+Sarawak,Subis,district,urban,,Appendix 1.11,139
+Sarawak,Subis,district,rural,477.0,Appendix 1.11,139
+Sarawak,Beluru,district,total,1111.0,Appendix 1.11,139
+Sarawak,Beluru,district,urban,,Appendix 1.11,139
+Sarawak,Beluru,district,rural,602.0,Appendix 1.11,139
+Sarawak,Telang Usan,district,total,1099.0,Appendix 1.11,139
+Sarawak,Telang Usan,district,urban,,Appendix 1.11,139
+Sarawak,Telang Usan,district,rural,559.0,Appendix 1.11,139
+Sarawak,Gedong,district,total,1052.0,Appendix 1.11,139
+Sarawak,Gedong,district,urban,,Appendix 1.11,139
+Sarawak,Gedong,district,rural,473.0,Appendix 1.11,139
+Sarawak,Sebuyau,district,total,1077.0,Appendix 1.11,139
+Sarawak,Sebuyau,district,urban,,Appendix 1.11,139
+Sarawak,Sebuyau,district,rural,510.0,Appendix 1.11,139
+Sarawak,Siburan,district,total,1135.0,Appendix 1.11,139
+Sarawak,Siburan,district,urban,1486.0,Appendix 1.11,139
+Sarawak,Siburan,district,rural,1071.0,Appendix 1.11,139
+Sarawak,Pantu,district,total,796.0,Appendix 1.11,139
+Sarawak,Pantu,district,urban,,Appendix 1.11,139
+Sarawak,Pantu,district,rural,367.0,Appendix 1.11,139
+Sarawak,Lingga,district,total,682.0,Appendix 1.11,139
+Sarawak,Lingga,district,urban,,Appendix 1.11,139
+Sarawak,Lingga,district,rural,326.0,Appendix 1.11,139
+W.P. Kuala Lumpur,,state,total,1940.0,Appendix 1.11,139
+W.P. Kuala Lumpur,,state,urban,1940.0,Appendix 1.11,139
+W.P. Kuala Lumpur,,state,rural,1419.0,Appendix 1.11,139
+W.P. Labuan,,state,total,1338.0,Appendix 1.11,139
+W.P. Labuan,,state,urban,1369.0,Appendix 1.11,139
+W.P. Labuan,,state,rural,1355.0,Appendix 1.11,139
+W.P. Putrajaya,,state,total,1424.0,Appendix 1.11,139
+W.P. Putrajaya,,state,urban,1424.0,Appendix 1.11,139
+W.P. Putrajaya,,state,rural,952.0,Appendix 1.11,139

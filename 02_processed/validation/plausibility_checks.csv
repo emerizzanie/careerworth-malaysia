@@ -1,0 +1,6 @@
+item,value,note
+Scenarios with negative remaining income,195,expected for some certificate/diploma x high-cost state combinations
+Scenarios flagged low sample (respondents < 100),32,"Certificate: Education (n=19), Natural sciences (n=2)"
+District PAKW 1-person RM: min / max,642 / 2387,"min Pantu (Sarawak), max Petaling (Selangor) - matches DOSM press release"
+"States with less stable salary factor (sd>0.04, 2020-24)",Kelantan; W.P. Putrajaya,
+States where graduate factor exceeds all-worker factor by >0.10,Kelantan; Pahang; Perak; Perlis; Sabah; Sarawak; Terengganu,composition effect - flagged in master dataset

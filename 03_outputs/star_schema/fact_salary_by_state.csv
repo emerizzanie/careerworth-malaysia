@@ -1,0 +1,817 @@
+state,sex,recipients_thousand,wages_median_rm,wages_mean_rm,year,state_code,wages_median_real_rm_2010,wages_mean_real_rm_2010,population_nominal,population_real,series_break_note
+Malaysia,both,7149.2,1500,1936,2010,00,1300.0,1792.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Malaysia,male,4432.6,1500,2003,2010,00,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Malaysia,female,2716.6,1498,1825,2010,00,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Johor,both,913.9,1500,1795,2010,01,1300.0,1696.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Johor,male,585.0,1550,1921,2010,01,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Johor,female,328.8,1200,1569,2010,01,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Kedah,both,449.4,1060,1501,2010,02,1000.0,1452.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Kedah,male,279.2,1170,1544,2010,02,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Kedah,female,170.2,950,1429,2010,02,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Kelantan,both,252.2,1000,1645,2010,03,1000.0,1615.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Kelantan,male,164.2,1000,1548,2010,03,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Kelantan,female,88.0,1210,1825,2010,03,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Melaka,both,227.2,1300,1717,2010,04,1200.0,1670.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Melaka,male,133.8,1400,1773,2010,04,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Melaka,female,93.3,1200,1638,2010,04,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Negeri Sembilan,both,234.5,1500,1885,2010,05,1404.0,1791.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Negeri Sembilan,male,149.1,1540,1936,2010,05,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Negeri Sembilan,female,85.4,1350,1797,2010,05,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Pahang,both,315.2,1341,1660,2010,06,1200.0,1552.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Pahang,male,201.3,1418,1732,2010,06,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Pahang,female,113.9,1200,1533,2010,06,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Pulau Pinang,both,501.4,1500,1944,2010,07,1405.0,1839.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Pulau Pinang,male,293.6,1530,2052,2010,07,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Pulau Pinang,female,207.8,1466,1791,2010,07,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Perak,both,545.7,1200,1622,2010,08,1200.0,1557.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Perak,male,354.7,1300,1681,2010,08,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Perak,female,191.0,1000,1511,2010,08,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Perlis,both,46.4,1200,1709,2010,09,1175.0,1663.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Perlis,male,28.7,1200,1722,2010,09,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Perlis,female,17.7,1125,1688,2010,09,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Selangor,both,1733.3,1894,2429,2010,10,1700.0,2265.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Selangor,male,1031.1,2000,2538,2010,10,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Selangor,female,702.2,1800,2269,2010,10,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Terengganu,both,225.4,1200,1737,2010,11,1200.0,1698.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Terengganu,male,149.1,1200,1770,2010,11,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Terengganu,female,76.2,1200,1674,2010,11,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Sabah,both,504.0,1188,1578,2010,12,750.0,1163.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Sabah,male,319.1,1150,1603,2010,12,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Sabah,female,184.9,1200,1535,2010,12,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Sarawak,both,579.0,1100,1706,2010,13,950.0,1586.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Sarawak,male,393.4,1100,1759,2010,13,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Sarawak,female,185.7,1100,1593,2010,13,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+W.P. Kuala Lumpur,both,558.2,1900,2290,2010,14,1800.0,2308.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+W.P. Kuala Lumpur,male,315.5,1965,2451,2010,14,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+W.P. Kuala Lumpur,female,242.7,1800,2082,2010,14,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+W.P. Labuan,both,27.9,1675,1993,2010,15,1500.0,1938.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+W.P. Labuan,male,18.0,1800,2161,2010,15,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+W.P. Labuan,female,9.9,1324,1685,2010,15,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+W.P. Putrajaya,both,35.6,2095,2689,2010,16,2067.0,2751.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+W.P. Putrajaya,male,16.7,2300,3024,2010,16,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+W.P. Putrajaya,female,18.9,1989,2393,2010,16,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Malaysia,both,7634.0,1500,1959,2011,00,1279.0,1753.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Malaysia,male,4680.1,1500,2035,2011,00,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Malaysia,female,2953.9,1467,1838,2011,00,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Johor,both,973.9,1520,1940,2011,01,1355.0,1797.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Johor,male,619.0,1745,2107,2011,01,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Johor,female,354.9,1280,1649,2011,01,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Kedah,both,442.9,1190,1555,2011,02,969.0,1450.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Kedah,male,275.1,1200,1611,2011,02,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Kedah,female,167.8,900,1464,2011,02,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Kelantan,both,288.2,1000,1622,2011,03,962.0,1539.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Kelantan,male,187.7,1000,1504,2011,03,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Kelantan,female,100.5,1325,1842,2011,03,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Melaka,both,234.5,1350,1765,2011,04,1224.0,1641.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Melaka,male,137.5,1500,1883,2011,04,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Melaka,female,97.0,1200,1596,2011,04,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Negeri Sembilan,both,267.4,1500,1975,2011,05,1383.0,1801.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Negeri Sembilan,male,163.6,1600,2070,2011,05,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Negeri Sembilan,female,103.8,1350,1826,2011,05,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Pahang,both,347.8,1380,1695,2011,06,1222.0,1551.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Pahang,male,229.3,1430,1731,2011,06,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Pahang,female,118.5,1269,1627,2011,06,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Pulau Pinang,both,527.9,1500,2016,2011,07,1336.0,1834.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Pulau Pinang,male,312.1,1560,2119,2011,07,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Pulau Pinang,female,215.8,1368,1867,2011,07,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Perak,both,594.9,1200,1607,2011,08,1117.0,1522.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Perak,male,370.6,1300,1660,2011,08,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Perak,female,224.3,1000,1518,2011,08,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Perlis,both,47.7,1200,1682,2011,09,1167.0,1608.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Perlis,male,28.6,1200,1663,2011,09,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Perlis,female,19.1,1240,1710,2011,09,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Selangor,both,1845.8,1800,2314,2011,10,1547.0,2056.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Selangor,male,1085.5,1990,2466,2011,10,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Selangor,female,760.3,1650,2096,2011,10,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Terengganu,both,248.7,1158,1645,2011,11,1061.0,1550.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Terengganu,male,163.0,1150,1665,2011,11,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Terengganu,female,85.6,1174,1608,2011,11,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Sabah,both,561.1,1200,1623,2011,12,729.0,1187.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Sabah,male,342.3,1115,1619,2011,12,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Sabah,female,218.8,1200,1629,2011,12,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Sarawak,both,605.7,1200,1753,2011,13,975.0,1591.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Sarawak,male,407.6,1200,1800,2011,13,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Sarawak,female,198.1,1141,1654,2011,13,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+W.P. Kuala Lumpur,both,580.5,2000,2513,2011,14,1850.0,2358.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+W.P. Kuala Lumpur,male,321.6,2000,2637,2011,14,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+W.P. Kuala Lumpur,female,259.8,2000,2359,2011,14,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+W.P. Labuan,both,29.2,1500,1903,2011,15,1282.0,1716.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+W.P. Labuan,male,19.0,1500,1941,2011,15,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+W.P. Labuan,female,10.2,1459,1833,2011,15,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+W.P. Putrajaya,both,37.8,2320,2837,2011,16,2207.0,2723.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+W.P. Putrajaya,male,17.5,2440,3031,2011,16,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+W.P. Putrajaya,female,20.3,2240,2670,2011,16,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Malaysia,both,7782.9,1566,2052,2012,00,1382.0,1817.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Malaysia,male,4745.0,1600,2126,2012,00,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Malaysia,female,3037.9,1500,1935,2012,00,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Johor,both,972.0,1695,2035,2012,01,1426.0,1848.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Johor,male,616.1,1800,2169,2012,01,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Johor,female,356.0,1475,1803,2012,01,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Kedah,both,434.4,1150,1543,2012,02,1017.0,1415.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Kedah,male,272.2,1200,1590,2012,02,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Kedah,female,162.2,1000,1464,2012,02,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Kelantan,both,290.2,1000,1604,2012,03,946.0,1500.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Kelantan,male,181.3,1000,1533,2012,03,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Kelantan,female,108.9,900,1722,2012,03,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Melaka,both,238.1,1440,1879,2012,04,1288.0,1737.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Melaka,male,141.7,1500,1950,2012,04,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Melaka,female,96.4,1330,1774,2012,04,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Negeri Sembilan,both,267.7,1500,1922,2012,05,1361.0,1727.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Negeri Sembilan,male,157.5,1620,2014,2012,05,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Negeri Sembilan,female,110.2,1300,1791,2012,05,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Pahang,both,348.4,1327,1718,2012,06,1167.0,1547.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Pahang,male,222.6,1400,1745,2012,06,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Pahang,female,125.7,1200,1669,2012,06,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Pulau Pinang,both,525.8,1515,2021,2012,07,1427.0,1847.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Pulau Pinang,male,303.3,1600,2115,2012,07,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Pulau Pinang,female,222.5,1500,1893,2012,07,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Perak,both,584.7,1300,1712,2012,08,1151.0,1581.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Perak,male,362.5,1415,1765,2012,08,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Perak,female,222.3,1100,1627,2012,08,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Perlis,both,49.7,1050,1609,2012,09,1008.0,1544.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Perlis,male,29.9,1200,1602,2012,09,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Perlis,female,19.8,900,1620,2012,09,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Selangor,both,1948.9,2000,2501,2012,10,1713.0,2196.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Selangor,male,1139.7,2000,2659,2012,10,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Selangor,female,809.1,2000,2279,2012,10,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Terengganu,both,248.1,1200,1761,2012,11,1096.0,1646.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Terengganu,male,162.6,1200,1775,2012,11,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Terengganu,female,85.5,1200,1735,2012,11,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Sabah,both,582.8,1100,1634,2012,12,764.0,1193.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Sabah,male,354.3,1100,1637,2012,12,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Sabah,female,228.4,1200,1630,2012,12,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Sarawak,both,635.8,1200,1735,2012,13,1054.0,1578.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Sarawak,male,425.9,1200,1776,2012,13,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Sarawak,female,209.9,1100,1652,2012,13,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+W.P. Kuala Lumpur,both,589.9,2000,2729,2012,14,1873.0,2558.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+W.P. Kuala Lumpur,male,339.6,2000,2887,2012,14,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+W.P. Kuala Lumpur,female,250.3,2000,2514,2012,14,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+W.P. Labuan,both,30.0,1519,1931,2012,15,1380.0,1720.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+W.P. Labuan,male,19.1,1685,2008,2012,15,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+W.P. Labuan,female,10.9,1360,1794,2012,15,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+W.P. Putrajaya,both,36.4,2625,3124,2012,16,2469.0,2954.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+W.P. Putrajaya,male,16.5,2847,3440,2012,16,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+W.P. Putrajaya,female,19.9,2514,2862,2012,16,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Malaysia,both,7903.1,1700,2186,2013,00,1401.0,1889.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Malaysia,male,4784.2,1800,2259,2013,00,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Malaysia,female,3118.9,1600,2072,2013,00,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Johor,both,1023.9,1700,2114,2013,01,1403.0,1871.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Johor,male,643.0,1885,2284,2013,01,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Johor,female,380.9,1480,1829,2013,01,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Kedah,both,455.7,1200,1759,2013,02,1118.0,1576.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Kedah,male,282.5,1300,1776,2013,02,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Kedah,female,173.3,1100,1732,2013,02,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Kelantan,both,293.4,1000,1662,2013,03,925.0,1509.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Kelantan,male,189.5,1000,1535,2013,03,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Kelantan,female,103.9,1000,1894,2013,03,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Melaka,both,244.9,1580,2061,2013,04,1404.0,1840.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Melaka,male,142.7,1656,2126,2013,04,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Melaka,female,102.1,1420,1971,2013,04,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Negeri Sembilan,both,268.2,1800,2246,2013,05,1473.0,1938.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Negeri Sembilan,male,160.0,1900,2350,2013,05,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Negeri Sembilan,female,108.2,1600,2091,2013,05,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Pahang,both,338.4,1500,1919,2013,06,1229.0,1676.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Pahang,male,219.7,1500,1918,2013,06,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Pahang,female,118.7,1500,1919,2013,06,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Pulau Pinang,both,529.1,1631,2106,2013,07,1398.0,1825.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Pulau Pinang,male,309.4,1775,2234,2013,07,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Pulau Pinang,female,219.7,1500,1927,2013,07,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Perak,both,589.7,1300,1732,2013,08,1130.0,1584.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Perak,male,366.7,1400,1766,2013,08,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Perak,female,223.0,1100,1677,2013,08,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Perlis,both,50.2,1000,1710,2013,09,944.0,1583.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Perlis,male,29.7,1200,1717,2013,09,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Perlis,female,20.4,900,1701,2013,09,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Selangor,both,1952.9,2000,2666,2013,10,1758.0,2279.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Selangor,male,1133.3,2200,2825,2013,10,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Selangor,female,819.7,2000,2447,2013,10,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Terengganu,both,243.8,1150,1819,2013,11,1028.0,1650.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Terengganu,male,160.4,1200,1826,2013,11,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Terengganu,female,83.4,1000,1804,2013,11,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Sabah,both,608.8,1300,1877,2013,12,842.0,1305.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Sabah,male,358.3,1300,1853,2013,12,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Sabah,female,250.5,1400,1911,2013,12,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Sarawak,both,632.2,1400,1929,2013,13,1128.0,1708.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Sarawak,male,418.6,1475,1986,2013,13,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Sarawak,female,213.6,1300,1817,2013,13,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+W.P. Kuala Lumpur,both,606.7,2295,2717,2013,14,1938.0,2630.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+W.P. Kuala Lumpur,male,334.4,2400,2887,2013,14,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+W.P. Kuala Lumpur,female,272.3,2050,2510,2013,14,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+W.P. Labuan,both,29.7,1800,2254,2013,15,1461.0,1952.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+W.P. Labuan,male,19.6,1850,2347,2013,15,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+W.P. Labuan,female,10.0,1500,2071,2013,15,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+W.P. Putrajaya,both,35.4,2500,3183,2013,16,2336.0,2950.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+W.P. Putrajaya,male,16.3,2735,3484,2013,16,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+W.P. Putrajaya,female,19.1,2347,2925,2013,16,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Malaysia,both,8392.4,1800,2377,2014,00,1357.0,1984.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Malaysia,male,5070.7,1888,2455,2014,00,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Malaysia,female,3321.8,1700,2259,2014,00,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Johor,both,1054.2,2000,2466,2014,01,1613.0,2136.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Johor,male,668.3,2050,2644,2014,01,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Johor,female,385.9,1600,2158,2014,01,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Kedah,both,502.5,1300,1972,2014,02,1167.0,1710.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Kedah,male,303.1,1400,1978,2014,02,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Kedah,female,199.5,1200,1963,2014,02,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Kelantan,both,314.9,1040,1853,2014,03,932.0,1639.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Kelantan,male,193.9,1000,1704,2014,03,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Kelantan,female,121.0,1155,2092,2014,03,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Melaka,both,255.0,1660,2123,2014,04,1361.0,1855.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Melaka,male,145.9,1700,2161,2014,04,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Melaka,female,109.1,1540,2073,2014,04,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Negeri Sembilan,both,281.1,1800,2445,2014,05,1495.0,2070.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Negeri Sembilan,male,167.6,1900,2597,2014,05,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Negeri Sembilan,female,113.5,1527,2222,2014,05,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Pahang,both,391.2,1585,2062,2014,06,1356.0,1758.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Pahang,male,245.1,1620,2094,2014,06,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Pahang,female,146.2,1500,2009,2014,06,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Pulau Pinang,both,553.0,1800,2339,2014,07,1536.0,2009.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Pulau Pinang,male,320.0,2000,2474,2014,07,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Pulau Pinang,female,233.1,1600,2154,2014,07,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Perak,both,644.8,1441,1859,2014,08,1192.0,1633.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Perak,male,393.0,1500,1926,2014,08,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Perak,female,251.8,1200,1756,2014,08,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Perlis,both,56.3,1350,2084,2014,09,1247.0,1909.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Perlis,male,33.9,1445,2074,2014,09,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Perlis,female,22.4,1200,2099,2014,09,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Selangor,both,2058.9,2200,2820,2014,10,1799.0,2329.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Selangor,male,1207.3,2400,2975,2014,10,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Selangor,female,851.6,2050,2602,2014,10,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Terengganu,both,260.9,1250,1932,2014,11,1093.0,1726.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Terengganu,male,171.4,1300,1947,2014,11,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Terengganu,female,89.5,1000,1904,2014,11,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Sabah,both,645.5,1400,1998,2014,12,918.0,1380.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Sabah,male,386.0,1379,1977,2014,12,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Sabah,female,259.4,1450,2029,2014,12,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Sarawak,both,696.9,1400,2069,2014,13,1097.0,1733.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Sarawak,male,460.1,1472,2126,2014,13,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Sarawak,female,236.8,1250,1959,2014,13,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+W.P. Kuala Lumpur,both,609.3,2500,3111,2014,14,2013.0,2817.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+W.P. Kuala Lumpur,male,338.7,2500,3249,2014,14,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+W.P. Kuala Lumpur,female,270.6,2350,2939,2014,14,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+W.P. Labuan,both,31.3,1700,2317,2014,15,1325.0,1935.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+W.P. Labuan,male,20.5,1800,2397,2014,15,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+W.P. Labuan,female,10.8,1500,2165,2014,15,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+W.P. Putrajaya,both,36.5,2695,3267,2014,16,2477.0,3172.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+W.P. Putrajaya,male,16.0,2640,3151,2014,16,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+W.P. Putrajaya,female,20.5,2775,3358,2014,16,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Malaysia,both,8348.6,1942,2487,2015,00,1418.0,2050.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Malaysia,male,5049.4,2000,2558,2015,00,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Malaysia,female,3299.2,1855,2380,2015,00,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Johor,both,1013.8,2200,2549,2015,01,1655.0,2099.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Johor,male,638.2,2300,2684,2015,01,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Johor,female,375.6,1700,2320,2015,01,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Kedah,both,519.6,1400,2024,2015,02,1164.0,1718.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Kedah,male,306.5,1500,2047,2015,02,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Kedah,female,213.1,1200,1990,2015,02,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Kelantan,both,337.7,1200,2069,2015,03,1056.0,1763.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Kelantan,male,219.8,1200,1926,2015,03,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Kelantan,female,117.9,1300,2336,2015,03,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Melaka,both,187.3,1600,2174,2015,04,1423.0,1849.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Melaka,male,112.1,1700,2219,2015,04,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Melaka,female,75.1,1500,2106,2015,04,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Negeri Sembilan,both,275.6,1950,2464,2015,05,1590.0,2040.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Negeri Sembilan,male,168.2,2000,2590,2015,05,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Negeri Sembilan,female,107.4,1850,2267,2015,05,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Pahang,both,507.3,1620,2122,2015,06,1335.0,1738.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Pahang,male,313.5,1700,2168,2015,06,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Pahang,female,193.8,1500,2047,2015,06,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Pulau Pinang,both,556.2,1900,2414,2015,07,1499.0,2025.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Pulau Pinang,male,324.7,2000,2555,2015,07,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Pulau Pinang,female,231.6,1700,2217,2015,07,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Perak,both,653.5,1500,2030,2015,08,1354.0,1777.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Perak,male,402.6,1560,2082,2015,08,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Perak,female,250.9,1200,1947,2015,08,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Perlis,both,56.2,1495,2248,2015,09,1368.0,2050.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Perlis,male,33.2,1410,2144,2015,09,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Perlis,female,23.0,1500,2397,2015,09,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Selangor,both,1982.3,2500,3073,2015,10,1908.0,2503.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Selangor,male,1162.3,2500,3236,2015,10,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Selangor,female,820.0,2500,2843,2015,10,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Terengganu,both,267.1,1500,2107,2015,11,1257.0,1855.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Terengganu,male,173.3,1500,2105,2015,11,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Terengganu,female,93.8,1300,2112,2015,11,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Sabah,both,646.5,1480,2046,2015,12,1002.0,1435.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Sabah,male,381.3,1500,2026,2015,12,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Sabah,female,265.2,1400,2075,2015,12,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Sarawak,both,697.0,1450,2077,2015,13,1136.0,1751.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Sarawak,male,448.8,1440,2068,2015,13,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Sarawak,female,248.2,1500,2094,2015,13,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+W.P. Kuala Lumpur,both,583.5,2500,3162,2015,14,1957.0,3013.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+W.P. Kuala Lumpur,male,327.9,2500,3366,2015,14,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+W.P. Kuala Lumpur,female,255.6,2500,2899,2015,14,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+W.P. Labuan,both,30.6,1900,2425,2015,15,1568.0,2025.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+W.P. Labuan,male,19.8,2000,2556,2015,15,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+W.P. Labuan,female,10.8,1500,2185,2015,15,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+W.P. Putrajaya,both,34.4,3000,3743,2015,16,2630.0,3215.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+W.P. Putrajaya,male,17.3,3015,3944,2015,16,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+W.P. Putrajaya,female,17.1,3000,3541,2015,16,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Malaysia,both,8424.1,2000,2657,2016,00,1478.0,2138.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Malaysia,male,5034.4,2000,2741,2016,00,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Malaysia,female,3389.7,2000,2532,2016,00,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Johor,both,1039.1,2200,2656,2016,01,1653.0,2127.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Johor,male,652.0,2200,2852,2016,01,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Johor,female,387.1,1685,2324,2016,01,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Kedah,both,502.7,1510,2109,2016,02,1311.0,1780.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Kedah,male,292.0,1600,2108,2016,02,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Kedah,female,210.7,1200,2111,2016,02,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Kelantan,both,352.9,1345,2248,2016,03,1083.0,1907.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Kelantan,male,215.8,1225,2078,2016,03,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Kelantan,female,137.1,1600,2517,2016,03,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Melaka,both,271.3,1760,2297,2016,04,1465.0,1933.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Melaka,male,155.6,1800,2397,2016,04,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Melaka,female,115.6,1680,2162,2016,04,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Negeri Sembilan,both,294.8,2060,2628,2016,05,1620.0,2132.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Negeri Sembilan,male,171.1,2080,2815,2016,05,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Negeri Sembilan,female,123.7,1800,2369,2016,05,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Pahang,both,374.5,1650,2185,2016,06,1399.0,1797.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Pahang,male,230.0,1682,2219,2016,06,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Pahang,female,144.6,1650,2131,2016,06,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Pulau Pinang,both,555.8,2000,2603,2016,07,1549.0,2094.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Pulau Pinang,male,321.1,2000,2734,2016,07,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Pulau Pinang,female,234.7,2000,2424,2016,07,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Perak,both,647.9,1650,2206,2016,08,1451.0,1907.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Perak,male,391.4,1703,2260,2016,08,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Perak,female,256.5,1500,2122,2016,08,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Perlis,both,62.2,1630,2271,2016,09,1470.0,2053.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Perlis,male,37.2,1630,2302,2016,09,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Perlis,female,25.0,1600,2225,2016,09,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Selangor,both,2043.0,2500,3239,2016,10,2026.0,2549.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Selangor,male,1171.7,2600,3404,2016,10,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Selangor,female,871.3,2500,3016,2016,10,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Terengganu,both,272.4,1500,2341,2016,11,1327.0,2028.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Terengganu,male,179.2,1600,2358,2016,11,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Terengganu,female,93.2,1300,2309,2016,11,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Sabah,both,661.7,1600,2224,2016,12,1121.0,1558.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Sabah,male,397.1,1600,2243,2016,12,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Sabah,female,264.7,1542,2194,2016,12,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Sarawak,both,706.1,1500,2255,2016,13,1199.0,1860.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Sarawak,male,458.7,1600,2295,2016,13,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Sarawak,female,247.4,1500,2179,2016,13,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+W.P. Kuala Lumpur,both,575.3,2500,3482,2016,14,2165.0,3135.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+W.P. Kuala Lumpur,male,327.0,2500,3635,2016,14,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+W.P. Kuala Lumpur,female,248.2,2420,3281,2016,14,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+W.P. Labuan,both,30.6,2000,2610,2016,15,1563.0,2165.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+W.P. Labuan,male,19.2,2100,2775,2016,15,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+W.P. Labuan,female,11.4,1762,2332,2016,15,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+W.P. Putrajaya,both,33.7,3250,3995,2016,16,2814.0,3459.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+W.P. Putrajaya,male,15.1,3500,4282,2016,16,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+W.P. Putrajaya,female,18.6,3250,3762,2016,16,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Malaysia,both,8677.1,2160,2879,2017,00,1573.0,2218.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Malaysia,male,5151.2,2170,2953,2017,00,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Malaysia,female,3525.9,2145,2772,2017,00,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Johor,both,1092.0,2250,2932,2017,01,1626.0,2238.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Johor,male,677.3,2400,3158,2017,01,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Johor,female,414.7,1800,2564,2017,01,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Kedah,both,506.2,1650,2193,2017,02,1346.0,1787.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Kedah,male,292.1,1650,2148,2017,02,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Kedah,female,214.1,1550,2254,2017,02,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Kelantan,both,362.1,1500,2319,2017,03,1174.0,1898.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Kelantan,male,228.9,1400,2156,2017,03,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Kelantan,female,133.2,1800,2598,2017,03,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Melaka,both,284.2,2145,2565,2017,04,1587.0,2069.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Melaka,male,162.7,2170,2599,2017,04,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Melaka,female,121.5,2000,2519,2017,04,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Negeri Sembilan,both,303.2,2170,2874,2017,05,1664.0,2245.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Negeri Sembilan,male,181.9,2250,3031,2017,05,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Negeri Sembilan,female,121.3,2015,2639,2017,05,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Pahang,both,386.1,1870,2425,2017,06,1441.0,1945.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Pahang,male,241.2,1865,2406,2017,06,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Pahang,female,144.9,2000,2456,2017,06,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Pulau Pinang,both,565.6,2160,2672,2017,07,1650.0,2071.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Pulau Pinang,male,325.9,2170,2791,2017,07,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Pulau Pinang,female,239.6,2160,2512,2017,07,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Perak,both,659.2,1700,2281,2017,08,1422.0,1910.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Perak,male,391.4,1760,2310,2017,08,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Perak,female,267.9,1650,2240,2017,08,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Perlis,both,61.5,1800,2465,2017,09,1492.0,2109.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Perlis,male,37.8,1650,2388,2017,09,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Perlis,female,23.7,2145,2589,2017,09,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Selangor,both,2147.8,2580,3454,2017,10,1972.0,2600.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Selangor,male,1213.3,2745,3651,2017,10,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Selangor,female,934.6,2515,3198,2017,10,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Terengganu,both,285.0,1700,2522,2017,11,1442.0,2120.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Terengganu,male,180.2,1680,2521,2017,11,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Terengganu,female,104.8,2145,2524,2017,11,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Sabah,both,654.2,1763,2507,2017,12,1166.0,1684.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Sabah,male,391.9,1750,2509,2017,12,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Sabah,female,262.3,1800,2503,2017,12,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Sarawak,both,728.8,1800,2513,2017,13,1336.0,1984.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Sarawak,male,474.4,1750,2504,2017,13,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Sarawak,female,254.4,2145,2529,2017,13,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+W.P. Kuala Lumpur,both,579.8,2650,3969,2017,14,2087.0,3260.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+W.P. Kuala Lumpur,male,318.8,2800,4129,2017,14,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+W.P. Kuala Lumpur,female,261.0,2500,3774,2017,14,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+W.P. Labuan,both,28.7,2170,2849,2017,15,1658.0,2294.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+W.P. Labuan,male,19.1,2250,3054,2017,15,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+W.P. Labuan,female,9.6,1800,2439,2017,15,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+W.P. Putrajaya,both,32.8,3500,4220,2017,16,2881.0,3533.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+W.P. Putrajaya,male,14.4,3535,4538,2017,16,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+W.P. Putrajaya,female,18.4,3500,3971,2017,16,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Malaysia,both,8761.2,2308,3087,2018,00,1712.0,2354.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Malaysia,male,5209.8,2342,3174,2018,00,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Malaysia,female,3551.4,2227,2959,2018,00,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Johor,both,1106.0,2418,3228,2018,01,1732.0,2420.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Johor,male,684.4,2556,3483,2018,01,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Johor,female,421.6,2104,2813,2018,01,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Kedah,both,529.3,1703,2294,2018,02,1347.0,1891.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Kedah,male,307.2,1760,2323,2018,02,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Kedah,female,222.2,1533,2253,2018,02,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Kelantan,both,367.5,1604,2419,2018,03,1325.0,1974.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Kelantan,male,228.6,1604,2272,2018,03,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Kelantan,female,138.8,1605,2660,2018,03,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Melaka,both,283.8,2332,2853,2018,04,1848.0,2262.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Melaka,male,161.2,2382,2939,2018,04,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Melaka,female,122.6,2154,2739,2018,04,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Negeri Sembilan,both,309.1,2348,3048,2018,05,1770.0,2326.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Negeri Sembilan,male,181.9,2442,3189,2018,05,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Negeri Sembilan,female,127.3,2137,2846,2018,05,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Pahang,both,393.1,2111,2662,2018,06,1556.0,2102.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Pahang,male,247.9,2140,2632,2018,06,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Pahang,female,145.2,1967,2712,2018,06,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Pulau Pinang,both,566.2,2215,2811,2018,07,1686.0,2185.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Pulau Pinang,male,321.9,2241,3010,2018,07,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Pulau Pinang,female,244.3,2082,2549,2018,07,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Perak,both,676.2,1775,2387,2018,08,1485.0,1998.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Perak,male,402.5,1935,2461,2018,08,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Perak,female,273.7,1640,2280,2018,08,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Perlis,both,61.8,1989,2628,2018,09,1694.0,2255.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Perlis,male,38.6,2011,2522,2018,09,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Perlis,female,23.2,1959,2805,2018,09,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Selangor,both,2153.5,2695,3668,2018,10,1981.0,2725.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Selangor,male,1229.6,2888,3855,2018,10,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Selangor,female,923.9,2549,3419,2018,10,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Terengganu,both,285.0,1874,2695,2018,11,1562.0,2261.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Terengganu,male,183.4,1860,2705,2018,11,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Terengganu,female,101.6,1903,2678,2018,11,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Sabah,both,665.2,1951,2745,2018,12,1292.0,1851.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Sabah,male,400.5,1947,2703,2018,12,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Sabah,female,264.8,1964,2807,2018,12,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Sarawak,both,743.0,2033,2757,2018,13,1444.0,2156.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Sarawak,male,477.2,2063,2751,2018,13,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Sarawak,female,265.8,1952,2767,2018,13,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+W.P. Kuala Lumpur,both,557.2,2946,4336,2018,14,2280.0,3444.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+W.P. Kuala Lumpur,male,310.9,2963,4465,2018,14,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+W.P. Kuala Lumpur,female,246.3,2930,4173,2018,14,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+W.P. Labuan,both,31.1,2419,3054,2018,15,1781.0,2451.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+W.P. Labuan,male,19.8,2513,3166,2018,15,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+W.P. Labuan,female,11.3,2024,2858,2018,15,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+W.P. Putrajaya,both,33.2,3673,4530,2018,16,3039.0,3724.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+W.P. Putrajaya,male,14.2,3849,5074,2018,16,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+W.P. Putrajaya,female,18.9,3563,4120,2018,16,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Malaysia,both,9195.2,2442,3224,2019,00,1798.0,2460.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Malaysia,male,5435.9,2477,3304,2019,00,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Malaysia,female,3759.3,2370,3108,2019,00,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Johor,both,1133.6,2512,3266,2019,01,1839.0,2472.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Johor,male,703.5,2646,3507,2019,01,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Johor,female,430.1,2254,2873,2019,01,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Kedah,both,550.6,1748,2413,2019,02,1436.0,1979.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Kedah,male,327.5,1812,2387,2019,02,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Kedah,female,223.2,1670,2450,2019,02,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Kelantan,both,383.9,1639,2571,2019,03,1355.0,2102.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Kelantan,male,242.1,1601,2371,2019,03,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Kelantan,female,141.8,1670,2911,2019,03,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Melaka,both,299.5,2415,2990,2019,04,1870.0,2393.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Melaka,male,170.4,2489,3095,2019,04,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Melaka,female,129.1,2158,2853,2019,04,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Negeri Sembilan,both,314.9,2433,3218,2019,05,1784.0,2447.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Negeri Sembilan,male,188.7,2513,3272,2019,05,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Negeri Sembilan,female,126.2,2261,3138,2019,05,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Pahang,both,424.7,2225,2754,2019,06,1546.0,2201.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Pahang,male,264.4,2260,2718,2019,06,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Pahang,female,160.2,1980,2813,2019,06,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Pulau Pinang,both,586.7,2346,3022,2019,07,1784.0,2303.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Pulau Pinang,male,337.2,2481,3186,2019,07,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Pulau Pinang,female,249.5,2206,2800,2019,07,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Perak,both,699.9,1858,2571,2019,08,1512.0,2181.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Perak,male,416.3,2013,2653,2019,08,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Perak,female,283.6,1650,2452,2019,08,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Perlis,both,69.4,2010,2723,2019,09,1517.0,2316.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Perlis,male,41.3,2070,2640,2019,09,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Perlis,female,28.0,1900,2847,2019,09,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Selangor,both,2333.6,2956,3892,2019,10,2198.0,2911.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Selangor,male,1283.0,3169,4114,2019,10,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Selangor,female,1050.6,2788,3621,2019,10,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Terengganu,both,306.7,1911,2766,2019,11,1632.0,2328.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Terengganu,male,194.0,1911,2793,2019,11,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Terengganu,female,112.7,1853,2721,2019,11,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Sabah,both,688.4,1980,2836,2019,12,1289.0,1876.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Sabah,male,419.9,1980,2830,2019,12,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Sabah,female,268.5,2060,2845,2019,12,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Sarawak,both,775.7,2070,2819,2019,13,1477.0,2248.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+Sarawak,male,498.3,2081,2827,2019,13,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Sarawak,female,277.4,2070,2805,2019,13,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+W.P. Kuala Lumpur,both,564.8,3106,4359,2019,14,2517.0,3422.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+W.P. Kuala Lumpur,male,314.9,3096,4528,2019,14,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+W.P. Kuala Lumpur,female,249.9,3179,4145,2019,14,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+W.P. Labuan,both,30.5,2712,3323,2019,15,2123.0,2683.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+W.P. Labuan,male,19.8,2841,3457,2019,15,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+W.P. Labuan,female,10.7,2261,3075,2019,15,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+W.P. Putrajaya,both,32.1,3749,4695,2019,16,3084.0,3836.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",Pre-2020 benchmark
+W.P. Putrajaya,male,14.5,3985,4991,2019,16,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+W.P. Putrajaya,female,17.6,3710,4453,2019,16,,,Employees who are Malaysian citizens,,Pre-2020 benchmark
+Malaysia,both,9456.0,2076,2954,2020,00,1582.0,2326.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",From 2020 estimates are benchmarked to Census 2020
+Malaysia,male,5586.8,2107,3011,2020,00,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Malaysia,female,3869.2,2026,2872,2020,00,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Johor,both,1244.5,2076,2827,2020,01,1577.0,2158.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",From 2020 estimates are benchmarked to Census 2020
+Johor,male,803.9,2199,2937,2020,01,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Johor,female,440.6,1870,2626,2020,01,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Kedah,both,552.6,1509,2289,2020,02,1285.0,1926.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",From 2020 estimates are benchmarked to Census 2020
+Kedah,male,342.3,1509,2236,2020,02,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Kedah,female,210.3,1447,2375,2020,02,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Kelantan,both,373.2,1390,2467,2020,03,1170.0,2051.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",From 2020 estimates are benchmarked to Census 2020
+Kelantan,male,229.9,1390,2358,2020,03,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Kelantan,female,143.3,1345,2642,2020,03,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Melaka,both,319.9,2130,2925,2020,04,1609.0,2293.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",From 2020 estimates are benchmarked to Census 2020
+Melaka,male,185.4,2190,2994,2020,04,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Melaka,female,134.5,2025,2830,2020,04,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Negeri Sembilan,both,344.1,2011,2989,2020,05,1507.0,2320.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",From 2020 estimates are benchmarked to Census 2020
+Negeri Sembilan,male,207.8,2167,3062,2020,05,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Negeri Sembilan,female,136.3,1883,2876,2020,05,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Pahang,both,446.0,1775,2690,2020,06,1412.0,2194.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",From 2020 estimates are benchmarked to Census 2020
+Pahang,male,277.8,1705,2608,2020,06,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Pahang,female,168.2,2011,2825,2020,06,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Pulau Pinang,both,614.0,2115,2881,2020,07,1590.0,2281.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",From 2020 estimates are benchmarked to Census 2020
+Pulau Pinang,male,351.4,2244,3034,2020,07,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Pulau Pinang,female,262.6,1965,2677,2020,07,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Perak,both,700.6,1666,2468,2020,08,1383.0,2055.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",From 2020 estimates are benchmarked to Census 2020
+Perak,male,422.8,1713,2466,2020,08,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Perak,female,277.8,1545,2471,2020,08,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Perlis,both,74.6,1541,2605,2020,09,1307.0,2275.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",From 2020 estimates are benchmarked to Census 2020
+Perlis,male,44.1,1541,2525,2020,09,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Perlis,female,30.6,1395,2720,2020,09,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Selangor,both,2461.7,2713,3476,2020,10,2076.0,2697.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",From 2020 estimates are benchmarked to Census 2020
+Selangor,male,1323.5,2874,3696,2020,10,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Selangor,female,1138.2,2540,3220,2020,10,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Terengganu,both,302.3,1537,2441,2020,11,1330.0,2084.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",From 2020 estimates are benchmarked to Census 2020
+Terengganu,male,199.2,1635,2443,2020,11,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Terengganu,female,103.1,1343,2435,2020,11,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Sabah,both,647.5,1705,2648,2020,12,1203.0,1856.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",From 2020 estimates are benchmarked to Census 2020
+Sabah,male,389.4,1670,2604,2020,12,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Sabah,female,258.1,1793,2716,2020,12,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Sarawak,both,691.8,1595,2515,2020,13,1391.0,2083.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",From 2020 estimates are benchmarked to Census 2020
+Sarawak,male,434.6,1669,2508,2020,13,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Sarawak,female,257.2,1595,2528,2020,13,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+W.P. Kuala Lumpur,both,619.4,2995,3849,2020,14,2271.0,3132.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",From 2020 estimates are benchmarked to Census 2020
+W.P. Kuala Lumpur,male,340.9,3085,4131,2020,14,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+W.P. Kuala Lumpur,female,278.5,2993,3504,2020,14,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+W.P. Labuan,both,29.0,2154,2931,2020,15,1666.0,2465.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",From 2020 estimates are benchmarked to Census 2020
+W.P. Labuan,male,18.7,2383,3140,2020,15,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+W.P. Labuan,female,10.3,1785,2552,2020,15,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+W.P. Putrajaya,both,34.8,3682,4497,2020,16,2898.0,3833.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",From 2020 estimates are benchmarked to Census 2020
+W.P. Putrajaya,male,15.1,3682,4645,2020,16,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+W.P. Putrajaya,female,19.7,3682,4384,2020,16,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Malaysia,both,9769.0,2256,3049,2021,00,1614.0,2340.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",From 2020 estimates are benchmarked to Census 2020
+Malaysia,male,5769.1,2323,3114,2021,00,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Malaysia,female,4000.0,2150,2955,2021,00,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Johor,both,1266.2,2191,2850,2021,01,1573.0,2088.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",From 2020 estimates are benchmarked to Census 2020
+Johor,male,798.9,2258,2929,2021,01,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Johor,female,467.3,2003,2715,2021,01,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Kedah,both,565.4,1621,2516,2021,02,1323.0,2056.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",From 2020 estimates are benchmarked to Census 2020
+Kedah,male,340.8,1733,2531,2021,02,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Kedah,female,224.7,1619,2495,2021,02,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Kelantan,both,404.9,1568,2522,2021,03,1280.0,2040.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",From 2020 estimates are benchmarked to Census 2020
+Kelantan,male,257.0,1536,2401,2021,03,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Kelantan,female,147.9,1615,2732,2021,03,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Melaka,both,337.0,2164,2950,2021,04,1535.0,2320.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",From 2020 estimates are benchmarked to Census 2020
+Melaka,male,190.8,2277,2973,2021,04,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Melaka,female,146.2,2110,2920,2021,04,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Negeri Sembilan,both,343.5,2321,3060,2021,05,1628.0,2336.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",From 2020 estimates are benchmarked to Census 2020
+Negeri Sembilan,male,205.0,2323,3049,2021,05,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Negeri Sembilan,female,138.5,2166,3077,2021,05,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Pahang,both,445.5,1897,2727,2021,06,1448.0,2155.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",From 2020 estimates are benchmarked to Census 2020
+Pahang,male,274.2,1868,2672,2021,06,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Pahang,female,171.4,1927,2816,2021,06,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Pulau Pinang,both,604.7,2414,3089,2021,07,1813.0,2342.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",From 2020 estimates are benchmarked to Census 2020
+Pulau Pinang,male,345.1,2414,3164,2021,07,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Pulau Pinang,female,259.6,2265,2990,2021,07,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Perak,both,714.0,1898,2619,2021,08,1486.0,2116.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",From 2020 estimates are benchmarked to Census 2020
+Perak,male,416.0,1947,2622,2021,08,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Perak,female,297.9,1645,2616,2021,08,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Perlis,both,78.0,1713,2676,2021,09,1457.0,2291.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",From 2020 estimates are benchmarked to Census 2020
+Perlis,male,45.6,1698,2657,2021,09,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Perlis,female,32.4,1926,2703,2021,09,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Selangor,both,2526.6,2778,3475,2021,10,1935.0,2625.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",From 2020 estimates are benchmarked to Census 2020
+Selangor,male,1418.4,2979,3728,2021,10,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Selangor,female,1108.3,2303,3151,2021,10,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Terengganu,both,307.6,1549,2544,2021,11,1292.0,2102.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",From 2020 estimates are benchmarked to Census 2020
+Terengganu,male,198.0,1669,2568,2021,11,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Terengganu,female,109.5,1549,2499,2021,11,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Sabah,both,696.7,1899,2784,2021,12,1332.0,1999.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",From 2020 estimates are benchmarked to Census 2020
+Sabah,male,423.2,1878,2785,2021,12,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Sabah,female,273.5,1931,2782,2021,12,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Sarawak,both,733.9,2036,2786,2021,13,1556.0,2247.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",From 2020 estimates are benchmarked to Census 2020
+Sarawak,male,456.0,1927,2691,2021,13,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Sarawak,female,277.9,2295,2940,2021,13,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+W.P. Kuala Lumpur,both,678.7,2999,3994,2021,14,2274.0,3110.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",From 2020 estimates are benchmarked to Census 2020
+W.P. Kuala Lumpur,male,365.0,3250,4321,2021,14,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+W.P. Kuala Lumpur,female,313.7,2805,3613,2021,14,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+W.P. Labuan,both,30.2,2573,3281,2021,15,1801.0,2524.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",From 2020 estimates are benchmarked to Census 2020
+W.P. Labuan,male,19.6,2775,3341,2021,15,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+W.P. Labuan,female,10.6,2000,3170,2021,15,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+W.P. Putrajaya,both,36.1,3858,4602,2021,16,3322.0,3963.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",From 2020 estimates are benchmarked to Census 2020
+W.P. Putrajaya,male,15.5,3806,4494,2021,16,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+W.P. Putrajaya,female,20.6,3858,4683,2021,16,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Malaysia,both,9996.4,2429,3219,2022,00,1690.0,2397.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",From 2020 estimates are benchmarked to Census 2020
+Malaysia,male,5892.9,2498,3288,2022,00,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Malaysia,female,4103.6,2305,3119,2022,00,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Johor,both,1351.7,2216,2992,2022,01,1501.0,2163.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",From 2020 estimates are benchmarked to Census 2020
+Johor,male,857.4,2216,3073,2022,01,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Johor,female,494.3,1865,2854,2022,01,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Kedah,both,578.4,1797,2627,2022,02,1419.0,2071.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",From 2020 estimates are benchmarked to Census 2020
+Kedah,male,362.1,1863,2585,2022,02,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Kedah,female,216.2,1760,2697,2022,02,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Kelantan,both,394.5,1635,2604,2022,03,1299.0,2040.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",From 2020 estimates are benchmarked to Census 2020
+Kelantan,male,247.6,1568,2416,2022,03,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Kelantan,female,147.0,1699,2922,2022,03,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Melaka,both,336.5,2280,3093,2022,04,1618.0,2366.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",From 2020 estimates are benchmarked to Census 2020
+Melaka,male,198.8,2314,3075,2022,04,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Melaka,female,137.7,2280,3118,2022,04,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Negeri Sembilan,both,342.5,2334,3177,2022,05,1602.0,2389.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",From 2020 estimates are benchmarked to Census 2020
+Negeri Sembilan,male,214.5,2359,3201,2022,05,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Negeri Sembilan,female,128.0,2218,3135,2022,05,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Pahang,both,444.0,2013,2844,2022,06,1416.0,2156.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",From 2020 estimates are benchmarked to Census 2020
+Pahang,male,278.5,2013,2769,2022,06,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Pahang,female,165.5,2087,2970,2022,06,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Pulau Pinang,both,641.6,2477,3315,2022,07,1782.0,2440.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",From 2020 estimates are benchmarked to Census 2020
+Pulau Pinang,male,361.3,2558,3423,2022,07,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Pulau Pinang,female,280.3,2297,3176,2022,07,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Perak,both,731.4,1901,2742,2022,08,1426.0,2132.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",From 2020 estimates are benchmarked to Census 2020
+Perak,male,424.3,1953,2778,2022,08,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Perak,female,307.1,1677,2692,2022,08,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Perlis,both,76.7,1781,2746,2022,09,1294.0,2237.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",From 2020 estimates are benchmarked to Census 2020
+Perlis,male,44.4,1781,2674,2022,09,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Perlis,female,32.4,1908,2845,2022,09,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Selangor,both,2560.7,3109,3719,2022,10,2245.0,2717.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",From 2020 estimates are benchmarked to Census 2020
+Selangor,male,1388.2,3400,4063,2022,10,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Selangor,female,1172.4,2647,3313,2022,10,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Terengganu,both,307.0,1703,2615,2022,11,1382.0,2080.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",From 2020 estimates are benchmarked to Census 2020
+Terengganu,male,204.8,1760,2620,2022,11,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Terengganu,female,102.2,1595,2603,2022,11,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Sabah,both,721.4,2011,2871,2022,12,1328.0,2043.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",From 2020 estimates are benchmarked to Census 2020
+Sabah,male,447.3,2011,2851,2022,12,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Sabah,female,274.1,2115,2902,2022,12,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Sarawak,both,741.3,2069,2937,2022,13,1507.0,2311.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",From 2020 estimates are benchmarked to Census 2020
+Sarawak,male,464.9,2069,2840,2022,13,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Sarawak,female,276.3,2397,3101,2022,13,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+W.P. Kuala Lumpur,both,701.8,3301,4276,2022,14,2399.0,3207.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",From 2020 estimates are benchmarked to Census 2020
+W.P. Kuala Lumpur,male,363.2,3636,4649,2022,14,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+W.P. Kuala Lumpur,female,338.5,2957,3877,2022,14,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+W.P. Labuan,both,31.3,2657,3365,2022,15,1866.0,2648.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",From 2020 estimates are benchmarked to Census 2020
+W.P. Labuan,male,20.7,2657,3453,2022,15,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+W.P. Labuan,female,10.6,2305,3192,2022,15,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+W.P. Putrajaya,both,35.8,3995,4716,2022,16,2921.0,3382.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",From 2020 estimates are benchmarked to Census 2020
+W.P. Putrajaya,male,14.8,3907,4892,2022,16,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+W.P. Putrajaya,female,21.0,3995,4592,2022,16,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Malaysia,both,10105.4,2602,3441,2023,00,1779.0,2486.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",From 2020 estimates are benchmarked to Census 2020
+Malaysia,male,5949.0,2675,3532,2023,00,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Malaysia,female,4156.4,2464,3311,2023,00,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Johor,both,1367.2,2450,3212,2023,01,1764.0,2230.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",From 2020 estimates are benchmarked to Census 2020
+Johor,male,867.2,2603,3328,2023,01,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Johor,female,500.0,2276,3010,2023,01,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Kedah,both,567.7,1885,2859,2023,02,1460.0,2184.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",From 2020 estimates are benchmarked to Census 2020
+Kedah,male,357.8,1882,2806,2023,02,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Kedah,female,209.8,1916,2948,2023,02,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Kelantan,both,389.5,1750,2882,2023,03,1352.0,2198.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",From 2020 estimates are benchmarked to Census 2020
+Kelantan,male,239.5,1731,2695,2023,03,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Kelantan,female,150.0,1878,3180,2023,03,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Melaka,both,346.9,2360,3311,2023,04,1632.0,2433.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",From 2020 estimates are benchmarked to Census 2020
+Melaka,male,204.7,2360,3292,2023,04,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Melaka,female,142.3,2465,3338,2023,04,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Negeri Sembilan,both,350.9,2361,3375,2023,05,1578.0,2405.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",From 2020 estimates are benchmarked to Census 2020
+Negeri Sembilan,male,218.6,2402,3368,2023,05,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Negeri Sembilan,female,132.2,2343,3386,2023,05,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Pahang,both,454.2,2276,3124,2023,06,1498.0,2277.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",From 2020 estimates are benchmarked to Census 2020
+Pahang,male,282.8,2045,3057,2023,06,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Pahang,female,171.5,2439,3236,2023,06,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Pulau Pinang,both,635.8,2715,3557,2023,07,2030.0,2533.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",From 2020 estimates are benchmarked to Census 2020
+Pulau Pinang,male,354.4,2836,3680,2023,07,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Pulau Pinang,female,281.4,2715,3402,2023,07,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Perak,both,729.7,2045,2973,2023,08,1486.0,2207.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",From 2020 estimates are benchmarked to Census 2020
+Perak,male,418.6,2045,2993,2023,08,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Perak,female,311.1,1916,2945,2023,08,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Perlis,both,76.9,1820,2968,2023,09,1480.0,2404.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",From 2020 estimates are benchmarked to Census 2020
+Perlis,male,43.8,1818,2891,2023,09,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Perlis,female,33.0,1978,3069,2023,09,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Selangor,both,2596.2,3235,3885,2023,10,2212.0,2769.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",From 2020 estimates are benchmarked to Census 2020
+Selangor,male,1415.2,3667,4267,2023,10,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Selangor,female,1181.0,2465,3426,2023,10,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Terengganu,both,312.0,1845,2898,2023,11,1436.0,2251.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",From 2020 estimates are benchmarked to Census 2020
+Terengganu,male,207.5,1849,2857,2023,11,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Terengganu,female,104.5,1807,2980,2023,11,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Sabah,both,726.4,2059,3127,2023,12,1342.0,2119.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",From 2020 estimates are benchmarked to Census 2020
+Sabah,male,449.3,1916,3133,2023,12,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Sabah,female,277.1,2276,3118,2023,12,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Sarawak,both,758.6,2276,3158,2023,13,1504.0,2370.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",From 2020 estimates are benchmarked to Census 2020
+Sarawak,male,476.0,1974,3110,2023,13,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Sarawak,female,282.6,2551,3237,2023,13,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+W.P. Kuala Lumpur,both,725.9,3469,4521,2023,14,2540.0,3489.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",From 2020 estimates are benchmarked to Census 2020
+W.P. Kuala Lumpur,male,378.6,4023,4883,2023,14,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+W.P. Kuala Lumpur,female,347.3,3077,4126,2023,14,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+W.P. Labuan,both,31.6,2735,3636,2023,15,1858.0,2813.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",From 2020 estimates are benchmarked to Census 2020
+W.P. Labuan,male,20.7,2852,3738,2023,15,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+W.P. Labuan,female,10.9,2464,3442,2023,15,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+W.P. Putrajaya,both,36.0,4443,4858,2023,16,2949.0,3504.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",From 2020 estimates are benchmarked to Census 2020
+W.P. Putrajaya,male,14.3,4095,5041,2023,16,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+W.P. Putrajaya,female,21.7,4443,4738,2023,16,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Malaysia,both,10238.4,2793,3652,2024,00,1864.0,2570.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",From 2020 estimates are benchmarked to Census 2020
+Malaysia,male,6028.4,2850,3759,2024,00,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Malaysia,female,4210.0,2641,3499,2024,00,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Johor,both,1388.0,2582,3414,2024,01,1796.0,2337.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",From 2020 estimates are benchmarked to Census 2020
+Johor,male,881.6,2850,3543,2024,01,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Johor,female,506.4,2444,3190,2024,01,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Kedah,both,569.3,2051,3053,2024,02,1605.0,2297.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",From 2020 estimates are benchmarked to Census 2020
+Kedah,male,358.5,2051,2983,2024,02,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Kedah,female,210.9,2051,3171,2024,02,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Kelantan,both,393.8,1914,3091,2024,03,1438.0,2323.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",From 2020 estimates are benchmarked to Census 2020
+Kelantan,male,240.4,1831,2906,2024,03,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Kelantan,female,153.4,2018,3380,2024,03,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Melaka,both,350.9,2528,3469,2024,04,1932.0,2507.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",From 2020 estimates are benchmarked to Census 2020
+Melaka,male,207.0,2606,3448,2024,04,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Melaka,female,143.9,2527,3498,2024,04,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Negeri Sembilan,both,356.6,2503,3626,2024,05,1737.0,2535.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",From 2020 estimates are benchmarked to Census 2020
+Negeri Sembilan,male,219.7,2606,3682,2024,05,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Negeri Sembilan,female,136.9,2475,3538,2024,05,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Pahang,both,465.6,2491,3337,2024,06,1578.0,2385.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",From 2020 estimates are benchmarked to Census 2020
+Pahang,male,287.7,2213,3314,2024,06,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Pahang,female,177.9,2641,3375,2024,06,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Pulau Pinang,both,642.2,2934,3787,2024,07,2100.0,2591.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",From 2020 estimates are benchmarked to Census 2020
+Pulau Pinang,male,360.0,3125,3938,2024,07,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Pulau Pinang,female,282.3,2894,3594,2024,07,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Perak,both,735.7,2050,3172,2024,08,1524.0,2323.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",From 2020 estimates are benchmarked to Census 2020
+Perak,male,423.8,2200,3186,2024,08,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Perak,female,312.0,1947,3153,2024,08,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Perlis,both,80.0,2038,3257,2024,09,1568.0,2566.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",From 2020 estimates are benchmarked to Census 2020
+Perlis,male,46.3,1970,3170,2024,09,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Perlis,female,33.7,2038,3375,2024,09,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Selangor,both,2610.5,3350,4052,2024,10,2135.0,2823.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",From 2020 estimates are benchmarked to Census 2020
+Selangor,male,1419.4,3751,4452,2024,10,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Selangor,female,1191.1,2641,3576,2024,10,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Terengganu,both,320.3,2021,3107,2024,11,1513.0,2370.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",From 2020 estimates are benchmarked to Census 2020
+Terengganu,male,213.1,2025,3036,2024,11,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Terengganu,female,107.2,1946,3248,2024,11,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Sabah,both,730.0,2236,3389,2024,12,1381.0,2184.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",From 2020 estimates are benchmarked to Census 2020
+Sabah,male,450.2,2094,3455,2024,12,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Sabah,female,279.8,2476,3285,2024,12,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Sarawak,both,771.7,2490,3424,2024,13,1605.0,2494.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",From 2020 estimates are benchmarked to Census 2020
+Sarawak,male,488.4,2140,3402,2024,13,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Sarawak,female,283.2,2750,3460,2024,13,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+W.P. Kuala Lumpur,both,752.9,3687,4782,2024,14,2642.0,3528.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",From 2020 estimates are benchmarked to Census 2020
+W.P. Kuala Lumpur,male,396.0,4298,5132,2024,14,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+W.P. Kuala Lumpur,female,356.9,3322,4395,2024,14,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+W.P. Labuan,both,32.3,2931,3812,2024,15,2019.0,2834.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",From 2020 estimates are benchmarked to Census 2020
+W.P. Labuan,male,21.0,3057,3955,2024,15,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+W.P. Labuan,female,11.3,2549,3547,2024,15,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+W.P. Putrajaya,both,38.5,4598,5091,2024,16,3165.0,3490.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",From 2020 estimates are benchmarked to Census 2020
+W.P. Putrajaya,male,15.5,4315,5291,2024,16,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+W.P. Putrajaya,female,23.0,4709,4956,2024,16,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Malaysia,both,10381.6,2940,3803,2025,00,1978.0,2657.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",From 2020 estimates are benchmarked to Census 2020
+Malaysia,male,6084.6,3014,3921,2025,00,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Malaysia,female,4297.0,2788,3635,2025,00,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Johor,both,1412.3,2688,3609,2025,01,1878.0,2450.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",From 2020 estimates are benchmarked to Census 2020
+Johor,male,904.1,2896,3790,2025,01,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Johor,female,508.2,2560,3287,2025,01,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Kedah,both,573.5,2255,3148,2025,02,1678.0,2375.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",From 2020 estimates are benchmarked to Census 2020
+Kedah,male,360.0,2255,3050,2025,02,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Kedah,female,213.5,2151,3314,2025,02,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Kelantan,both,400.3,1860,3214,2025,03,1398.0,2415.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",From 2020 estimates are benchmarked to Census 2020
+Kelantan,male,243.0,1837,3002,2025,03,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Kelantan,female,157.3,2003,3541,2025,03,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Melaka,both,351.9,2773,3549,2025,04,2008.0,2521.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",From 2020 estimates are benchmarked to Census 2020
+Melaka,male,202.6,2773,3542,2025,04,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Melaka,female,149.3,2675,3557,2025,04,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Negeri Sembilan,both,357.1,2710,3730,2025,05,1855.0,2627.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",From 2020 estimates are benchmarked to Census 2020
+Negeri Sembilan,male,216.7,2725,3781,2025,05,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Negeri Sembilan,female,140.4,2693,3652,2025,05,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Pahang,both,471.8,2578,3434,2025,06,1735.0,2437.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",From 2020 estimates are benchmarked to Census 2020
+Pahang,male,288.6,2526,3429,2025,06,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Pahang,female,183.2,2627,3443,2025,06,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Pulau Pinang,both,648.8,3107,3912,2025,07,2114.0,2678.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",From 2020 estimates are benchmarked to Census 2020
+Pulau Pinang,male,357.7,3334,4104,2025,07,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Pulau Pinang,female,291.1,2923,3675,2025,07,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Perak,both,742.2,2173,3233,2025,08,1594.0,2350.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",From 2020 estimates are benchmarked to Census 2020
+Perak,male,428.6,2301,3203,2025,08,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Perak,female,313.6,2053,3273,2025,08,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Perlis,both,80.6,2013,3401,2025,09,1596.0,2622.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",From 2020 estimates are benchmarked to Census 2020
+Perlis,male,45.9,2067,3377,2025,09,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Perlis,female,34.7,1991,3434,2025,09,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Selangor,both,2653.7,3547,4258,2025,10,2324.0,2863.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",From 2020 estimates are benchmarked to Census 2020
+Selangor,male,1459.6,3873,4692,2025,10,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Selangor,female,1194.1,3024,3727,2025,10,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Terengganu,both,326.5,2195,3208,2025,11,1616.0,2402.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",From 2020 estimates are benchmarked to Census 2020
+Terengganu,male,214.4,2195,3069,2025,11,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Terengganu,female,112.1,2124,3472,2025,11,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Sabah,both,736.7,2482,3421,2025,12,1619.0,2284.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",From 2020 estimates are benchmarked to Census 2020
+Sabah,male,446.8,2482,3478,2025,12,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Sabah,female,289.9,2562,3333,2025,12,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Sarawak,both,784.8,2707,3645,2025,13,1954.0,2706.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",From 2020 estimates are benchmarked to Census 2020
+Sarawak,male,486.4,2688,3711,2025,13,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+Sarawak,female,298.4,2747,3538,2025,13,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+W.P. Kuala Lumpur,both,769.7,3938,4955,2025,14,2569.0,3578.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",From 2020 estimates are benchmarked to Census 2020
+W.P. Kuala Lumpur,male,393.4,4325,5195,2025,14,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+W.P. Kuala Lumpur,female,376.3,3440,4704,2025,14,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+W.P. Labuan,both,32.8,2688,3887,2025,15,2138.0,2931.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",From 2020 estimates are benchmarked to Census 2020
+W.P. Labuan,male,21.1,2688,3992,2025,15,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+W.P. Labuan,female,11.7,2642,3697,2025,15,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+W.P. Putrajaya,both,39.0,4828,5417,2025,16,3412.0,3806.0,Employees who are Malaysian citizens,"All employees (citizens + non-citizens), deflated by state CPI to 2010 prices",From 2020 estimates are benchmarked to Census 2020
+W.P. Putrajaya,male,15.6,4826,5733,2025,16,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020
+W.P. Putrajaya,female,23.4,4932,5207,2025,16,,,Employees who are Malaysian citizens,,From 2020 estimates are benchmarked to Census 2020

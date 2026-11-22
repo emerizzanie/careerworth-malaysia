@@ -1,0 +1,60 @@
+no,masco_4d,occupation,northern,central,eastern,southern,sabah,sarawak,pdf_page
+1,1121,Managing Directors & Chief Executives,1,1,1,1,1,1,46
+2,1211,Finance Managers,0,1,0,1,1,1,46
+3,1212,Human Resource Managers,0,1,0,0,1,0,46
+4,1213,Policy & Planning Managers,0,1,0,0,0,0,46
+5,1214,Business Services Managers,1,1,1,1,0,0,46
+6,1216,Quality Managers,0,1,0,0,0,0,46
+7,1221,Sales & Marketing Managers,1,1,1,1,1,1,46
+8,1311,"Agricultural, Forestry & Livestock Production Managers",1,1,0,0,1,1,46
+9,1321,Manufacturing Managers,1,1,0,1,1,1,46
+10,1324,"Supply, Distribution & Related Managers",1,1,0,0,0,0,46
+11,1511,Information & Communications Technology Managers,0,1,0,0,0,0,46
+12,2113,Chemists,0,1,0,0,0,0,46
+13,2141,Industrial & Production Engineers,1,1,1,1,1,1,46
+14,2142,Civil Engineers,1,1,1,1,0,1,46
+15,2144,Mechanical Engineers,1,1,1,1,0,1,46
+16,2145,Chemical Engineers,0,0,1,0,0,0,46
+17,2146,"Mining Engineers, Metallurgists & Related Professionals",0,1,0,0,0,0,46
+18,2149,Engineering Professionals (Excluding Electrotechnology) Not Elsewhere Classified,1,1,0,1,0,0,46
+19,2151,Electrical Engineers,0,1,0,1,0,0,46
+20,2152,Electronic Engineers,1,1,0,1,0,0,46
+21,2171,Ship Engineers,1,0,0,0,0,0,46
+22,2182,Manufacturing Professionals,1,1,0,1,1,0,46
+23,2212,Specialist Medical Practitioners,0,1,0,1,0,1,46
+24,2221,Nursing Professionals,0,0,0,1,0,0,46
+25,2262,Pharmacists,0,0,0,1,0,0,46
+26,2263,Environmental & Occupational Health & Hygiene Professionals,1,1,1,0,0,0,46
+27,2264,Physiotherapists,0,1,0,1,0,0,46
+28,2311,University & Higher Education Teaching Professionals,1,1,0,0,0,0,46
+29,2411,Accountants & Auditors,1,1,1,1,1,1,46
+30,2412,Financial & Investment Advisers,0,1,0,0,0,0,46
+31,2413,Financial Analysts,1,1,0,0,0,0,46
+32,2426,Research & Development Professionals,1,1,0,0,0,0,46
+33,2431,Advertising & Marketing Professionals,1,1,1,1,1,0,46
+34,2432,Public Relations Professionals,0,1,0,0,0,0,46
+35,2511,Computer Systems Analysts,0,1,0,1,0,0,47
+36,2512,Software Developers,1,1,0,0,0,0,47
+37,2514,Application Programmers,0,0,0,1,0,0,47
+38,2519,Software & Application Developers & Analysts Not Elsewhere Classified,1,0,0,0,0,0,47
+39,2522,Information Technology System Administrators,1,1,0,0,0,0,47
+40,2523,Computer Network Professionals,1,0,0,0,0,0,47
+41,2524,Data Professionals,0,0,0,1,0,0,47
+42,2541,Animation & Visual Effects Professionals,1,1,0,0,0,0,47
+43,3112,Civil Engineering Technicians,1,0,1,1,0,0,47
+44,3113,Electrical Engineering Technicians,1,1,0,1,0,0,47
+45,3114,Electronics Engineering Technicians,0,1,0,1,0,0,47
+46,3115,Mechanical Engineering Technicians,1,1,1,1,0,0,47
+47,3119,Industrial & Production Technicians,1,1,1,1,0,0,47
+48,3122,Manufacturing Supervisors,1,1,1,1,0,1,47
+49,3134,Petroleum & Natural Gas Refining Plant Operators,0,0,0,0,0,1,47
+50,3221,Nursing Associate Professionals (Except Dental),1,0,0,0,0,0,47
+51,7212,Welders & Flame Cutters,1,1,0,1,0,1,47
+52,7231,Motor Vehicle Mechanics & Repairers,1,1,1,1,1,0,47
+53,7233,Agricultural & Industrial Machinery Mechanics & Repairers,1,0,0,0,0,1,47
+54,7322,Printers,0,0,1,0,0,0,47
+55,7412,Electrical Mechanics & Fitters,1,1,1,1,0,0,47
+56,8182,Steam Engine & Boiler Operators,0,1,0,0,0,1,47
+57,8189,Stationary Plant & Machine Operators Not Elsewhere Classified,1,1,0,0,0,0,47
+58,8332,Heavy Truck & Lorry Drivers,1,1,1,1,1,1,47
+59,8343,"Crane, Hoist & Related Plant Operators",1,0,0,0,0,0,47

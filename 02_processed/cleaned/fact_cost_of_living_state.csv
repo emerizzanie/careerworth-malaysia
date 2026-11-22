@@ -1,0 +1,307 @@
+state,geo_level,household_size,strata,pakw_rm,source_table,source_page,state_code,value_type,reference_year
+Malaysia,national,1,total,1659.0,Appendix 1.7,131,00,OFFICIAL - published RM value,2024
+Malaysia,national,1,urban,1840.0,Appendix 1.7,131,00,OFFICIAL - published RM value,2024
+Malaysia,national,1,rural,1088.0,Appendix 1.7,131,00,OFFICIAL - published RM value,2024
+Malaysia,national,2,total,2970.0,Appendix 1.7,131,00,OFFICIAL - published RM value,2024
+Malaysia,national,2,urban,3229.0,Appendix 1.7,131,00,OFFICIAL - published RM value,2024
+Malaysia,national,2,rural,2026.0,Appendix 1.7,131,00,OFFICIAL - published RM value,2024
+Malaysia,national,3,total,4293.0,Appendix 1.7,131,00,OFFICIAL - published RM value,2024
+Malaysia,national,3,urban,4609.0,Appendix 1.7,131,00,OFFICIAL - published RM value,2024
+Malaysia,national,3,rural,2942.0,Appendix 1.7,131,00,OFFICIAL - published RM value,2024
+Johor,state,1,total,1792.0,Appendix 1.7,131,01,OFFICIAL - published RM value,2024
+Johor,state,1,urban,1899.0,Appendix 1.7,131,01,OFFICIAL - published RM value,2024
+Johor,state,1,rural,1217.0,Appendix 1.7,131,01,OFFICIAL - published RM value,2024
+Johor,state,2,total,2958.0,Appendix 1.7,131,01,OFFICIAL - published RM value,2024
+Johor,state,2,urban,3170.0,Appendix 1.7,131,01,OFFICIAL - published RM value,2024
+Johor,state,2,rural,2183.0,Appendix 1.7,131,01,OFFICIAL - published RM value,2024
+Johor,state,3,total,4193.0,Appendix 1.7,131,01,OFFICIAL - published RM value,2024
+Johor,state,3,urban,4459.0,Appendix 1.7,131,01,OFFICIAL - published RM value,2024
+Johor,state,3,rural,3149.0,Appendix 1.7,131,01,OFFICIAL - published RM value,2024
+Kedah,state,1,total,1308.0,Appendix 1.7,131,02,OFFICIAL - published RM value,2024
+Kedah,state,1,urban,1400.0,Appendix 1.7,131,02,OFFICIAL - published RM value,2024
+Kedah,state,1,rural,1067.0,Appendix 1.7,131,02,OFFICIAL - published RM value,2024
+Kedah,state,2,total,2349.0,Appendix 1.7,131,02,OFFICIAL - published RM value,2024
+Kedah,state,2,urban,2528.0,Appendix 1.7,131,02,OFFICIAL - published RM value,2024
+Kedah,state,2,rural,1965.0,Appendix 1.7,131,02,OFFICIAL - published RM value,2024
+Kedah,state,3,total,3381.0,Appendix 1.7,131,02,OFFICIAL - published RM value,2024
+Kedah,state,3,urban,3606.0,Appendix 1.7,131,02,OFFICIAL - published RM value,2024
+Kedah,state,3,rural,2856.0,Appendix 1.7,131,02,OFFICIAL - published RM value,2024
+Kelantan,state,1,total,1241.0,Appendix 1.7,131,03,OFFICIAL - published RM value,2024
+Kelantan,state,1,urban,1530.0,Appendix 1.7,131,03,OFFICIAL - published RM value,2024
+Kelantan,state,1,rural,1055.0,Appendix 1.7,131,03,OFFICIAL - published RM value,2024
+Kelantan,state,2,total,2322.0,Appendix 1.7,131,03,OFFICIAL - published RM value,2024
+Kelantan,state,2,urban,2740.0,Appendix 1.7,131,03,OFFICIAL - published RM value,2024
+Kelantan,state,2,rural,1959.0,Appendix 1.7,131,03,OFFICIAL - published RM value,2024
+Kelantan,state,3,total,3385.0,Appendix 1.7,131,03,OFFICIAL - published RM value,2024
+Kelantan,state,3,urban,4045.0,Appendix 1.7,131,03,OFFICIAL - published RM value,2024
+Kelantan,state,3,rural,2825.0,Appendix 1.7,131,03,OFFICIAL - published RM value,2024
+Melaka,state,1,total,1785.0,Appendix 1.7,131,04,OFFICIAL - published RM value,2024
+Melaka,state,1,urban,1861.0,Appendix 1.7,131,04,OFFICIAL - published RM value,2024
+Melaka,state,1,rural,1230.0,Appendix 1.7,131,04,OFFICIAL - published RM value,2024
+Melaka,state,2,total,3217.0,Appendix 1.7,131,04,OFFICIAL - published RM value,2024
+Melaka,state,2,urban,3316.0,Appendix 1.7,131,04,OFFICIAL - published RM value,2024
+Melaka,state,2,rural,2250.0,Appendix 1.7,131,04,OFFICIAL - published RM value,2024
+Melaka,state,3,total,4538.0,Appendix 1.7,131,04,OFFICIAL - published RM value,2024
+Melaka,state,3,urban,4646.0,Appendix 1.7,131,04,OFFICIAL - published RM value,2024
+Melaka,state,3,rural,3238.0,Appendix 1.7,131,04,OFFICIAL - published RM value,2024
+Negeri Sembilan,state,1,total,1403.0,Appendix 1.7,131,05,OFFICIAL - published RM value,2024
+Negeri Sembilan,state,1,urban,1511.0,Appendix 1.7,131,05,OFFICIAL - published RM value,2024
+Negeri Sembilan,state,1,rural,1192.0,Appendix 1.7,131,05,OFFICIAL - published RM value,2024
+Negeri Sembilan,state,2,total,2556.0,Appendix 1.7,131,05,OFFICIAL - published RM value,2024
+Negeri Sembilan,state,2,urban,2723.0,Appendix 1.7,131,05,OFFICIAL - published RM value,2024
+Negeri Sembilan,state,2,rural,2171.0,Appendix 1.7,131,05,OFFICIAL - published RM value,2024
+Negeri Sembilan,state,3,total,3727.0,Appendix 1.7,131,05,OFFICIAL - published RM value,2024
+Negeri Sembilan,state,3,urban,3940.0,Appendix 1.7,131,05,OFFICIAL - published RM value,2024
+Negeri Sembilan,state,3,rural,3110.0,Appendix 1.7,131,05,OFFICIAL - published RM value,2024
+Pahang,state,1,total,1340.0,Appendix 1.7,131,06,OFFICIAL - published RM value,2024
+Pahang,state,1,urban,1470.0,Appendix 1.7,131,06,OFFICIAL - published RM value,2024
+Pahang,state,1,rural,1202.0,Appendix 1.7,131,06,OFFICIAL - published RM value,2024
+Pahang,state,2,total,2448.0,Appendix 1.7,131,06,OFFICIAL - published RM value,2024
+Pahang,state,2,urban,2661.0,Appendix 1.7,131,06,OFFICIAL - published RM value,2024
+Pahang,state,2,rural,2161.0,Appendix 1.7,131,06,OFFICIAL - published RM value,2024
+Pahang,state,3,total,3463.0,Appendix 1.7,131,06,OFFICIAL - published RM value,2024
+Pahang,state,3,urban,3786.0,Appendix 1.7,131,06,OFFICIAL - published RM value,2024
+Pahang,state,3,rural,3113.0,Appendix 1.7,131,06,OFFICIAL - published RM value,2024
+Pulau Pinang,state,1,total,1947.0,Appendix 1.7,131,07,OFFICIAL - published RM value,2024
+Pulau Pinang,state,1,urban,1978.0,Appendix 1.7,131,07,OFFICIAL - published RM value,2024
+Pulau Pinang,state,1,rural,1282.0,Appendix 1.7,131,07,OFFICIAL - published RM value,2024
+Pulau Pinang,state,2,total,3386.0,Appendix 1.7,131,07,OFFICIAL - published RM value,2024
+Pulau Pinang,state,2,urban,3454.0,Appendix 1.7,131,07,OFFICIAL - published RM value,2024
+Pulau Pinang,state,2,rural,2401.0,Appendix 1.7,131,07,OFFICIAL - published RM value,2024
+Pulau Pinang,state,3,total,4659.0,Appendix 1.7,131,07,OFFICIAL - published RM value,2024
+Pulau Pinang,state,3,urban,4760.0,Appendix 1.7,131,07,OFFICIAL - published RM value,2024
+Pulau Pinang,state,3,rural,3361.0,Appendix 1.7,131,07,OFFICIAL - published RM value,2024
+Perak,state,1,total,1377.0,Appendix 1.7,131,08,OFFICIAL - published RM value,2024
+Perak,state,1,urban,1489.0,Appendix 1.7,131,08,OFFICIAL - published RM value,2024
+Perak,state,1,rural,1083.0,Appendix 1.7,131,08,OFFICIAL - published RM value,2024
+Perak,state,2,total,2534.0,Appendix 1.7,131,08,OFFICIAL - published RM value,2024
+Perak,state,2,urban,2704.0,Appendix 1.7,131,08,OFFICIAL - published RM value,2024
+Perak,state,2,rural,1977.0,Appendix 1.7,131,08,OFFICIAL - published RM value,2024
+Perak,state,3,total,3619.0,Appendix 1.7,131,08,OFFICIAL - published RM value,2024
+Perak,state,3,urban,3857.0,Appendix 1.7,131,08,OFFICIAL - published RM value,2024
+Perak,state,3,rural,2849.0,Appendix 1.7,131,08,OFFICIAL - published RM value,2024
+Perlis,state,1,total,1316.0,Appendix 1.7,131,09,OFFICIAL - published RM value,2024
+Perlis,state,1,urban,1278.0,Appendix 1.7,131,09,OFFICIAL - published RM value,2024
+Perlis,state,1,rural,1356.0,Appendix 1.7,131,09,OFFICIAL - published RM value,2024
+Perlis,state,2,total,2351.0,Appendix 1.7,131,09,OFFICIAL - published RM value,2024
+Perlis,state,2,urban,2288.0,Appendix 1.7,131,09,OFFICIAL - published RM value,2024
+Perlis,state,2,rural,2455.0,Appendix 1.7,131,09,OFFICIAL - published RM value,2024
+Perlis,state,3,total,3374.0,Appendix 1.7,131,09,OFFICIAL - published RM value,2024
+Perlis,state,3,urban,3253.0,Appendix 1.7,131,09,OFFICIAL - published RM value,2024
+Perlis,state,3,rural,3523.0,Appendix 1.7,131,09,OFFICIAL - published RM value,2024
+Selangor,state,1,total,2126.0,Appendix 1.7,131,10,OFFICIAL - published RM value,2024
+Selangor,state,1,urban,2166.0,Appendix 1.7,131,10,OFFICIAL - published RM value,2024
+Selangor,state,1,rural,1187.0,Appendix 1.7,131,10,OFFICIAL - published RM value,2024
+Selangor,state,2,total,3657.0,Appendix 1.7,131,10,OFFICIAL - published RM value,2024
+Selangor,state,2,urban,3729.0,Appendix 1.7,131,10,OFFICIAL - published RM value,2024
+Selangor,state,2,rural,2214.0,Appendix 1.7,131,10,OFFICIAL - published RM value,2024
+Selangor,state,3,total,5143.0,Appendix 1.7,131,10,OFFICIAL - published RM value,2024
+Selangor,state,3,urban,5221.0,Appendix 1.7,131,10,OFFICIAL - published RM value,2024
+Selangor,state,3,rural,3179.0,Appendix 1.7,131,10,OFFICIAL - published RM value,2024
+Terengganu,state,1,total,1316.0,Appendix 1.7,131,11,OFFICIAL - published RM value,2024
+Terengganu,state,1,urban,1368.0,Appendix 1.7,131,11,OFFICIAL - published RM value,2024
+Terengganu,state,1,rural,1223.0,Appendix 1.7,131,11,OFFICIAL - published RM value,2024
+Terengganu,state,2,total,2408.0,Appendix 1.7,131,11,OFFICIAL - published RM value,2024
+Terengganu,state,2,urban,2538.0,Appendix 1.7,131,11,OFFICIAL - published RM value,2024
+Terengganu,state,2,rural,2170.0,Appendix 1.7,131,11,OFFICIAL - published RM value,2024
+Terengganu,state,3,total,3412.0,Appendix 1.7,131,11,OFFICIAL - published RM value,2024
+Terengganu,state,3,urban,3566.0,Appendix 1.7,131,11,OFFICIAL - published RM value,2024
+Terengganu,state,3,rural,3071.0,Appendix 1.7,131,11,OFFICIAL - published RM value,2024
+Sabah,state,1,total,1345.0,Appendix 1.7,131,12,OFFICIAL - published RM value,2024
+Sabah,state,1,urban,1547.0,Appendix 1.7,131,12,OFFICIAL - published RM value,2024
+Sabah,state,1,rural,979.0,Appendix 1.7,131,12,OFFICIAL - published RM value,2024
+Sabah,state,2,total,2356.0,Appendix 1.7,131,12,OFFICIAL - published RM value,2024
+Sabah,state,2,urban,2650.0,Appendix 1.7,131,12,OFFICIAL - published RM value,2024
+Sabah,state,2,rural,1821.0,Appendix 1.7,131,12,OFFICIAL - published RM value,2024
+Sabah,state,3,total,3314.0,Appendix 1.7,131,12,OFFICIAL - published RM value,2024
+Sabah,state,3,urban,3693.0,Appendix 1.7,131,12,OFFICIAL - published RM value,2024
+Sabah,state,3,rural,2636.0,Appendix 1.7,131,12,OFFICIAL - published RM value,2024
+Sarawak,state,1,total,1242.0,Appendix 1.7,131,13,OFFICIAL - published RM value,2024
+Sarawak,state,1,urban,1554.0,Appendix 1.7,131,13,OFFICIAL - published RM value,2024
+Sarawak,state,1,rural,975.0,Appendix 1.7,131,13,OFFICIAL - published RM value,2024
+Sarawak,state,2,total,2380.0,Appendix 1.7,131,13,OFFICIAL - published RM value,2024
+Sarawak,state,2,urban,2814.0,Appendix 1.7,131,13,OFFICIAL - published RM value,2024
+Sarawak,state,2,rural,1791.0,Appendix 1.7,131,13,OFFICIAL - published RM value,2024
+Sarawak,state,3,total,3487.0,Appendix 1.7,131,13,OFFICIAL - published RM value,2024
+Sarawak,state,3,urban,3961.0,Appendix 1.7,131,13,OFFICIAL - published RM value,2024
+Sarawak,state,3,rural,2654.0,Appendix 1.7,131,13,OFFICIAL - published RM value,2024
+W.P. Kuala Lumpur,state,1,total,2311.0,Appendix 1.7,131,14,OFFICIAL - published RM value,2024
+W.P. Kuala Lumpur,state,1,urban,2311.0,Appendix 1.7,131,14,OFFICIAL - published RM value,2024
+W.P. Kuala Lumpur,state,1,rural,,Appendix 1.7,131,14,OFFICIAL - published RM value,2024
+W.P. Kuala Lumpur,state,2,total,4001.0,Appendix 1.7,131,14,OFFICIAL - published RM value,2024
+W.P. Kuala Lumpur,state,2,urban,4001.0,Appendix 1.7,131,14,OFFICIAL - published RM value,2024
+W.P. Kuala Lumpur,state,2,rural,,Appendix 1.7,131,14,OFFICIAL - published RM value,2024
+W.P. Kuala Lumpur,state,3,total,5564.0,Appendix 1.7,131,14,OFFICIAL - published RM value,2024
+W.P. Kuala Lumpur,state,3,urban,5564.0,Appendix 1.7,131,14,OFFICIAL - published RM value,2024
+W.P. Kuala Lumpur,state,3,rural,,Appendix 1.7,131,14,OFFICIAL - published RM value,2024
+W.P. Labuan,state,1,total,1666.0,Appendix 1.7,131,15,OFFICIAL - published RM value,2024
+W.P. Labuan,state,1,urban,1686.0,Appendix 1.7,131,15,OFFICIAL - published RM value,2024
+W.P. Labuan,state,1,rural,1217.0,Appendix 1.7,131,15,OFFICIAL - published RM value,2024
+W.P. Labuan,state,2,total,3018.0,Appendix 1.7,131,15,OFFICIAL - published RM value,2024
+W.P. Labuan,state,2,urban,3076.0,Appendix 1.7,131,15,OFFICIAL - published RM value,2024
+W.P. Labuan,state,2,rural,2268.0,Appendix 1.7,131,15,OFFICIAL - published RM value,2024
+W.P. Labuan,state,3,total,4334.0,Appendix 1.7,131,15,OFFICIAL - published RM value,2024
+W.P. Labuan,state,3,urban,4394.0,Appendix 1.7,131,15,OFFICIAL - published RM value,2024
+W.P. Labuan,state,3,rural,3274.0,Appendix 1.7,131,15,OFFICIAL - published RM value,2024
+W.P. Putrajaya,state,1,total,1921.0,Appendix 1.7,131,16,OFFICIAL - published RM value,2024
+W.P. Putrajaya,state,1,urban,1921.0,Appendix 1.7,131,16,OFFICIAL - published RM value,2024
+W.P. Putrajaya,state,1,rural,,Appendix 1.7,131,16,OFFICIAL - published RM value,2024
+W.P. Putrajaya,state,2,total,3386.0,Appendix 1.7,131,16,OFFICIAL - published RM value,2024
+W.P. Putrajaya,state,2,urban,3386.0,Appendix 1.7,131,16,OFFICIAL - published RM value,2024
+W.P. Putrajaya,state,2,rural,,Appendix 1.7,131,16,OFFICIAL - published RM value,2024
+W.P. Putrajaya,state,3,total,4721.0,Appendix 1.7,131,16,OFFICIAL - published RM value,2024
+W.P. Putrajaya,state,3,urban,4721.0,Appendix 1.7,131,16,OFFICIAL - published RM value,2024
+W.P. Putrajaya,state,3,rural,,Appendix 1.7,131,16,OFFICIAL - published RM value,2024
+Malaysia,national,4,total,5497.0,Appendix 1.7,132,00,OFFICIAL - published RM value,2024
+Malaysia,national,4,urban,5892.0,Appendix 1.7,132,00,OFFICIAL - published RM value,2024
+Malaysia,national,4,rural,3807.0,Appendix 1.7,132,00,OFFICIAL - published RM value,2024
+Malaysia,national,5,total,6375.0,Appendix 1.7,132,00,OFFICIAL - published RM value,2024
+Malaysia,national,5,urban,6900.0,Appendix 1.7,132,00,OFFICIAL - published RM value,2024
+Malaysia,national,5,rural,4654.0,Appendix 1.7,132,00,OFFICIAL - published RM value,2024
+Malaysia,national,6+,total,8002.0,Appendix 1.7,132,00,OFFICIAL - published RM value,2024
+Malaysia,national,6+,urban,8757.0,Appendix 1.7,132,00,OFFICIAL - published RM value,2024
+Malaysia,national,6+,rural,6244.0,Appendix 1.7,132,00,OFFICIAL - published RM value,2024
+Johor,state,4,total,5449.0,Appendix 1.7,132,01,OFFICIAL - published RM value,2024
+Johor,state,4,urban,5776.0,Appendix 1.7,132,01,OFFICIAL - published RM value,2024
+Johor,state,4,rural,4097.0,Appendix 1.7,132,01,OFFICIAL - published RM value,2024
+Johor,state,5,total,6599.0,Appendix 1.7,132,01,OFFICIAL - published RM value,2024
+Johor,state,5,urban,7004.0,Appendix 1.7,132,01,OFFICIAL - published RM value,2024
+Johor,state,5,rural,4998.0,Appendix 1.7,132,01,OFFICIAL - published RM value,2024
+Johor,state,6+,total,8179.0,Appendix 1.7,132,01,OFFICIAL - published RM value,2024
+Johor,state,6+,urban,8790.0,Appendix 1.7,132,01,OFFICIAL - published RM value,2024
+Johor,state,6+,rural,6429.0,Appendix 1.7,132,01,OFFICIAL - published RM value,2024
+Kedah,state,4,total,4302.0,Appendix 1.7,132,02,OFFICIAL - published RM value,2024
+Kedah,state,4,urban,4606.0,Appendix 1.7,132,02,OFFICIAL - published RM value,2024
+Kedah,state,4,rural,3694.0,Appendix 1.7,132,02,OFFICIAL - published RM value,2024
+Kedah,state,5,total,5273.0,Appendix 1.7,132,02,OFFICIAL - published RM value,2024
+Kedah,state,5,urban,5631.0,Appendix 1.7,132,02,OFFICIAL - published RM value,2024
+Kedah,state,5,rural,4584.0,Appendix 1.7,132,02,OFFICIAL - published RM value,2024
+Kedah,state,6+,total,6781.0,Appendix 1.7,132,02,OFFICIAL - published RM value,2024
+Kedah,state,6+,urban,7197.0,Appendix 1.7,132,02,OFFICIAL - published RM value,2024
+Kedah,state,6+,rural,6131.0,Appendix 1.7,132,02,OFFICIAL - published RM value,2024
+Kelantan,state,4,total,4436.0,Appendix 1.7,132,03,OFFICIAL - published RM value,2024
+Kelantan,state,4,urban,5232.0,Appendix 1.7,132,03,OFFICIAL - published RM value,2024
+Kelantan,state,4,rural,3634.0,Appendix 1.7,132,03,OFFICIAL - published RM value,2024
+Kelantan,state,5,total,5233.0,Appendix 1.7,132,03,OFFICIAL - published RM value,2024
+Kelantan,state,5,urban,6294.0,Appendix 1.7,132,03,OFFICIAL - published RM value,2024
+Kelantan,state,5,rural,4480.0,Appendix 1.7,132,03,OFFICIAL - published RM value,2024
+Kelantan,state,6+,total,7433.0,Appendix 1.7,132,03,OFFICIAL - published RM value,2024
+Kelantan,state,6+,urban,8974.0,Appendix 1.7,132,03,OFFICIAL - published RM value,2024
+Kelantan,state,6+,rural,6119.0,Appendix 1.7,132,03,OFFICIAL - published RM value,2024
+Melaka,state,4,total,5904.0,Appendix 1.7,132,04,OFFICIAL - published RM value,2024
+Melaka,state,4,urban,6015.0,Appendix 1.7,132,04,OFFICIAL - published RM value,2024
+Melaka,state,4,rural,4131.0,Appendix 1.7,132,04,OFFICIAL - published RM value,2024
+Melaka,state,5,total,7122.0,Appendix 1.7,132,04,OFFICIAL - published RM value,2024
+Melaka,state,5,urban,7325.0,Appendix 1.7,132,04,OFFICIAL - published RM value,2024
+Melaka,state,5,rural,5101.0,Appendix 1.7,132,04,OFFICIAL - published RM value,2024
+Melaka,state,6+,total,9344.0,Appendix 1.7,132,04,OFFICIAL - published RM value,2024
+Melaka,state,6+,urban,9605.0,Appendix 1.7,132,04,OFFICIAL - published RM value,2024
+Melaka,state,6+,rural,6633.0,Appendix 1.7,132,04,OFFICIAL - published RM value,2024
+Negeri Sembilan,state,4,total,4708.0,Appendix 1.7,132,05,OFFICIAL - published RM value,2024
+Negeri Sembilan,state,4,urban,4988.0,Appendix 1.7,132,05,OFFICIAL - published RM value,2024
+Negeri Sembilan,state,4,rural,4016.0,Appendix 1.7,132,05,OFFICIAL - published RM value,2024
+Negeri Sembilan,state,5,total,5838.0,Appendix 1.7,132,05,OFFICIAL - published RM value,2024
+Negeri Sembilan,state,5,urban,6146.0,Appendix 1.7,132,05,OFFICIAL - published RM value,2024
+Negeri Sembilan,state,5,rural,4888.0,Appendix 1.7,132,05,OFFICIAL - published RM value,2024
+Negeri Sembilan,state,6+,total,7445.0,Appendix 1.7,132,05,OFFICIAL - published RM value,2024
+Negeri Sembilan,state,6+,urban,7878.0,Appendix 1.7,132,05,OFFICIAL - published RM value,2024
+Negeri Sembilan,state,6+,rural,6434.0,Appendix 1.7,132,05,OFFICIAL - published RM value,2024
+Pahang,state,4,total,4501.0,Appendix 1.7,132,06,OFFICIAL - published RM value,2024
+Pahang,state,4,urban,4887.0,Appendix 1.7,132,06,OFFICIAL - published RM value,2024
+Pahang,state,4,rural,4024.0,Appendix 1.7,132,06,OFFICIAL - published RM value,2024
+Pahang,state,5,total,5607.0,Appendix 1.7,132,06,OFFICIAL - published RM value,2024
+Pahang,state,5,urban,6107.0,Appendix 1.7,132,06,OFFICIAL - published RM value,2024
+Pahang,state,5,rural,4927.0,Appendix 1.7,132,06,OFFICIAL - published RM value,2024
+Pahang,state,6+,total,7329.0,Appendix 1.7,132,06,OFFICIAL - published RM value,2024
+Pahang,state,6+,urban,7878.0,Appendix 1.7,132,06,OFFICIAL - published RM value,2024
+Pahang,state,6+,rural,6620.0,Appendix 1.7,132,06,OFFICIAL - published RM value,2024
+Pulau Pinang,state,4,total,5899.0,Appendix 1.7,132,07,OFFICIAL - published RM value,2024
+Pulau Pinang,state,4,urban,6012.0,Appendix 1.7,132,07,OFFICIAL - published RM value,2024
+Pulau Pinang,state,4,rural,4290.0,Appendix 1.7,132,07,OFFICIAL - published RM value,2024
+Pulau Pinang,state,5,total,6997.0,Appendix 1.7,132,07,OFFICIAL - published RM value,2024
+Pulau Pinang,state,5,urban,7224.0,Appendix 1.7,132,07,OFFICIAL - published RM value,2024
+Pulau Pinang,state,5,rural,5007.0,Appendix 1.7,132,07,OFFICIAL - published RM value,2024
+Pulau Pinang,state,6+,total,8814.0,Appendix 1.7,132,07,OFFICIAL - published RM value,2024
+Pulau Pinang,state,6+,urban,9157.0,Appendix 1.7,132,07,OFFICIAL - published RM value,2024
+Pulau Pinang,state,6+,rural,6659.0,Appendix 1.7,132,07,OFFICIAL - published RM value,2024
+Perak,state,4,total,4634.0,Appendix 1.7,132,08,OFFICIAL - published RM value,2024
+Perak,state,4,urban,4975.0,Appendix 1.7,132,08,OFFICIAL - published RM value,2024
+Perak,state,4,rural,3705.0,Appendix 1.7,132,08,OFFICIAL - published RM value,2024
+Perak,state,5,total,5586.0,Appendix 1.7,132,08,OFFICIAL - published RM value,2024
+Perak,state,5,urban,5937.0,Appendix 1.7,132,08,OFFICIAL - published RM value,2024
+Perak,state,5,rural,4544.0,Appendix 1.7,132,08,OFFICIAL - published RM value,2024
+Perak,state,6+,total,6955.0,Appendix 1.7,132,08,OFFICIAL - published RM value,2024
+Perak,state,6+,urban,7461.0,Appendix 1.7,132,08,OFFICIAL - published RM value,2024
+Perak,state,6+,rural,5983.0,Appendix 1.7,132,08,OFFICIAL - published RM value,2024
+Perlis,state,4,total,4332.0,Appendix 1.7,132,09,OFFICIAL - published RM value,2024
+Perlis,state,4,urban,4170.0,Appendix 1.7,132,09,OFFICIAL - published RM value,2024
+Perlis,state,4,rural,4532.0,Appendix 1.7,132,09,OFFICIAL - published RM value,2024
+Perlis,state,5,total,5247.0,Appendix 1.7,132,09,OFFICIAL - published RM value,2024
+Perlis,state,5,urban,5105.0,Appendix 1.7,132,09,OFFICIAL - published RM value,2024
+Perlis,state,5,rural,5518.0,Appendix 1.7,132,09,OFFICIAL - published RM value,2024
+Perlis,state,6+,total,7141.0,Appendix 1.7,132,09,OFFICIAL - published RM value,2024
+Perlis,state,6+,urban,6753.0,Appendix 1.7,132,09,OFFICIAL - published RM value,2024
+Perlis,state,6+,rural,7488.0,Appendix 1.7,132,09,OFFICIAL - published RM value,2024
+Selangor,state,4,total,6491.0,Appendix 1.7,132,10,OFFICIAL - published RM value,2024
+Selangor,state,4,urban,6569.0,Appendix 1.7,132,10,OFFICIAL - published RM value,2024
+Selangor,state,4,rural,4177.0,Appendix 1.7,132,10,OFFICIAL - published RM value,2024
+Selangor,state,5,total,7696.0,Appendix 1.7,132,10,OFFICIAL - published RM value,2024
+Selangor,state,5,urban,7831.0,Appendix 1.7,132,10,OFFICIAL - published RM value,2024
+Selangor,state,5,rural,5110.0,Appendix 1.7,132,10,OFFICIAL - published RM value,2024
+Selangor,state,6+,total,9865.0,Appendix 1.7,132,10,OFFICIAL - published RM value,2024
+Selangor,state,6+,urban,10039.0,Appendix 1.7,132,10,OFFICIAL - published RM value,2024
+Selangor,state,6+,rural,6655.0,Appendix 1.7,132,10,OFFICIAL - published RM value,2024
+Terengganu,state,4,total,4403.0,Appendix 1.7,132,11,OFFICIAL - published RM value,2024
+Terengganu,state,4,urban,4584.0,Appendix 1.7,132,11,OFFICIAL - published RM value,2024
+Terengganu,state,4,rural,4059.0,Appendix 1.7,132,11,OFFICIAL - published RM value,2024
+Terengganu,state,5,total,5302.0,Appendix 1.7,132,11,OFFICIAL - published RM value,2024
+Terengganu,state,5,urban,5539.0,Appendix 1.7,132,11,OFFICIAL - published RM value,2024
+Terengganu,state,5,rural,4911.0,Appendix 1.7,132,11,OFFICIAL - published RM value,2024
+Terengganu,state,6+,total,7100.0,Appendix 1.7,132,11,OFFICIAL - published RM value,2024
+Terengganu,state,6+,urban,7385.0,Appendix 1.7,132,11,OFFICIAL - published RM value,2024
+Terengganu,state,6+,rural,6670.0,Appendix 1.7,132,11,OFFICIAL - published RM value,2024
+Sabah,state,4,total,4222.0,Appendix 1.7,132,12,OFFICIAL - published RM value,2024
+Sabah,state,4,urban,4682.0,Appendix 1.7,132,12,OFFICIAL - published RM value,2024
+Sabah,state,4,rural,3397.0,Appendix 1.7,132,12,OFFICIAL - published RM value,2024
+Sabah,state,5,total,5054.0,Appendix 1.7,132,12,OFFICIAL - published RM value,2024
+Sabah,state,5,urban,5635.0,Appendix 1.7,132,12,OFFICIAL - published RM value,2024
+Sabah,state,5,rural,4212.0,Appendix 1.7,132,12,OFFICIAL - published RM value,2024
+Sabah,state,6+,total,6655.0,Appendix 1.7,132,12,OFFICIAL - published RM value,2024
+Sabah,state,6+,urban,7341.0,Appendix 1.7,132,12,OFFICIAL - published RM value,2024
+Sabah,state,6+,rural,5975.0,Appendix 1.7,132,12,OFFICIAL - published RM value,2024
+Sarawak,state,4,total,4575.0,Appendix 1.7,132,13,OFFICIAL - published RM value,2024
+Sarawak,state,4,urban,5223.0,Appendix 1.7,132,13,OFFICIAL - published RM value,2024
+Sarawak,state,4,rural,3447.0,Appendix 1.7,132,13,OFFICIAL - published RM value,2024
+Sarawak,state,5,total,5566.0,Appendix 1.7,132,13,OFFICIAL - published RM value,2024
+Sarawak,state,5,urban,6360.0,Appendix 1.7,132,13,OFFICIAL - published RM value,2024
+Sarawak,state,5,rural,4217.0,Appendix 1.7,132,13,OFFICIAL - published RM value,2024
+Sarawak,state,6+,total,7626.0,Appendix 1.7,132,13,OFFICIAL - published RM value,2024
+Sarawak,state,6+,urban,8673.0,Appendix 1.7,132,13,OFFICIAL - published RM value,2024
+Sarawak,state,6+,rural,5955.0,Appendix 1.7,132,13,OFFICIAL - published RM value,2024
+W.P. Kuala Lumpur,state,4,total,7110.0,Appendix 1.7,132,14,OFFICIAL - published RM value,2024
+W.P. Kuala Lumpur,state,4,urban,7110.0,Appendix 1.7,132,14,OFFICIAL - published RM value,2024
+W.P. Kuala Lumpur,state,4,rural,,Appendix 1.7,132,14,OFFICIAL - published RM value,2024
+W.P. Kuala Lumpur,state,5,total,8629.0,Appendix 1.7,132,14,OFFICIAL - published RM value,2024
+W.P. Kuala Lumpur,state,5,urban,8629.0,Appendix 1.7,132,14,OFFICIAL - published RM value,2024
+W.P. Kuala Lumpur,state,5,rural,,Appendix 1.7,132,14,OFFICIAL - published RM value,2024
+W.P. Kuala Lumpur,state,6+,total,10562.0,Appendix 1.7,132,14,OFFICIAL - published RM value,2024
+W.P. Kuala Lumpur,state,6+,urban,10562.0,Appendix 1.7,132,14,OFFICIAL - published RM value,2024
+W.P. Kuala Lumpur,state,6+,rural,,Appendix 1.7,132,14,OFFICIAL - published RM value,2024
+W.P. Labuan,state,4,total,5525.0,Appendix 1.7,132,15,OFFICIAL - published RM value,2024
+W.P. Labuan,state,4,urban,5670.0,Appendix 1.7,132,15,OFFICIAL - published RM value,2024
+W.P. Labuan,state,4,rural,4172.0,Appendix 1.7,132,15,OFFICIAL - published RM value,2024
+W.P. Labuan,state,5,total,6839.0,Appendix 1.7,132,15,OFFICIAL - published RM value,2024
+W.P. Labuan,state,5,urban,6942.0,Appendix 1.7,132,15,OFFICIAL - published RM value,2024
+W.P. Labuan,state,5,rural,5119.0,Appendix 1.7,132,15,OFFICIAL - published RM value,2024
+W.P. Labuan,state,6+,total,9519.0,Appendix 1.7,132,15,OFFICIAL - published RM value,2024
+W.P. Labuan,state,6+,urban,9804.0,Appendix 1.7,132,15,OFFICIAL - published RM value,2024
+W.P. Labuan,state,6+,rural,7284.0,Appendix 1.7,132,15,OFFICIAL - published RM value,2024
+W.P. Putrajaya,state,4,total,6020.0,Appendix 1.7,132,16,OFFICIAL - published RM value,2024
+W.P. Putrajaya,state,4,urban,6020.0,Appendix 1.7,132,16,OFFICIAL - published RM value,2024
+W.P. Putrajaya,state,4,rural,,Appendix 1.7,132,16,OFFICIAL - published RM value,2024
+W.P. Putrajaya,state,5,total,7326.0,Appendix 1.7,132,16,OFFICIAL - published RM value,2024
+W.P. Putrajaya,state,5,urban,7326.0,Appendix 1.7,132,16,OFFICIAL - published RM value,2024
+W.P. Putrajaya,state,5,rural,,Appendix 1.7,132,16,OFFICIAL - published RM value,2024
+W.P. Putrajaya,state,6+,total,9191.0,Appendix 1.7,132,16,OFFICIAL - published RM value,2024
+W.P. Putrajaya,state,6+,urban,9191.0,Appendix 1.7,132,16,OFFICIAL - published RM value,2024
+W.P. Putrajaya,state,6+,rural,,Appendix 1.7,132,16,OFFICIAL - published RM value,2024

@@ -1,0 +1,441 @@
+source_table,breakdown,statistic,group,category_en,state,state_code,year,salary_rm,population,source_page
+10a,age,mean,Jumlah,Total,,,2020,4466.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",141
+10a,age,mean,Jumlah,Total,,,2021,4542.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",141
+10a,age,mean,Jumlah,Total,,,2022,4747.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",141
+10a,age,mean,Jumlah,Total,,,2023,4933.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",141
+10a,age,mean,Jumlah,Total,,,2024,5330.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",141
+10a,age,mean,Jumlah,<=24,,,2020,1951.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",141
+10a,age,mean,Jumlah,<=24,,,2021,1976.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",141
+10a,age,mean,Jumlah,<=24,,,2022,2088.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",141
+10a,age,mean,Jumlah,<=24,,,2023,2242.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",141
+10a,age,mean,Jumlah,<=24,,,2024,2456.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",141
+10a,age,mean,Jumlah,25-34,,,2020,3413.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",141
+10a,age,mean,Jumlah,25-34,,,2021,3522.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",141
+10a,age,mean,Jumlah,25-34,,,2022,3580.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",141
+10a,age,mean,Jumlah,25-34,,,2023,3820.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",141
+10a,age,mean,Jumlah,25-34,,,2024,4126.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",141
+10a,age,mean,Jumlah,35-44,,,2020,5358.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",141
+10a,age,mean,Jumlah,35-44,,,2021,5362.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",141
+10a,age,mean,Jumlah,35-44,,,2022,5475.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",141
+10a,age,mean,Jumlah,35-44,,,2023,5663.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",141
+10a,age,mean,Jumlah,35-44,,,2024,5970.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",141
+10a,age,mean,Jumlah,>=45,,,2020,6914.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",141
+10a,age,mean,Jumlah,>=45,,,2021,6987.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",141
+10a,age,mean,Jumlah,>=45,,,2022,7159.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",141
+10a,age,mean,Jumlah,>=45,,,2023,7442.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",141
+10a,age,mean,Jumlah,>=45,,,2024,7660.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",141
+10b,age,median,Jumlah,Total,,,2020,3711.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",141
+10b,age,median,Jumlah,Total,,,2021,3956.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",141
+10b,age,median,Jumlah,Total,,,2022,4265.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",141
+10b,age,median,Jumlah,Total,,,2023,4409.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",141
+10b,age,median,Jumlah,Total,,,2024,4521.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",141
+10b,age,median,Jumlah,<=24,,,2020,1520.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",141
+10b,age,median,Jumlah,<=24,,,2021,1618.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",141
+10b,age,median,Jumlah,<=24,,,2022,1689.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",141
+10b,age,median,Jumlah,<=24,,,2023,1747.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",141
+10b,age,median,Jumlah,<=24,,,2024,2031.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",141
+10b,age,median,Jumlah,25-34,,,2020,3005.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",141
+10b,age,median,Jumlah,25-34,,,2021,3245.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",141
+10b,age,median,Jumlah,25-34,,,2022,3368.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",141
+10b,age,median,Jumlah,25-34,,,2023,3468.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",141
+10b,age,median,Jumlah,25-34,,,2024,3505.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",141
+10b,age,median,Jumlah,35-44,,,2020,4838.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",141
+10b,age,median,Jumlah,35-44,,,2021,5061.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",141
+10b,age,median,Jumlah,35-44,,,2022,5305.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",141
+10b,age,median,Jumlah,35-44,,,2023,5361.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",141
+10b,age,median,Jumlah,35-44,,,2024,5522.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",141
+10b,age,median,Jumlah,>=45,,,2020,6189.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",141
+10b,age,median,Jumlah,>=45,,,2021,6538.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",141
+10b,age,median,Jumlah,>=45,,,2022,6975.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",141
+10b,age,median,Jumlah,>=45,,,2023,7050.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",141
+10b,age,median,Jumlah,>=45,,,2024,7191.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",141
+10e,certificate_sex,mean,Jumlah,Total,,,2020,4466.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",142
+10e,certificate_sex,mean,Jumlah,Total,,,2021,4542.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",142
+10e,certificate_sex,mean,Jumlah,Total,,,2022,4747.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",142
+10e,certificate_sex,mean,Jumlah,Total,,,2023,4933.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",142
+10e,certificate_sex,mean,Jumlah,Total,,,2024,5330.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",142
+10e,certificate_sex,mean,Jumlah,Male,,,2020,4910.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",142
+10e,certificate_sex,mean,Jumlah,Male,,,2021,5004.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",142
+10e,certificate_sex,mean,Jumlah,Male,,,2022,5199.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",142
+10e,certificate_sex,mean,Jumlah,Male,,,2023,5541.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",142
+10e,certificate_sex,mean,Jumlah,Male,,,2024,5816.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",142
+10e,certificate_sex,mean,Jumlah,Female,,,2020,4190.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",142
+10e,certificate_sex,mean,Jumlah,Female,,,2021,4254.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",142
+10e,certificate_sex,mean,Jumlah,Female,,,2022,4435.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",142
+10e,certificate_sex,mean,Jumlah,Female,,,2023,4683.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",142
+10e,certificate_sex,mean,Jumlah,Female,,,2024,4910.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",142
+10e,certificate_sex,mean,Ijazah,Degree,,,2020,5492.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",142
+10e,certificate_sex,mean,Ijazah,Degree,,,2021,5519.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",142
+10e,certificate_sex,mean,Ijazah,Degree,,,2022,5607.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",142
+10e,certificate_sex,mean,Ijazah,Degree,,,2023,5979.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",142
+10e,certificate_sex,mean,Ijazah,Degree,,,2024,6247.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",142
+10e,certificate_sex,mean,Ijazah,Male,,,2020,6291.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",142
+10e,certificate_sex,mean,Ijazah,Male,,,2021,6323.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",142
+10e,certificate_sex,mean,Ijazah,Male,,,2022,6334.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",142
+10e,certificate_sex,mean,Ijazah,Male,,,2023,6514.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",142
+10e,certificate_sex,mean,Ijazah,Male,,,2024,6949.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",142
+10e,certificate_sex,mean,Ijazah,Female,,,2020,4898.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",142
+10e,certificate_sex,mean,Ijazah,Female,,,2021,4927.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",142
+10e,certificate_sex,mean,Ijazah,Female,,,2022,5016.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",142
+10e,certificate_sex,mean,Ijazah,Female,,,2023,5284.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",142
+10e,certificate_sex,mean,Ijazah,Female,,,2024,5697.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",142
+10e,certificate_sex,mean,Diploma,Diploma,,,2020,3172.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",142
+10e,certificate_sex,mean,Diploma,Diploma,,,2021,3343.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",142
+10e,certificate_sex,mean,Diploma,Diploma,,,2022,3533.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",142
+10e,certificate_sex,mean,Diploma,Diploma,,,2023,3769.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",142
+10e,certificate_sex,mean,Diploma,Diploma,,,2024,4080.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",142
+10e,certificate_sex,mean,Diploma,Male,,,2020,3327.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",142
+10e,certificate_sex,mean,Diploma,Male,,,2021,3518.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",142
+10e,certificate_sex,mean,Diploma,Male,,,2022,3771.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",142
+10e,certificate_sex,mean,Diploma,Male,,,2023,4201.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",142
+10e,certificate_sex,mean,Diploma,Male,,,2024,4451.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",142
+10e,certificate_sex,mean,Diploma,Female,,,2020,3071.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",142
+10e,certificate_sex,mean,Diploma,Female,,,2021,3220.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",142
+10e,certificate_sex,mean,Diploma,Female,,,2022,3376.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",142
+10e,certificate_sex,mean,Diploma,Female,,,2023,3516.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",142
+10e,certificate_sex,mean,Diploma,Female,,,2024,3712.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",142
+10f,certificate_sex,median,Jumlah,Total,,,2020,3711.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",143
+10f,certificate_sex,median,Jumlah,Total,,,2021,3956.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",143
+10f,certificate_sex,median,Jumlah,Total,,,2022,4265.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",143
+10f,certificate_sex,median,Jumlah,Total,,,2023,4409.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",143
+10f,certificate_sex,median,Jumlah,Total,,,2024,4521.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",143
+10f,certificate_sex,median,Jumlah,Male,,,2020,3948.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",143
+10f,certificate_sex,median,Jumlah,Male,,,2021,4155.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",143
+10f,certificate_sex,median,Jumlah,Male,,,2022,4457.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",143
+10f,certificate_sex,median,Jumlah,Male,,,2023,4800.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",143
+10f,certificate_sex,median,Jumlah,Male,,,2024,5206.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",143
+10f,certificate_sex,median,Jumlah,Female,,,2020,3627.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",143
+10f,certificate_sex,median,Jumlah,Female,,,2021,3798.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",143
+10f,certificate_sex,median,Jumlah,Female,,,2022,4049.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",143
+10f,certificate_sex,median,Jumlah,Female,,,2023,4350.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",143
+10f,certificate_sex,median,Jumlah,Female,,,2024,4508.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",143
+10f,certificate_sex,median,Ijazah,Degree,,,2020,4661.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",143
+10f,certificate_sex,median,Ijazah,Degree,,,2021,4825.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",143
+10f,certificate_sex,median,Ijazah,Degree,,,2022,5024.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",143
+10f,certificate_sex,median,Ijazah,Degree,,,2023,5146.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",143
+10f,certificate_sex,median,Ijazah,Degree,,,2024,5724.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",143
+10f,certificate_sex,median,Ijazah,Male,,,2020,5146.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",143
+10f,certificate_sex,median,Ijazah,Male,,,2021,5339.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",143
+10f,certificate_sex,median,Ijazah,Male,,,2022,5373.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",143
+10f,certificate_sex,median,Ijazah,Male,,,2023,5465.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",143
+10f,certificate_sex,median,Ijazah,Male,,,2024,5910.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",143
+10f,certificate_sex,median,Ijazah,Female,,,2020,4322.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",143
+10f,certificate_sex,median,Ijazah,Female,,,2021,4449.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",143
+10f,certificate_sex,median,Ijazah,Female,,,2022,4675.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",143
+10f,certificate_sex,median,Ijazah,Female,,,2023,4945.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",143
+10f,certificate_sex,median,Ijazah,Female,,,2024,5227.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",143
+10f,certificate_sex,median,Diploma,Diploma,,,2020,2796.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",143
+10f,certificate_sex,median,Diploma,Diploma,,,2021,2823.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",143
+10f,certificate_sex,median,Diploma,Diploma,,,2022,3072.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",143
+10f,certificate_sex,median,Diploma,Diploma,,,2023,3121.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",143
+10f,certificate_sex,median,Diploma,Diploma,,,2024,3390.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",143
+10f,certificate_sex,median,Diploma,Male,,,2020,2868.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",143
+10f,certificate_sex,median,Diploma,Male,,,2021,2902.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",143
+10f,certificate_sex,median,Diploma,Male,,,2022,3204.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",143
+10f,certificate_sex,median,Diploma,Male,,,2023,3393.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",143
+10f,certificate_sex,median,Diploma,Male,,,2024,3590.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",143
+10f,certificate_sex,median,Diploma,Female,,,2020,2755.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",143
+10f,certificate_sex,median,Diploma,Female,,,2021,2771.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",143
+10f,certificate_sex,median,Diploma,Female,,,2022,2901.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",143
+10f,certificate_sex,median,Diploma,Female,,,2023,3024.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",143
+10f,certificate_sex,median,Diploma,Female,,,2024,3182.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",143
+10g,certificate_strata,mean,Jumlah,Total,,,2020,4466.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",143
+10g,certificate_strata,mean,Jumlah,Total,,,2021,4542.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",143
+10g,certificate_strata,mean,Jumlah,Total,,,2022,4747.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",143
+10g,certificate_strata,mean,Jumlah,Total,,,2023,4933.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",143
+10g,certificate_strata,mean,Jumlah,Total,,,2024,5330.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",143
+10g,certificate_strata,mean,Jumlah,Urban,,,2020,4697.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",143
+10g,certificate_strata,mean,Jumlah,Urban,,,2021,4767.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",143
+10g,certificate_strata,mean,Jumlah,Urban,,,2022,4906.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",143
+10g,certificate_strata,mean,Jumlah,Urban,,,2023,5209.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",143
+10g,certificate_strata,mean,Jumlah,Urban,,,2024,5428.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",143
+10g,certificate_strata,mean,Jumlah,Rural,,,2020,3664.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",143
+10g,certificate_strata,mean,Jumlah,Rural,,,2021,3758.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",143
+10g,certificate_strata,mean,Jumlah,Rural,,,2022,3846.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",143
+10g,certificate_strata,mean,Jumlah,Rural,,,2023,4019.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",143
+10g,certificate_strata,mean,Jumlah,Rural,,,2024,4283.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",143
+10g,certificate_strata,mean,Ijazah,Degree,,,2020,5492.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",143
+10g,certificate_strata,mean,Ijazah,Degree,,,2021,5519.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",143
+10g,certificate_strata,mean,Ijazah,Degree,,,2022,5607.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",143
+10g,certificate_strata,mean,Ijazah,Degree,,,2023,5979.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",143
+10g,certificate_strata,mean,Ijazah,Degree,,,2024,6247.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",143
+10g,certificate_strata,mean,Ijazah,Urban,,,2020,5656.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",143
+10g,certificate_strata,mean,Ijazah,Urban,,,2021,5680.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",143
+10g,certificate_strata,mean,Ijazah,Urban,,,2022,5698.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",143
+10g,certificate_strata,mean,Ijazah,Urban,,,2023,6069.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",143
+10g,certificate_strata,mean,Ijazah,Urban,,,2024,6335.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",143
+10g,certificate_strata,mean,Ijazah,Rural,,,2020,4657.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",143
+10g,certificate_strata,mean,Ijazah,Rural,,,2021,4732.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",143
+10g,certificate_strata,mean,Ijazah,Rural,,,2022,4722.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",143
+10g,certificate_strata,mean,Ijazah,Rural,,,2023,4834.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",143
+10g,certificate_strata,mean,Ijazah,Rural,,,2024,5172.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",143
+10g,certificate_strata,mean,Diploma,Diploma,,,2020,3172.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",143
+10g,certificate_strata,mean,Diploma,Diploma,,,2021,3343.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",143
+10g,certificate_strata,mean,Diploma,Diploma,,,2022,3533.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",143
+10g,certificate_strata,mean,Diploma,Diploma,,,2023,3769.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",143
+10g,certificate_strata,mean,Diploma,Diploma,,,2024,4080.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",143
+10g,certificate_strata,mean,Diploma,Urban,,,2020,3308.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",143
+10g,certificate_strata,mean,Diploma,Urban,,,2021,3480.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",143
+10g,certificate_strata,mean,Diploma,Urban,,,2022,3615.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",143
+10g,certificate_strata,mean,Diploma,Urban,,,2023,3784.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",143
+10g,certificate_strata,mean,Diploma,Urban,,,2024,4160.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",143
+10g,certificate_strata,mean,Diploma,Rural,,,2020,2606.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",143
+10g,certificate_strata,mean,Diploma,Rural,,,2021,2694.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",143
+10g,certificate_strata,mean,Diploma,Rural,,,2022,2924.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",143
+10g,certificate_strata,mean,Diploma,Rural,,,2023,3024.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",143
+10g,certificate_strata,mean,Diploma,Rural,,,2024,3339.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",143
+10h,certificate_strata,median,Jumlah,Total,,,2020,3711.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",144
+10h,certificate_strata,median,Jumlah,Total,,,2021,3956.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",144
+10h,certificate_strata,median,Jumlah,Total,,,2022,4265.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",144
+10h,certificate_strata,median,Jumlah,Total,,,2023,4409.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",144
+10h,certificate_strata,median,Jumlah,Total,,,2024,4521.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",144
+10h,certificate_strata,median,Jumlah,Urban,,,2020,3928.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",144
+10h,certificate_strata,median,Jumlah,Urban,,,2021,4140.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",144
+10h,certificate_strata,median,Jumlah,Urban,,,2022,4403.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",144
+10h,certificate_strata,median,Jumlah,Urban,,,2023,4637.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",144
+10h,certificate_strata,median,Jumlah,Urban,,,2024,4706.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",144
+10h,certificate_strata,median,Jumlah,Rural,,,2020,3026.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",144
+10h,certificate_strata,median,Jumlah,Rural,,,2021,3164.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",144
+10h,certificate_strata,median,Jumlah,Rural,,,2022,3391.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",144
+10h,certificate_strata,median,Jumlah,Rural,,,2023,3426.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",144
+10h,certificate_strata,median,Jumlah,Rural,,,2024,3503.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",144
+10h,certificate_strata,median,Ijazah,Degree,,,2020,4661.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",144
+10h,certificate_strata,median,Ijazah,Degree,,,2021,4825.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",144
+10h,certificate_strata,median,Ijazah,Degree,,,2022,5024.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",144
+10h,certificate_strata,median,Ijazah,Degree,,,2023,5146.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",144
+10h,certificate_strata,median,Ijazah,Degree,,,2024,5724.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",144
+10h,certificate_strata,median,Ijazah,Urban,,,2020,4763.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",144
+10h,certificate_strata,median,Ijazah,Urban,,,2021,4938.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",144
+10h,certificate_strata,median,Ijazah,Urban,,,2022,5075.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",144
+10h,certificate_strata,median,Ijazah,Urban,,,2023,5340.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",144
+10h,certificate_strata,median,Ijazah,Urban,,,2024,5724.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",144
+10h,certificate_strata,median,Ijazah,Rural,,,2020,4226.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",144
+10h,certificate_strata,median,Ijazah,Rural,,,2021,4368.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",144
+10h,certificate_strata,median,Ijazah,Rural,,,2022,4207.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",144
+10h,certificate_strata,median,Ijazah,Rural,,,2023,4352.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",144
+10h,certificate_strata,median,Ijazah,Rural,,,2024,4587.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",144
+10h,certificate_strata,median,Diploma,Diploma,,,2020,2796.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",144
+10h,certificate_strata,median,Diploma,Diploma,,,2021,2823.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",144
+10h,certificate_strata,median,Diploma,Diploma,,,2022,3072.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",144
+10h,certificate_strata,median,Diploma,Diploma,,,2023,3121.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",144
+10h,certificate_strata,median,Diploma,Diploma,,,2024,3390.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",144
+10h,certificate_strata,median,Diploma,Urban,,,2020,2942.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",144
+10h,certificate_strata,median,Diploma,Urban,,,2021,2969.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",144
+10h,certificate_strata,median,Diploma,Urban,,,2022,3149.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",144
+10h,certificate_strata,median,Diploma,Urban,,,2023,3291.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",144
+10h,certificate_strata,median,Diploma,Urban,,,2024,3454.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",144
+10h,certificate_strata,median,Diploma,Rural,,,2020,2185.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",144
+10h,certificate_strata,median,Diploma,Rural,,,2021,2201.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",144
+10h,certificate_strata,median,Diploma,Rural,,,2022,2403.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",144
+10h,certificate_strata,median,Diploma,Rural,,,2023,2417.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",144
+10h,certificate_strata,median,Diploma,Rural,,,2024,2723.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",144
+10i,skill_level,mean,Jumlah,Total,,,2020,4466.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",144
+10i,skill_level,mean,Jumlah,Total,,,2021,4542.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",144
+10i,skill_level,mean,Jumlah,Total,,,2022,4747.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",144
+10i,skill_level,mean,Jumlah,Total,,,2023,4933.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",144
+10i,skill_level,mean,Jumlah,Total,,,2024,5330.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",144
+10i,skill_level,mean,Jumlah,Skilled,,,2020,5398.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",144
+10i,skill_level,mean,Jumlah,Skilled,,,2021,5525.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",144
+10i,skill_level,mean,Jumlah,Skilled,,,2022,5848.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",144
+10i,skill_level,mean,Jumlah,Skilled,,,2023,6149.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",144
+10i,skill_level,mean,Jumlah,Skilled,,,2024,6243.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",144
+10i,skill_level,mean,Jumlah,Semi-skilled,,,2020,2444.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",144
+10i,skill_level,mean,Jumlah,Semi-skilled,,,2021,2506.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",144
+10i,skill_level,mean,Jumlah,Semi-skilled,,,2022,2733.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",144
+10i,skill_level,mean,Jumlah,Semi-skilled,,,2023,2851.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",144
+10i,skill_level,mean,Jumlah,Semi-skilled,,,2024,2953.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",144
+10i,skill_level,mean,Jumlah,Low-skilled,,,2020,1933.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",144
+10i,skill_level,mean,Jumlah,Low-skilled,,,2021,2002.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",144
+10i,skill_level,mean,Jumlah,Low-skilled,,,2022,2199.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",144
+10i,skill_level,mean,Jumlah,Low-skilled,,,2023,2271.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",144
+10i,skill_level,mean,Jumlah,Low-skilled,,,2024,2370.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",144
+10j,skill_level,median,Jumlah,Total,,,2020,3711.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",144
+10j,skill_level,median,Jumlah,Total,,,2021,3956.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",144
+10j,skill_level,median,Jumlah,Total,,,2022,4265.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",144
+10j,skill_level,median,Jumlah,Total,,,2023,4409.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",144
+10j,skill_level,median,Jumlah,Total,,,2024,4521.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",144
+10j,skill_level,median,Jumlah,Skilled,,,2020,4711.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",144
+10j,skill_level,median,Jumlah,Skilled,,,2021,4975.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",144
+10j,skill_level,median,Jumlah,Skilled,,,2022,5467.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",144
+10j,skill_level,median,Jumlah,Skilled,,,2023,5663.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",144
+10j,skill_level,median,Jumlah,Skilled,,,2024,5723.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",144
+10j,skill_level,median,Jumlah,Semi-skilled,,,2020,2002.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",144
+10j,skill_level,median,Jumlah,Semi-skilled,,,2021,2112.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",144
+10j,skill_level,median,Jumlah,Semi-skilled,,,2022,2276.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",144
+10j,skill_level,median,Jumlah,Semi-skilled,,,2023,2375.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",144
+10j,skill_level,median,Jumlah,Semi-skilled,,,2024,2550.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",144
+10j,skill_level,median,Jumlah,Low-skilled,,,2020,1636.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",144
+10j,skill_level,median,Jumlah,Low-skilled,,,2021,1720.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",144
+10j,skill_level,median,Jumlah,Low-skilled,,,2022,1880.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",144
+10j,skill_level,median,Jumlah,Low-skilled,,,2023,1915.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",144
+10j,skill_level,median,Jumlah,Low-skilled,,,2024,1990.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",144
+10m,state,mean,Jumlah,Total,Malaysia,00,2020,4466.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",146
+10m,state,mean,Jumlah,Total,Malaysia,00,2021,4542.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",146
+10m,state,mean,Jumlah,Total,Malaysia,00,2022,4747.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",146
+10m,state,mean,Jumlah,Total,Malaysia,00,2023,4933.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",146
+10m,state,mean,Jumlah,Total,Malaysia,00,2024,5330.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",146
+10m,state,mean,Jumlah,Johor,Johor,01,2020,4443.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",146
+10m,state,mean,Jumlah,Johor,Johor,01,2021,4514.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",146
+10m,state,mean,Jumlah,Johor,Johor,01,2022,4689.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",146
+10m,state,mean,Jumlah,Johor,Johor,01,2023,4855.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",146
+10m,state,mean,Jumlah,Johor,Johor,01,2024,5046.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",146
+10m,state,mean,Jumlah,Kedah,Kedah,02,2020,3717.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",146
+10m,state,mean,Jumlah,Kedah,Kedah,02,2021,3780.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",146
+10m,state,mean,Jumlah,Kedah,Kedah,02,2022,3999.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",146
+10m,state,mean,Jumlah,Kedah,Kedah,02,2023,4289.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",146
+10m,state,mean,Jumlah,Kedah,Kedah,02,2024,4498.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",146
+10m,state,mean,Jumlah,Kelantan,Kelantan,03,2020,4234.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",146
+10m,state,mean,Jumlah,Kelantan,Kelantan,03,2021,4294.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",146
+10m,state,mean,Jumlah,Kelantan,Kelantan,03,2022,4316.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",146
+10m,state,mean,Jumlah,Kelantan,Kelantan,03,2023,4469.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",146
+10m,state,mean,Jumlah,Kelantan,Kelantan,03,2024,4505.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",146
+10m,state,mean,Jumlah,Melaka,Melaka,04,2020,4067.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",146
+10m,state,mean,Jumlah,Melaka,Melaka,04,2021,4225.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",146
+10m,state,mean,Jumlah,Melaka,Melaka,04,2022,4545.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",146
+10m,state,mean,Jumlah,Melaka,Melaka,04,2023,4705.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",146
+10m,state,mean,Jumlah,Melaka,Melaka,04,2024,5215.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",146
+10m,state,mean,Jumlah,Negeri Sembilan,Negeri Sembilan,05,2020,4408.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",146
+10m,state,mean,Jumlah,Negeri Sembilan,Negeri Sembilan,05,2021,4531.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",146
+10m,state,mean,Jumlah,Negeri Sembilan,Negeri Sembilan,05,2022,4586.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",146
+10m,state,mean,Jumlah,Negeri Sembilan,Negeri Sembilan,05,2023,4723.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",146
+10m,state,mean,Jumlah,Negeri Sembilan,Negeri Sembilan,05,2024,4931.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",146
+10m,state,mean,Jumlah,Pahang,Pahang,06,2020,4375.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",146
+10m,state,mean,Jumlah,Pahang,Pahang,06,2021,4536.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",146
+10m,state,mean,Jumlah,Pahang,Pahang,06,2022,4711.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",146
+10m,state,mean,Jumlah,Pahang,Pahang,06,2023,4908.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",146
+10m,state,mean,Jumlah,Pahang,Pahang,06,2024,5005.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",146
+10m,state,mean,Jumlah,Pulau Pinang,Pulau Pinang,07,2020,4478.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",146
+10m,state,mean,Jumlah,Pulau Pinang,Pulau Pinang,07,2021,4640.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",146
+10m,state,mean,Jumlah,Pulau Pinang,Pulau Pinang,07,2022,4788.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",146
+10m,state,mean,Jumlah,Pulau Pinang,Pulau Pinang,07,2023,4912.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",146
+10m,state,mean,Jumlah,Pulau Pinang,Pulau Pinang,07,2024,5334.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",146
+10m,state,mean,Jumlah,Perak,Perak,08,2020,3943.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",146
+10m,state,mean,Jumlah,Perak,Perak,08,2021,4172.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",146
+10m,state,mean,Jumlah,Perak,Perak,08,2022,4303.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",146
+10m,state,mean,Jumlah,Perak,Perak,08,2023,4577.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",146
+10m,state,mean,Jumlah,Perak,Perak,08,2024,4858.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",146
+10m,state,mean,Jumlah,Perlis,Perlis,09,2020,4294.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",146
+10m,state,mean,Jumlah,Perlis,Perlis,09,2021,4342.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",146
+10m,state,mean,Jumlah,Perlis,Perlis,09,2022,4367.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",146
+10m,state,mean,Jumlah,Perlis,Perlis,09,2023,4591.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",146
+10m,state,mean,Jumlah,Perlis,Perlis,09,2024,4662.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",146
+10m,state,mean,Jumlah,Selangor,Selangor,10,2020,4796.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",146
+10m,state,mean,Jumlah,Selangor,Selangor,10,2021,4848.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",146
+10m,state,mean,Jumlah,Selangor,Selangor,10,2022,5117.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",146
+10m,state,mean,Jumlah,Selangor,Selangor,10,2023,5356.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",146
+10m,state,mean,Jumlah,Selangor,Selangor,10,2024,5694.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",146
+10m,state,mean,Jumlah,Terengganu,Terengganu,11,2020,4041.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",146
+10m,state,mean,Jumlah,Terengganu,Terengganu,11,2021,4090.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",146
+10m,state,mean,Jumlah,Terengganu,Terengganu,11,2022,4288.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",146
+10m,state,mean,Jumlah,Terengganu,Terengganu,11,2023,4598.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",146
+10m,state,mean,Jumlah,Terengganu,Terengganu,11,2024,4800.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",146
+10m,state,mean,Jumlah,Sabah,Sabah,12,2020,3889.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",146
+10m,state,mean,Jumlah,Sabah,Sabah,12,2021,3898.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",146
+10m,state,mean,Jumlah,Sabah,Sabah,12,2022,4159.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",146
+10m,state,mean,Jumlah,Sabah,Sabah,12,2023,4413.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",146
+10m,state,mean,Jumlah,Sabah,Sabah,12,2024,4535.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",146
+10m,state,mean,Jumlah,Sarawak,Sarawak,13,2020,4286.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",146
+10m,state,mean,Jumlah,Sarawak,Sarawak,13,2021,4318.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",146
+10m,state,mean,Jumlah,Sarawak,Sarawak,13,2022,4547.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",146
+10m,state,mean,Jumlah,Sarawak,Sarawak,13,2023,4805.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",146
+10m,state,mean,Jumlah,Sarawak,Sarawak,13,2024,5087.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",146
+10m,state,mean,Jumlah,W.P. Kuala Lumpur,W.P. Kuala Lumpur,14,2020,5430.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",146
+10m,state,mean,Jumlah,W.P. Kuala Lumpur,W.P. Kuala Lumpur,14,2021,5436.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",146
+10m,state,mean,Jumlah,W.P. Kuala Lumpur,W.P. Kuala Lumpur,14,2022,5558.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",146
+10m,state,mean,Jumlah,W.P. Kuala Lumpur,W.P. Kuala Lumpur,14,2023,5779.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",146
+10m,state,mean,Jumlah,W.P. Kuala Lumpur,W.P. Kuala Lumpur,14,2024,6212.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",146
+10m,state,mean,Jumlah,W.P. Labuan,W.P. Labuan,15,2020,4332.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",146
+10m,state,mean,Jumlah,W.P. Labuan,W.P. Labuan,15,2021,4339.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",146
+10m,state,mean,Jumlah,W.P. Labuan,W.P. Labuan,15,2022,4518.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",146
+10m,state,mean,Jumlah,W.P. Labuan,W.P. Labuan,15,2023,4766.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",146
+10m,state,mean,Jumlah,W.P. Labuan,W.P. Labuan,15,2024,5083.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",146
+10m,state,mean,Jumlah,W.P. Putrajaya,W.P. Putrajaya,16,2020,5338.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",146
+10m,state,mean,Jumlah,W.P. Putrajaya,W.P. Putrajaya,16,2021,5482.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",146
+10m,state,mean,Jumlah,W.P. Putrajaya,W.P. Putrajaya,16,2022,5682.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",146
+10m,state,mean,Jumlah,W.P. Putrajaya,W.P. Putrajaya,16,2023,6084.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",146
+10m,state,mean,Jumlah,W.P. Putrajaya,W.P. Putrajaya,16,2024,6471.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",146
+10n,state,median,Jumlah,Total,Malaysia,00,2020,3711.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",147
+10n,state,median,Jumlah,Total,Malaysia,00,2021,3956.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",147
+10n,state,median,Jumlah,Total,Malaysia,00,2022,4265.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",147
+10n,state,median,Jumlah,Total,Malaysia,00,2023,4409.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",147
+10n,state,median,Jumlah,Total,Malaysia,00,2024,4521.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",147
+10n,state,median,Jumlah,Johor,Johor,01,2020,3730.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",147
+10n,state,median,Jumlah,Johor,Johor,01,2021,3932.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",147
+10n,state,median,Jumlah,Johor,Johor,01,2022,4050.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",147
+10n,state,median,Jumlah,Johor,Johor,01,2023,4247.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",147
+10n,state,median,Jumlah,Johor,Johor,01,2024,4367.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",147
+10n,state,median,Jumlah,Kedah,Kedah,02,2020,2976.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",147
+10n,state,median,Jumlah,Kedah,Kedah,02,2021,3182.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",147
+10n,state,median,Jumlah,Kedah,Kedah,02,2022,3385.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",147
+10n,state,median,Jumlah,Kedah,Kedah,02,2023,3541.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",147
+10n,state,median,Jumlah,Kedah,Kedah,02,2024,3616.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",147
+10n,state,median,Jumlah,Kelantan,Kelantan,03,2020,3716.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",147
+10n,state,median,Jumlah,Kelantan,Kelantan,03,2021,3948.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",147
+10n,state,median,Jumlah,Kelantan,Kelantan,03,2022,3764.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",147
+10n,state,median,Jumlah,Kelantan,Kelantan,03,2023,3985.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",147
+10n,state,median,Jumlah,Kelantan,Kelantan,03,2024,4132.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",147
+10n,state,median,Jumlah,Melaka,Melaka,04,2020,3332.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",147
+10n,state,median,Jumlah,Melaka,Melaka,04,2021,3552.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",147
+10n,state,median,Jumlah,Melaka,Melaka,04,2022,3954.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",147
+10n,state,median,Jumlah,Melaka,Melaka,04,2023,4084.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",147
+10n,state,median,Jumlah,Melaka,Melaka,04,2024,4202.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",147
+10n,state,median,Jumlah,Negeri Sembilan,Negeri Sembilan,05,2020,3540.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",147
+10n,state,median,Jumlah,Negeri Sembilan,Negeri Sembilan,05,2021,3744.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",147
+10n,state,median,Jumlah,Negeri Sembilan,Negeri Sembilan,05,2022,4175.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",147
+10n,state,median,Jumlah,Negeri Sembilan,Negeri Sembilan,05,2023,4194.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",147
+10n,state,median,Jumlah,Negeri Sembilan,Negeri Sembilan,05,2024,4236.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",147
+10n,state,median,Jumlah,Pahang,Pahang,06,2020,3751.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",147
+10n,state,median,Jumlah,Pahang,Pahang,06,2021,3984.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",147
+10n,state,median,Jumlah,Pahang,Pahang,06,2022,4218.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",147
+10n,state,median,Jumlah,Pahang,Pahang,06,2023,4580.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",147
+10n,state,median,Jumlah,Pahang,Pahang,06,2024,4769.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",147
+10n,state,median,Jumlah,Pulau Pinang,Pulau Pinang,07,2020,3401.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",147
+10n,state,median,Jumlah,Pulau Pinang,Pulau Pinang,07,2021,3663.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",147
+10n,state,median,Jumlah,Pulau Pinang,Pulau Pinang,07,2022,3955.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",147
+10n,state,median,Jumlah,Pulau Pinang,Pulau Pinang,07,2023,4102.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",147
+10n,state,median,Jumlah,Pulau Pinang,Pulau Pinang,07,2024,4581.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",147
+10n,state,median,Jumlah,Perak,Perak,08,2020,3319.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",147
+10n,state,median,Jumlah,Perak,Perak,08,2021,3486.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",147
+10n,state,median,Jumlah,Perak,Perak,08,2022,3886.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",147
+10n,state,median,Jumlah,Perak,Perak,08,2023,4160.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",147
+10n,state,median,Jumlah,Perak,Perak,08,2024,4262.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",147
+10n,state,median,Jumlah,Perlis,Perlis,09,2020,3978.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",147
+10n,state,median,Jumlah,Perlis,Perlis,09,2021,4235.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",147
+10n,state,median,Jumlah,Perlis,Perlis,09,2022,4330.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",147
+10n,state,median,Jumlah,Perlis,Perlis,09,2023,4522.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",147
+10n,state,median,Jumlah,Perlis,Perlis,09,2024,4636.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",147
+10n,state,median,Jumlah,Selangor,Selangor,10,2020,3975.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",147
+10n,state,median,Jumlah,Selangor,Selangor,10,2021,4224.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",147
+10n,state,median,Jumlah,Selangor,Selangor,10,2022,4734.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",147
+10n,state,median,Jumlah,Selangor,Selangor,10,2023,4792.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",147
+10n,state,median,Jumlah,Selangor,Selangor,10,2024,5207.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",147
+10n,state,median,Jumlah,Terengganu,Terengganu,11,2020,3115.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",147
+10n,state,median,Jumlah,Terengganu,Terengganu,11,2021,3270.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",147
+10n,state,median,Jumlah,Terengganu,Terengganu,11,2022,3656.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",147
+10n,state,median,Jumlah,Terengganu,Terengganu,11,2023,3867.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",147
+10n,state,median,Jumlah,Terengganu,Terengganu,11,2024,3958.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",147
+10n,state,median,Jumlah,Sabah,Sabah,12,2020,3531.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",147
+10n,state,median,Jumlah,Sabah,Sabah,12,2021,3686.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",147
+10n,state,median,Jumlah,Sabah,Sabah,12,2022,4079.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",147
+10n,state,median,Jumlah,Sabah,Sabah,12,2023,4219.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",147
+10n,state,median,Jumlah,Sabah,Sabah,12,2024,4319.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",147
+10n,state,median,Jumlah,Sarawak,Sarawak,13,2020,3816.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",147
+10n,state,median,Jumlah,Sarawak,Sarawak,13,2021,3971.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",147
+10n,state,median,Jumlah,Sarawak,Sarawak,13,2022,4376.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",147
+10n,state,median,Jumlah,Sarawak,Sarawak,13,2023,4502.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",147
+10n,state,median,Jumlah,Sarawak,Sarawak,13,2024,4508.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",147
+10n,state,median,Jumlah,W.P. Kuala Lumpur,W.P. Kuala Lumpur,14,2020,4856.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",147
+10n,state,median,Jumlah,W.P. Kuala Lumpur,W.P. Kuala Lumpur,14,2021,5164.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",147
+10n,state,median,Jumlah,W.P. Kuala Lumpur,W.P. Kuala Lumpur,14,2022,5270.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",147
+10n,state,median,Jumlah,W.P. Kuala Lumpur,W.P. Kuala Lumpur,14,2023,5694.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",147
+10n,state,median,Jumlah,W.P. Kuala Lumpur,W.P. Kuala Lumpur,14,2024,5888.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",147
+10n,state,median,Jumlah,W.P. Labuan,W.P. Labuan,15,2020,3437.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",147
+10n,state,median,Jumlah,W.P. Labuan,W.P. Labuan,15,2021,3602.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",147
+10n,state,median,Jumlah,W.P. Labuan,W.P. Labuan,15,2022,3758.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",147
+10n,state,median,Jumlah,W.P. Labuan,W.P. Labuan,15,2023,3802.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",147
+10n,state,median,Jumlah,W.P. Labuan,W.P. Labuan,15,2024,4105.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",147
+10n,state,median,Jumlah,W.P. Putrajaya,W.P. Putrajaya,16,2020,4238.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",147
+10n,state,median,Jumlah,W.P. Putrajaya,W.P. Putrajaya,16,2021,4428.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",147
+10n,state,median,Jumlah,W.P. Putrajaya,W.P. Putrajaya,16,2022,4756.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",147
+10n,state,median,Jumlah,W.P. Putrajaya,W.P. Putrajaya,16,2023,4963.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",147
+10n,state,median,Jumlah,W.P. Putrajaya,W.P. Putrajaya,16,2024,5723.0,"All employed graduates (any age), DOSM Graduates Statistics 2024",147
