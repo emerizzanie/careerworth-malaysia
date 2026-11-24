@@ -38,7 +38,7 @@ Every source below was checked against the publisher's page or a library record.
 | Tool | Graduate outcomes by field | Salary | Living cost by location | Take-home pay |
 |---|---|---|---|---|
 | MYFutureJobsGalaxy (PERKESO, n.d.) | Partly | Yes | No | No |
-| MyMahir (TalentCorp, n.d.) | Partly | Yes | No | No |
+| MyMahir (TalentCorp, n.d.) | Partly | Not shown in pages checked (skills, roles, pathways) | No | No |
 | MIT Living Wage Calculator (Glasmeier, n.d.) – US | No | By occupation | Yes | Taxes only |
 | **CareerWorth Malaysia** | **Yes** | **Yes (estimated by state)** | **Yes (16 states, 162 districts)** | **Yes** |
 
