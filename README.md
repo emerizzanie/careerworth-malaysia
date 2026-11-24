@@ -19,6 +19,8 @@ It explains the project, which file to open, and the rules for labelling estimat
 | **Dashboard** | `03_outputs/master_dataset.csv` (464 rows, ready to chart) | `03_outputs/master_district_cost_of_living.csv` (district map), `03_outputs/star_schema/` (extra pages) |
 | **Analysis & Methodology** | `documentation/data_methodology.md` | `03_outputs/star_schema/`, `02_processed/validation/` |
 | **Everyone** | `03_outputs/data_dictionary.xlsx` (every column, unit, OFFICIAL vs ESTIMATE) | `03_outputs/source_reference.xlsx` (sources S01–S15 for the report) |
+| **How the data was cleaned** | `notebooks/01_data_cleaning.ipynb` (step-by-step, re-runnable) | `documentation/member1_checklist.md` |
+| **Report: problem & literature** | `documentation/problem_statement_and_objectives.md` | `references/literature_matrix.md`, `documentation/dataset_references_and_limitations.md` |
 | **What changed?** | `documentation/changelog.md` | |
 
 > **Golden rules:** (1) Any column starting with `est_` is **our estimate**. Label it on every chart: *"Estimated from MOHE SKPG 2024 and DOSM data"*. (2) Job ads are **online job ads, not vacancies**, and are **national only**.
