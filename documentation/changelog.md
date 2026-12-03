@@ -4,6 +4,15 @@ Newest changes first. Each version keeps everything from the previous one unless
 
 ---
 
+## v1.3 – 3 Dec 2026 · Final submission sync (no data changes)
+
+- **Dashboard added:** `dashboard/` now holds the submitted Streamlit app (from `Error404_Datathon2026_dashboard.zip`, 29 Nov 2026), with its own `data/`, `requirements.txt`, launchers and validation scripts. `Data Product.pdf` is not included (PDFs are git-ignored); it stays in the submission folder.
+- **Documents aligned with the final report** (`Error404_Datathon2026_Report.pdf`): research objectives use the report's wording; the affordability result is the report's 27.1% respondent-weighted headline (default 432 scenarios), with the 195 of 464 equal-weight count kept for reference; the final dashboard weights (30/40/30) are recorded next to the initial 30/30/20/20 model; report section numbers and citation years updated.
+- **Fixed:** the master dataset has **10** fields of study, not 11 (the 11th MOHE field, code 00 "General programmes", has 39 graduates and is excluded).
+- All data files in `01_raw/`, `02_processed/` and `03_outputs/` are unchanged from v1.2.
+
+---
+
 ## v1.2 – 22 Nov 2026 · Online job ads (10 DOSM editions) + folder clean-up
 
 ### In one sentence
@@ -77,4 +86,4 @@ Interesting differences that employers reported (worth a dashboard note):
 ---
 
 ## v1.0 – 20 Nov 2026 · First complete data hand-over
-Master dataset (464 scenarios: 11 fields × 3 qualifications × 16 states), district cost-of-living table, star schema, data dictionary, source list, methodology and validation. See `handover_report.md`.
+Master dataset (464 scenarios: 10 fields × 3 qualifications × 16 states; Certificate has 9 fields, so 29 × 16 = 464), district cost-of-living table, star schema, data dictionary, source list, methodology and validation. See `handover_report.md`.

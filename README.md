@@ -4,7 +4,7 @@
 
 CareerWorth Malaysia combines official graduate salary, employment, job-demand and cost-of-living data from **DOSM, MOHE and TalentCorp**. For each fresh graduate scenario it estimates take-home pay and **remaining income** after the DOSM decent-living cost (PAKW).
 
-MDIT Datathon 2026 · SDG 4 (Quality Education) + SDG 8 (Decent Work) · Submission deadline: **29 Nov 2026** · Data version **v1.2** (22 Nov 2026)
+MDIT Datathon 2026 · SDG 4 (Quality Education) + SDG 8 (Decent Work) · Submitted **29 Nov 2026** · Data version **v1.2** (22 Nov 2026) · Repo synced with final submission **3 Dec 2026**
 
 ---
 
@@ -19,6 +19,10 @@ It explains the project, which file to open, and the rules for labelling estimat
 | **Dashboard** | `03_outputs/master_dataset.csv` (464 rows, ready to chart) | `03_outputs/master_district_cost_of_living.csv` (district map), `03_outputs/star_schema/` (extra pages) |
 | **Analysis & Methodology** | `documentation/data_methodology.md` | `03_outputs/star_schema/`, `02_processed/validation/` |
 | **Everyone** | `03_outputs/data_dictionary.xlsx` (every column, unit, OFFICIAL vs ESTIMATE) | `03_outputs/source_reference.xlsx` (sources S01–S15 for the report) |
+| **How the data was cleaned** | `notebooks/01_data_cleaning.ipynb` (step-by-step, re-runnable) | `documentation/member1_checklist.md` |
+| **Report: problem & literature** | `documentation/problem_statement_and_objectives.md` | `references/literature_matrix.md`, `documentation/dataset_references_and_limitations.md` |
+| **Run the dashboard** | `dashboard/README.txt` | `dashboard/VALIDATION_RESULTS.txt` |
+| **AI / analysis results** | `member2_outputs/` | `notebooks/02_EDA.py`, `notebooks/03_KMeans_Clustering.py`, `scripts/career_recommendation.py` |
 | **What changed?** | `documentation/changelog.md` | |
 
 > **Golden rules:** (1) Any column starting with `est_` is **our estimate**. Label it on every chart: *"Estimated from MOHE SKPG 2024 and DOSM data"*. (2) Job ads are **online job ads, not vacancies**, and are **national only**.
@@ -48,8 +52,10 @@ careerworth-malaysia/
 ├── 03_outputs/                ★ Final files: master dataset, district table, star schema, data dictionary, source list
 ├── documentation/             START HERE guide, methodology, inventory, cleaning log, quality report, gap analysis, changelog
 ├── scripts/                   Python pipeline (extract → clean → star schema → master → validate)
-├── notebooks/                 Analysis work (one notebook per person/task)
-└── dashboard/                 Dashboard files
+├── notebooks/                 Data cleaning notebook, EDA and K-Means clustering
+├── member2_outputs/           Clustering, career-score and affordability results (CSV)
+├── references/                Literature matrix for the report
+└── dashboard/                 Submitted Streamlit dashboard (app.py, data/, launchers, validation)
 ```
 
 ## Data sources
@@ -82,6 +88,20 @@ df = pd.read_csv("03_outputs/master_dataset.csv")
 print(df.shape)          # (464, 53)
 df.head()
 ```
+
+### Running the dashboard
+The dashboard has its own pinned packages (Python 3.12):
+
+```bash
+cd dashboard
+python -m venv .venv
+# Windows: .venv\Scripts\activate   |   macOS/Linux: source .venv/bin/activate
+pip install -r requirements.txt
+streamlit run app.py
+```
+Or double-click `dashboard/run_dashboard.bat` (Windows) / run `bash dashboard/run_dashboard.sh`. Details and limitations: `dashboard/README.txt`.
+
+> **Key results (final report):** 464 scenarios, 432 shown by default after hiding 32 low-sample groups; **27.1%** (respondent-weighted) take home less than the one-person PAKW. The dashboard's career score uses **30/40/30** (employment / remaining income / skilled-job share); the initial model in `scripts/career_recommendation.py` used 30/30/20/20 and is kept as the baseline.
 
 ### Re-running the pipeline (only needed by Data Engineering)
 You **don't** need to run the scripts to use the data. Everything in `02_processed/` and `03_outputs/` is already built.

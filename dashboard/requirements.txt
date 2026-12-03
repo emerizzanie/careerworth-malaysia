@@ -1,0 +1,7 @@
+# Versions this dashboard was built and tested with (Python 3.12)
+streamlit==1.67.0
+plotly==7.2.0
+pandas==3.0.6
+numpy==2.5.4
+scipy==1.18.1
+scikit-learn==1.9.1
