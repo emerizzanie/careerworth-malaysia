@@ -1,6 +1,6 @@
 # CareerWorth Malaysia – Dataset References and Limitations
 
-**Owner:** Member 1 (Emer) · **Updated:** 25 Nov 2026 · Report Section 5 · Full table/page list: `03_outputs/source_reference.xlsx`
+**Owner:** Member 1 (Emer) · **Updated:** 3 Dec 2026 · Final report Sections 3.5 and 4.1–4.2 · Full table/page list: `03_outputs/source_reference.xlsx`
 
 ## 1. Dataset references
 

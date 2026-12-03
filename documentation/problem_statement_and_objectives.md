@@ -1,6 +1,6 @@
 # CareerWorth Malaysia – Problem Statement and Objectives
 
-**Owner:** Member 1 (Emer) · **Updated:** 25 Nov 2026 · Full report text: Member 1 report doc (Sections 1 and 3)
+**Owner:** Member 1 (Emer) · **Updated:** 3 Dec 2026 · Final wording: `Error404_Datathon2026_Report.pdf` (Sections 1.3, 1.4 and 3.0)
 
 ## 1. One-line question
 
@@ -26,19 +26,21 @@ Malaysian fresh graduates face a double problem: a high risk of working below th
 
 ## 4. Research objectives
 
-1. **To integrate** official graduate outcome, salary, job demand and cost-of-living data from DOSM, MOHE and TalentCorp into one validated dataset of 464 scenarios (10 fields × 3 qualifications × 16 states).
-2. **To estimate** take-home pay and remaining income after the DOSM decent-living cost (PAKW 2024) for a fresh graduate in each scenario, and to identify where graduates face a deficit.
-3. **To identify** career-outcome profiles of fields of study using K-Means clustering, and to rank field–qualification–state options with a weighted career score whose sensitivity to the weights is tested.
-4. **To deliver** the results in an interactive, publicly accessible dashboard for students, graduates and career counsellors.
+As in the final report (Section 1.4):
+
+1. To integrate official graduate employment, salary, job demand and cost-of-living data from DOSM, MOHE and TalentCorp into a unified dataset of 464 career scenarios covering 10 fields of study, 3 qualification levels and 16 states.
+2. To estimate the take-home salary and remaining monthly income after accounting for PAKW for each career scenario.
+3. To identify graduate employment patterns using K-Means clustering and rank career scenarios using a weighted career recommendation system.
+4. To develop an interactive dashboard that presents the analytical results and enables users to compare career options.
 
 | Objective | Measured by | Owner | Evidence in repo |
 |---|---|---|---|
 | RO1 Integrate | 464-row master dataset; 15/15 cross-source checks pass | Member 1 | `03_outputs/master_dataset.csv`, `02_processed/validation/` |
-| RO2 Estimate affordability | Remaining income per scenario; number of deficit scenarios (195 of 464) | Member 1 | `notebooks/01_data_cleaning.ipynb` §6–8 |
-| RO3 Profile and rank | Clusters (silhouette score), career score, 4 weight scenarios | Member 2 | `member2_outputs/`, `notebooks/03_KMeans_Clustering.py` |
-| RO4 Dashboard | Online, functional, all `est_` values labelled | Member 3 | `dashboard/` |
+| RO2 Estimate affordability | Remaining income per scenario; 27.1% respondent-weighted below one-person PAKW (default 432 scenarios; 171 of 432 = 39.6% equal-weight; 195 of 464 with all scenarios) | Member 1 | `notebooks/01_data_cleaning.ipynb` §6–8 |
+| RO3 Profile and rank | 2 clusters (silhouette 0.485); initial score 30/30/20/20 with 4 weight scenarios; final dashboard score 30/40/30 | Member 2 | `member2_outputs/`, `notebooks/03_KMeans_Clustering.py` |
+| RO4 Dashboard | Six-page interactive Streamlit app (runs locally; no hosted link), all estimates labelled | Member 3 | `dashboard/` |
 
-## 5. Reframed problem statement (template section 5)
+## 5. Reframed problem statement (final report Section 3.0)
 
 - **Original problem:** graduates face skills mismatch, underemployment and different living costs, and may accept job offers on salary alone.
 - **Team's interpretation:** three issues hide inside it – job quality (underemployment), pay quality (gross vs take-home) and location (PAKW differs by up to 86% between states). The real question is which field, qualification and state give a skilled job that still leaves money after a decent life.

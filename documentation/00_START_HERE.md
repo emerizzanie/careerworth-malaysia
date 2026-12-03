@@ -4,14 +4,14 @@
 
 ## 1. The project in 3 lines
 - **Question:** *After a fresh graduate in Malaysia pays deductions and living costs, how much money is left, by field of study, qualification and state?*
-- **Competition:** MDIT Datathon 2026 (UiTM). SDG 4 (Quality Education) + SDG 8 (Decent Work). Submit by **29 Nov 2026**: report, English video, and an online dashboard.
+- **Competition:** MDIT Datathon 2026 (UiTM). SDG 4 (Quality Education) + SDG 8 (Decent Work). Submitted on **29 Nov 2026**: report, English video and an interactive Streamlit dashboard (source in `dashboard/`).
 - **Data:** official Malaysian statistics only: DOSM, MOHE, TalentCorp. Nothing is made up. Anything we estimated is clearly marked.
 
 ## 2. Which file do I open?
 
 | I am doing… | Open this | What it is |
 |---|---|---|
-| **Dashboard** | `03_outputs/master_dataset.csv` | **The main table.** 464 rows = 11 fields × 3 qualifications × 16 states. One row = one "scenario", e.g. ICT · Bachelor's · Selangor. |
+| **Dashboard** | `03_outputs/master_dataset.csv` | **The main table.** 464 rows = 29 field × qualification combinations (10 fields; Certificate has 9) × 16 states. One row = one "scenario", e.g. ICT · Bachelor's · Selangor. |
 | Dashboard (map drill-down) | `03_outputs/master_district_cost_of_living.csv` | Decent-living cost (PAKW) for 162 districts. |
 | Dashboard (extra pages) | `03_outputs/star_schema/` | Smaller tables: job ads, salaries, skills, underemployment… |
 | **Analysis / methodology** | `documentation/data_methodology.md` | How every number was calculated and why. |

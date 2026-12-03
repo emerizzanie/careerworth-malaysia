@@ -1,6 +1,6 @@
 # Member 1 (Emer) – Checklist Index
 
-**Updated:** 25 Nov 2026 · Report sections (Introduction, Literature Review, Reframed Problem Statement, Data Collection and Preprocessing, Dataset References and Limitations) are in the team's Member 1 report doc: https://claude.ai/artifact/NVuTiwocxCtHRgA7cF4L1f
+**Updated:** 3 Dec 2026 · Member 1's report sections (1.0 Introduction, 2.0 Literature Review, 3.0 Reframed Problem Statement, 4.1 Data Collection, 4.2 Data Preprocessing and Integration, 8.0 Conclusion) are in the submitted report, `Error404_Datathon2026_Report.pdf` (OneDrive `Datathon Innovation/Error404_Datathon2026/`; PDFs are not stored in GitHub).
 
 | # | Checklist item | Status | File(s) |
 |---|---|---|---|

@@ -1,0 +1,65 @@
+PASS: 464 scenarios; 432 default; weighted headline 27.147%; score range; salary and deduction reconciliation; all offer-lab state/household benchmark lookups; contribution arithmetic.
+                        Assumption  Below benchmark (%)
+       P25 salary (lower-pay case)            59.058652
+             P50 salary (headline)            27.147076
+      P75 salary (higher-pay case)             7.465391
+P50 salary, equal scenario weights            39.583333
+ P50 salary, band-based deductions            27.147076
+{'max_net_difference': 3.6254999999998745, 'classification_changes': 0, 'scenario_count': 432, 'unweighted_deficit_count': 171}
+PASS: 8 audit variants; contribution totals under multiple weights; offer difference reconciliation; P25/P50/P75 ordering.
+PASS: Python syntax compilation of core modules.
+PASS: macOS/Linux launcher syntax.
+
+DEPENDENCY CHECK
+PASS: exact pinned dependencies installed: 1.67.0 7.2.0 3.0.6 2.5.4 1.18.1 1.9.1
+
+MODEL RECHECK WITH PINNED DEPENDENCIES
+PASS: 464 scenarios; 432 default; weighted headline 27.147%; score range; salary and deduction reconciliation; all offer-lab state/household benchmark lookups; contribution arithmetic.
+                        Assumption  Below benchmark (%)
+       P25 salary (lower-pay case)            59.058652
+             P50 salary (headline)            27.147076
+      P75 salary (higher-pay case)             7.465391
+P50 salary, equal scenario weights            39.583333
+ P50 salary, band-based deductions            27.147076
+{'max_net_difference': 3.6254999999998745, 'classification_changes': 0, 'scenario_count': 432, 'unweighted_deficit_count': 171}
+PASS: 8 audit variants; contribution totals under multiple weights; offer difference reconciliation; P25/P50/P75 ordering.
+
+STREAMLIT APPTEST (actual application execution and widget reruns)
+PASS: Overview default
+PASS: Overview year filter
+PASS: LINDUNG toggle
+PASS: Low-sample toggle
+PASS: National salary toggle
+PASS: My Career
+PASS: My Career field filter
+PASS: My Career qualification filter
+PASS: MyCOL primary match toggle
+PASS: Where to Work
+PASS: Where to Work qualification
+PASS: Where to Work field
+PASS: Where to Work waterfall state
+PASS: Compare & Decide
+PASS: Career employment weight
+PASS: Career affordability weight
+PASS: Career quality weight
+PASS: Ranking qualification filter
+PASS: Ranking state filter
+PASS: Top N
+PASS: Cost of Living
+PASS: Cost of Living state
+PASS: Cost of Living qualification
+PASS: Job Offer Lab
+PASS: Offer household
+PASS: Offer salary input
+PASS: Offer extra costs
+PASS: Offer target buffer
+PASS: Offer work location
+PASS: Offer district
+PASS: Offer B salary
+PASS: Offer B extra costs
+PASS: Offer B location
+PASS: Offer B district
+PASS: CSV export widget renders on Where to Work, Compare & Decide and Job Offer Lab.
+PASS: Streamlit server starts.
+LIMITATION: full browser interaction and clicking/downloading CSV files not verified; Chromium executable unavailable and download blocked.
+LIMITATION: organiser acceptance of Streamlit and launch on another physical computer not independently confirmed.
